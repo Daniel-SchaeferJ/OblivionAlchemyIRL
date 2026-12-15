@@ -91,7 +91,7 @@ npx vercel env pull .env.local
 # POSTGRES_URL_NON_POOLING=...      # direct connection string (used by the seed script)
 ```
 
-> In Supabase Auth → Sign In / Providers → Email, turn **Confirm email** off if you want new sign-ups to be signed in immediately. (See "What's incomplete".)
+> Supabase Auth → Sign In / Providers → Email → **Confirm email** is turned **off** in the linked project, so new sign-ups are signed in immediately. (If you point this at a fresh Supabase project, turn it off there too.)
 
 ### 2. Create the schema and seed the database
 
@@ -124,7 +124,6 @@ npm run start      # serve production build
 
 ## What is incomplete / known limitations
 
-- **Email confirmation is currently ON in the Supabase project.** Supabase Auth requires new users to click an emailed confirmation link before their first sign-in; the modal handles this gracefully ("Account created. Check your inbox…"). Turning it off is a one-click dashboard setting (Authentication → Sign In / Providers → Email → *Confirm email* off) and is recommended for a smooth demo.
 - No password reset flow, OAuth providers, profile editing or account deletion UI.
 - No pagination/virtualisation — all 72 cards render at once (fine at this size).
 - Real-world counterparts are editorial research (looks and/or qualities), not an exhaustive ethnobotany; 7 fictional/fantasy-flavoured plants map on looks only.
