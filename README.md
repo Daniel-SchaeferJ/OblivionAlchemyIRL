@@ -1,36 +1,143 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Oblivion Alchemy IRL
 
-## Getting Started
+**Every flora alchemy ingredient in *The Elder Scrolls IV: Oblivion*, paired with its real-world botanical twin.**
 
-First, run the development server:
+Flip a card to leave Cyrodiil behind: the front is the in-game ingredient (icon, four alchemy effects, weight, value); the back is the real plant or fungus that shares its **looks** and/or **qualities** — with a photo, scientific name, why it matches, image credit, and a link to Wikipedia. Sign in and tap the heart to keep a personal grimoire of favorites.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Live app:** https://oblivionalcemyirl.vercel.app
+- **Repo:** https://github.com/Daniel-SchaeferJ/OblivionAlchemyIRL
+- **Security & quality audit:** [`AUDIT.md`](./AUDIT.md)
+
+![Oblivion Alchemy IRL — desktop](./docs/screenshot-home.png)
+![Flipped card — real-world counterpart](./docs/screenshot-flipped.png)
+
+## What's in the codex
+
+- **72 flora ingredients** from vanilla Oblivion — flowers, herbs, grasses, ferns, vines, mushrooms/fungi, seeds, roots, leaves, nectars and plant-grown produce.
+- **Scope decisions:** flora only. Creature parts (Daedra Heart, Bonemeal…), mineral salts (Fire/Frost/Void Salts), crafted foods (Bread Loaf, Cheese Wedge, Sweetroll…) and non-plant/fantasy items are excluded. Flora that grows in the Planes of Oblivion (Bloodgrass, Harrada, Spiddal Stick) *is* included — it's a plant. *Shivering Isles* ingredients are not included.
+- **66 distinct alchemy effects**, colour-coded by family (Restore / Damage / Fortify / Resist / Shield / other).
+- **72 real-world counterparts** with verified, high-resolution photographs from Wikimedia Commons via Wikipedia, including author/licence credit on each card.
+- Oblivion data (names, effects, weight, value, descriptions, icons) comes from the [Unofficial Elder Scrolls Pages](https://en.uesp.net/wiki/Oblivion:Ingredients).
+
+## Features & interactions
+
+| Area | What you can do |
+|---|---|
+| **Cards** | Click/tap or press `Enter`/`Space` to flip a card; the back shows the real-world plant, match badges, reasoning and Wikipedia link. Respects `prefers-reduced-motion`. |
+| **Explore** | Search across ingredient names, counterpart names, scientific names and effects; filter by any of the 66 effects; see live result counts and clear filters. |
+| **Auth** | Real email + password accounts via Supabase Auth — create account, sign in, sign out, inline validation and friendly error messages. No demo accounts or hardcoded users. |
+| **Favorites** | Signed-in users tap the heart on any card; favorites persist in Postgres per user and survive reloads. Favorites are protected by row-level security. |
+| **Grimoire** | Logged-in users can toggle **My grimoire** to see only their favorites, with an empty state that guides them back to the card grid. |
+| **Delight** | If a signed-out visitor taps a heart, the sign-in dialog opens and the favorite is completed automatically once they authenticate. |
+
+## Tech stack
+
+- **Language:** TypeScript (required: Rust or TypeScript)
+- **Framework:** Next.js 16 (App Router, React 19, Tailwind CSS 4)
+- **Auth + database:** Supabase — Auth (email/password) + Postgres with row-level security, attached through the Vercel Marketplace integration
+- **Hosting:** Vercel, auto-deploying on pushes to `main` via the Vercel GitHub integration
+- **Data:** static JSON (`data/plants.json`) drives the catalogue; the same data is seeded into the `plants` table, and `favorites` references it with a foreign key.
+
+### Project layout
+
+```
+app/                     Next.js App Router (layout, page, global styles, icon)
+components/              AuthProvider/AuthModal, SiteHeader, Grimoire, PlantCard
+lib/                     Typed plant catalogue + Supabase browser client
+data/plants.json         Merged, verified dataset (72 plants)
+data/raw/                Source datasets collected by delegated research agents
+public/images/real/      72 optimised WebP photos (≈900px wide)
+public/images/oblivion/  72 in-game ingredient icons (from UESP)
+supabase/migrations/     SQL schema, RLS policies, grants
+scripts/seed.mjs         Applies migration + seeds the plants table
+scripts/fetch-images.mjs Image downloader/optimiser used during data prep
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Database & security model
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `public.plants` — reference catalogue. `SELECT` granted to `anon`/`authenticated`; writes are not granted to API roles at all (seeded by the project owner).
+- `public.favorites` — `(user_id, plant_slug)` primary key, `user_id` FK → `auth.users` (cascade), `plant_slug` FK → `plants` (cascade).
+  - RLS enabled. Policies allow **select / insert / delete only when `auth.uid() = user_id`**.
+  - No `UPDATE` policy and no `UPDATE` grant — favorites are immutable rows.
+  - `anon` has no privileges on `favorites`.
+- The browser uses only the public `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`. The service-role key is never referenced by client code (verified in the built bundle).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Full results are in [`AUDIT.md`](./AUDIT.md).
 
-## Learn More
+## Run locally
 
-To learn more about Next.js, take a look at the following resources:
+**Prerequisites:** Node.js 22+, npm. You need a Supabase project (or use the Vercel-linked one).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+git clone https://github.com/Daniel-SchaeferJ/OblivionAlchemyIRL.git
+cd OblivionAlchemyIRL
+npm install
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 1. Environment variables
 
-## Deploy on Vercel
+Create `.env.local` with the Supabase credentials for your project:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+# either pull them from the linked Vercel project:
+npx vercel env pull .env.local
+# or copy from Supabase → Project Settings → API / Database:
+# NEXT_PUBLIC_SUPABASE_URL=...
+# NEXT_PUBLIC_SUPABASE_ANON_KEY=...
+# SUPABASE_URL=...
+# SUPABASE_ANON_KEY=...
+# SUPABASE_SERVICE_ROLE_KEY=...     # only used for local seeding/admin; NEVER expose to the browser
+# POSTGRES_URL=...                  # pooled connection string
+# POSTGRES_URL_NON_POOLING=...      # direct connection string (used by the seed script)
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+> In Supabase Auth → Sign In / Providers → Email, turn **Confirm email** off if you want new sign-ups to be signed in immediately. (See "What's incomplete".)
+
+### 2. Create the schema and seed the database
+
+```bash
+npm run seed
+```
+
+This is idempotent: it applies `supabase/migrations/0001_init.sql` and upserts all 72 plants from `data/plants.json`.
+
+> If your machine is behind a TLS-inspecting proxy and `pg` reports `SELF_SIGNED_CERT_IN_CHAIN`, run `NODE_TLS_REJECT_UNAUTHORIZED=0 npm run seed` locally (never in production).
+
+### 3. Start the app
+
+```bash
+npm run dev        # http://localhost:3000
+npm run build      # production build
+npm run start      # serve production build
+```
+
+## What currently works
+
+- Full catalogue of 72 Oblivion flora ingredients with verified effects, weight/value, description and in-game icon.
+- 3D flip cards to real-world counterparts with photos, scientific names, match badges, reasoning and licence credits.
+- Search, effect filter, result count, clear filters, empty state.
+- Real email/password sign-up, sign-in, sign-out with validation and friendly error states.
+- Favorites persisted per-user in Postgres with RLS; **My grimoire** filter view; optimistic UI with revert on error; pending favorite auto-completes after sign-in.
+- Responsive layout verified at 390 / 768 / 1440 px with no horizontal overflow and no console errors.
+- Security headers, CSP, strict RLS/grant model, `npm audit` clean; see [`AUDIT.md`](./AUDIT.md).
+- Deployed on Vercel with auto-deploy from `main`.
+
+## What is incomplete / known limitations
+
+- **Email confirmation is currently ON in the Supabase project.** Supabase Auth requires new users to click an emailed confirmation link before their first sign-in; the modal handles this gracefully ("Account created. Check your inbox…"). Turning it off is a one-click dashboard setting (Authentication → Sign In / Providers → Email → *Confirm email* off) and is recommended for a smooth demo.
+- No password reset flow, OAuth providers, profile editing or account deletion UI.
+- No pagination/virtualisation — all 72 cards render at once (fine at this size).
+- Real-world counterparts are editorial research (looks and/or qualities), not an exhaustive ethnobotany; 7 fictional/fantasy-flavoured plants map on looks only.
+- In-game icons come from UESP at native 48–96 px (rendered at 48 px so 48 px icons stay 1:1).
+- No committed automated test suite; the Playwright and REST audit scripts were run ad hoc and their results recorded in `AUDIT.md`.
+- Expansion (*Shivering Isles*) flora and non-flora ingredients are out of scope.
+
+## Data collection
+
+The Oblivion lore dataset and the real-world counterpart dataset were collected by two delegated research agents (see `data/raw/oblivion-plants.json` and `data/raw/real-plants.json`) using UESP ingredient pages and the Wikipedia REST/Commons APIs. Every real-world image URL was verified HTTP 200 and processed to local WebP via `scripts/fetch-images.mjs`.
+
+## Credits & disclaimer
+
+- Ingredient data & in-game icons: [UESP — Oblivion: Ingredients](https://en.uesp.net/wiki/Oblivion:Ingredients)
+- Real-world photographs: Wikimedia Commons via Wikipedia; individual authors and licences are credited on each card.
+- *The Elder Scrolls IV: Oblivion* © Bethesda Softworks. This is an unofficial, non-commercial fan project.

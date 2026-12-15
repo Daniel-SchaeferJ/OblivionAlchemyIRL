@@ -1,0 +1,153 @@
+# Audit — Security, Responsiveness, UX & Accessibility
+
+_Last run: 2026-12-15, locally against the production build (`next start`) with the live Supabase project; re-run after each deploy._
+
+## 1. Security audit
+
+### 1.1 Authentication
+- Real Supabase Auth email/password (`signUp`, `signInWithPassword`, `signOut`) — no demo logins, no hardcoded users, no mocked auth.
+- Sessions managed by `@supabase/ssr` browser client over the public anon key; tokens stored by Supabase's client.
+- Client-side validation before calls (email shape, password ≥ 6 chars) and mapped, non-leaky error messages. Raw Supabase errors are never rendered verbatim except as a safe fallback.
+- Sign-up modal handles the email-confirmation case explicitly instead of failing silently.
+
+### 1.2 Database access control (RLS + grants) — **verified with live tokens**
+
+Tested with the anon key, an authenticated user token A, a second authenticated user token B, and the table grants from `supabase/migrations/0001_init.sql`.
+
+| # | Check | Expected | Result |
+|---|---|---|---|
+| 1 | Anon reads `plants` | 200 | ✅ 200 |
+| 2 | Anon inserts into `plants` | denied | ✅ 401 |
+| 3 | Authenticated user inserts into `plants` | denied | ✅ 403 |
+| 4 | Anon reads `favorites` | denied | ✅ 401 (no grant) |
+| 5 | Anon inserts into `favorites` | denied | ✅ 401 |
+| 6 | User A inserts own favorite | allowed | ✅ 201 |
+| 7 | User B reads favorites | sees only own (none) | ✅ 200 `[]` |
+| 8 | User B inserts own favorite | allowed | ✅ 201 |
+| 9 | User B inserts favorite with `user_id = A` | denied by RLS `WITH CHECK` | ✅ 403 (`new row violates row-level security policy`) |
+| 10 | User B deletes user A's favorite | affects 0 rows | ✅ 204, A's row still present |
+| 11 | User A updates a favorite | denied | ✅ 403 `permission denied for table favorites` (no UPDATE grant/policy) |
+| 12 | Duplicate favorite | rejected | ✅ 409 (primary key) |
+| 13 | Favorite with unknown plant slug | rejected | ✅ 409 (foreign key) |
+
+**13/13 checks pass.** (A filter-less `PATCH` returns PostgREST 400 `UPDATE requires a WHERE clause`; adding the filter shows the intended 403.)
+
+Design notes:
+- `favorites` rows are immutable (insert/delete only). Ownership is enforced twice: `auth.uid() = user_id` in every policy, and `revoke all` followed by explicit per-role grants.
+- `plants` is read-only for API roles; it is seeded out-of-band by the owner connection.
+- Foreign keys cascade on user deletion and plant deletion.
+- Schema: `supabase/migrations/0001_init.sql` (idempotent; applied via `scripts/seed.mjs`).
+
+### 1.3 Secrets & client bundle
+- `.env.local` is git-ignored (`.env*`), as are `.vercel`. No secret values exist in the repository or git history.
+- Built client bundle (`.next/static`) scanned: **service-role key absent**; only `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` are embedded (intended — the anon key is a public identifier protected by RLS).
+- No server code ever ships the service-role key to the browser; the only server-side use was the owner-run seed script.
+- Production env vars are managed in Vercel (injected by the Supabase Marketplace integration).
+
+### 1.4 Source scan
+- No `dangerouslySetInnerHTML`, `eval(`, `innerHTML`, or dynamic HTML injection in application code.
+- All database access goes through supabase-js query builders (parameterised PostgREST calls); no string-built SQL in the client.
+- External links (`Wikipedia ↗`, UESP) use `rel="noopener noreferrer"` and `target="_blank"`.
+
+### 1.5 HTTP security headers (verified with `curl -I` on the production build)
+
+| Header | Value |
+|---|---|
+| `Content-Security-Policy` | `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'` |
+| `X-Content-Type-Options` | `nosniff` |
+| `X-Frame-Options` | `DENY` |
+| `Referrer-Policy` | `strict-origin-when-cross-origin` |
+| `Permissions-Policy` | `camera=(), microphone=(), geolocation=(), browsing-topics=()` |
+| `Strict-Transport-Security` | `max-age=63072000; includeSubDomains; preload` |
+| `X-Powered-By` | removed (`poweredByHeader: false`) |
+
+Note: `'unsafe-inline'` is required for Next.js's inline hydration scripts/style attributes; `'unsafe-eval'` is only added in development and is absent from production. A nonce-based CSP (middleware) would remove `'unsafe-inline'` but adds complexity not warranted for this app; Supabase is the only allowed third-party origin.
+
+### 1.6 Dependency audit
+- `npm audit --omit=dev`: **0 vulnerabilities** (last run 2026-12-15).
+- No unused scaffold assets shipped (default SVGs/favicon removed).
+
+### 1.7 Accepted risks / follow-ups
+- Email confirmation is ON in the Supabase project until the dashboard toggle is flipped (product decision, not a vulnerability). Supabase's built-in rate limits protect sign-up/sign-in.
+- No CAPTCHA/bot protection on sign-up (Supabase defaults apply).
+- Client-side error message for network failure is generic; no telemetry/error reporting configured.
+- The anon key is public by design; all authorization relies on RLS, which was verified above.
+- Exposure of the Vercel/GitHub tokens used during development is a process risk — rotate any key shared in chat.
+
+## 2. Responsiveness audit
+
+Checked with a Playwright Chromium script at three viewports against the production build; screenshots reviewed manually.
+
+| Viewport | Horizontal overflow | Cards rendered | Console errors | Notes |
+|---|---|---|---|---|
+| Desktop 1440×1000 | 0 px | 72 | 0 | 4-column grid |
+| Tablet 768×1024 | 0 px | 72 | 0 | 2-column grid |
+| Mobile 390×844 (DPR 2, touch) | 0 px | 72 | 0 | 1-column grid |
+
+Fixes made after reviewing screenshots:
+- Mobile header: brand and auth buttons no longer wrap mid-word — tightened type/tracking, `whitespace-nowrap` on actions.
+- Hero stat label no longer hyphen-breaks awkwardly on mobile (shorter labels on `<sm`, full labels on `sm+`).
+- Back-of-card text: `line-clamp` made responsive (`line-clamp-3` on mobile, `line-clamp-2` at `sm+`) so long looks/qualities sentences never collide with the footer on narrower cards.
+- Grid uses fluid `1 / 2 / 3 / 4` columns at `base / sm / lg / xl`.
+
+## 3. Interaction & UX audit (Playwright end-to-end)
+
+All steps executed in a real browser against the production build + live Supabase, using a confirmed test account (deleted after testing):
+
+| Step | Result |
+|---|---|
+| Anonymous clicks a heart on a card | ✅ Auth modal opens with context message ("Sign in to save favorites to your grimoire.") |
+| Sign in from that modal | ✅ Modal closes; favorite auto-completes — header count becomes **1**, heart turns filled, label changes to "Remove … from your favorites" |
+| Reload page | ✅ Favorite persisted (count 1, heart filled) |
+| Toggle **My grimoire** | ✅ Shows only the favorited card ("Showing 1 of 72 specimens · favorites only") |
+| Unfavorite from grimoire view | ✅ Count 0; empty state "Your grimoire is empty" with "Browse all specimens" CTA |
+| Search "nightshade" | ✅ 1 card, summary "Showing 1 of 72 specimens" |
+| Effect filter "Restore Fatigue" | ✅ 24 cards, summary "Showing 24 of 72 specimens · effect: Restore Fatigue" |
+| Clear filters | ✅ Returns to 72 cards |
+| Sign out | ✅ Header returns to Sign in / Create account; favorites filter resets |
+| Card flip (mouse) | ✅ `aria-pressed` flips; back face + "Wikipedia ↗" link becomes active only when flipped |
+| Card flip (keyboard `Enter`) | ✅ Flips back; `aria-pressed` false |
+| Auth modal close (`Esc`) | ✅ Closes |
+| Sign-up form validation | ✅ Client-side email/password checks; server errors mapped to friendly copy |
+
+Bug found and fixed during the audit:
+- **Pending-favorite race** — after signing in from an anonymous heart click, the initial favorites fetch could overwrite the optimistic favorite; the row was in the DB but the UI showed 0 until reload. Fixed with a `favoritesLoadedFor` guard so the pending favorite is applied only after the user's favorites have finished loading. Re-tested: count becomes **1** immediately.
+
+## 4. Accessibility checklist
+
+- Semantic landmarks: `header`, `main`, `section`, `footer`; single `h1`; card titles `h2`.
+- Card flip target is a focusable `role="button"` with `aria-pressed`, `aria-label` describing the action in both states, and keyboard support (`Enter` / `Space`). Favorite button and Wikipedia link are **siblings** (not nested interactives); the link is removed from tab order when the card is face-down.
+- Auth dialog: `role="dialog"`, `aria-modal="true"`, labelled by heading, Esc to close, backdrop click, focus moved to the email field on open, `X` button has an accessible name.
+- Form inputs have explicit `<label>`s, correct `autoComplete` hints, show/hide password button with `aria-label`, error and info regions use `role="alert"` / `role="status"`.
+- Search, effect select and favorites toggle have labels (`sr-only`) and `aria-pressed` where applicable; result count uses `aria-live="polite"`; toast is `role="status"`.
+- All images have descriptive `alt` text; decorative glyphs are `aria-hidden="true"`.
+- Visible `focus-visible` rings (gold) throughout; color is never the only cue.
+- `prefers-reduced-motion: reduce` disables card entrance animation, spin animation and flip transition, and switches smooth scrolling off.
+- Touch targets ≥ 36–40 px on interactive controls; layout is touch-friendly at 390 px.
+
+## 5. Performance & presentation
+
+- All pages statically prerendered (`/`, `/_not-found`, `/icon.svg`).
+- Real-world photos pre-optimised from source (often 1280–1920 px) to 900 px WebP (≈9.3 MB total for 72 images) and served through `next/image` with responsive `sizes`; first four card icons are prioritised.
+- In-game icons rendered at native 48 px inside a 96 px ornate frame so 48 px assets are not upscaled.
+- Fonts (Cinzel + Spectral) loaded via `next/font` with `display: swap` and CSS variables.
+- `metadata` includes title, description, keywords and Open Graph basics.
+
+## 6. Reproduce the audits
+
+```bash
+npm run build && npm run start          # http://localhost:3000
+# headers
+curl -sI http://localhost:3000/ | grep -iE 'content-security|x-frame|x-content|referrer|permissions|strict-transport'
+
+# RLS checks (replace tokens; use the anon key and two signed-in users)
+#   anon GET  /rest/v1/favorites           -> 401
+#   anon POST /rest/v1/plants              -> 401
+#   user A POST /rest/v1/favorites (own)   -> 201
+#   user B GET  /rest/v1/favorites         -> [] (does not see A's)
+#   user B POST /rest/v1/favorites (A id)  -> 403 RLS violation
+#   user B DELETE /rest/v1/favorites?user_id=eq.<A> -> 204, A's row survives
+#   user A PATCH /rest/v1/favorites?user_id=eq.<A>  -> 403 permission denied
+```
+
+Playwright scripts used for the interaction and responsive checks were run ad hoc during the build; results are recorded in sections 2–4 above.
