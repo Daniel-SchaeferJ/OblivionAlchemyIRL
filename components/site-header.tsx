@@ -19,16 +19,16 @@ export function SiteHeader() {
             </svg>
           </span>
           <span className="flex flex-col whitespace-nowrap leading-tight">
-            <span className="font-display text-[13px] font-semibold tracking-[0.1em] text-parchment sm:text-[15px] sm:tracking-[0.14em]">
+            <span className="font-display text-[12px] font-semibold tracking-[0.07em] text-parchment sm:text-[15px] sm:tracking-[0.14em]">
               OBLIVION ALCHEMY
             </span>
-            <span className="text-[8px] font-medium uppercase tracking-[0.34em] text-gold/70 sm:text-[9px] sm:tracking-[0.42em]">
+            <span className="text-[8px] font-medium uppercase tracking-[0.26em] text-gold/70 sm:text-[9px] sm:tracking-[0.42em]">
               IRL · Flora Codex
             </span>
           </span>
         </a>
 
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
           {authLoading ? (
             <span className="h-8 w-24 animate-pulse rounded-full bg-white/5" aria-hidden="true" />
           ) : user ? (
