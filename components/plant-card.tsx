@@ -4,7 +4,7 @@ import { memo, useCallback, useEffect, useState } from 'react'
 import Image from 'next/image'
 import { effectTone, type Plant } from '@/lib/plants'
 import { useAuth } from '@/components/auth-context'
-import { preloadRealImage, readCachedFlips, writeCachedFlip } from '@/lib/card-cache'
+import { readCachedFlips, writeCachedFlip } from '@/lib/card-cache'
 
 function HeartIcon({ filled }: { filled: boolean }) {
   return (
@@ -34,29 +34,34 @@ export const PlantCard = memo(function PlantCard({
   onShowPotions: (slug: string) => void
 }) {
   const [flipped, setFlipped] = useState(false)
+  // The real-world photo is only mounted/loaded once the visitor shows intent to flip
+  // (hover, focus, touch) or the card is flipped — this keeps ~750 KB of below-the-fold
+  // hidden card photos out of the initial page load.
+  const [photoReady, setPhotoReady] = useState(false)
   const { favorites, toggleFavorite, user } = useAuth()
   const isFavorite = favorites.has(plant.slug)
 
-  // Restore cached flip state for cards the visitor already opened, and warm their photos.
+  // Restore cached flip state for cards the visitor already opened.
   useEffect(() => {
     if (readCachedFlips().has(plant.slug)) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setFlipped(true)
-      preloadRealImage(plant.real.image)
+      setPhotoReady(true)
     }
-  }, [plant.slug, plant.real.image])
+  }, [plant.slug])
 
   const warmPhoto = useCallback(() => {
-    preloadRealImage(plant.real.image)
-  }, [plant.real.image])
+    setPhotoReady(true)
+  }, [])
 
   const toggleFlip = useCallback(() => {
+    setPhotoReady(true)
     setFlipped((v) => {
       const next = !v
       writeCachedFlip(plant.slug, next)
-      if (next) preloadRealImage(plant.real.image)
       return next
     })
-  }, [plant.slug, plant.real.image])
+  }, [plant.slug])
 
   return (
     <div
@@ -148,13 +153,21 @@ export const PlantCard = memo(function PlantCard({
 
           <div className="relative flex h-full flex-col">
             <div className="relative h-[45%] w-full shrink-0 overflow-hidden">
-              <Image
-                src={plant.real.image}
-                alt={`${plant.real.commonName} (${plant.real.scientificName}) in the real world`}
-                fill
-                sizes="(max-width: 640px) 92vw, (max-width: 1024px) 45vw, 23vw"
-                className="object-cover"
-              />
+              {photoReady ? (
+                <Image
+                  src={plant.real.image}
+                  alt={`${plant.real.commonName} (${plant.real.scientificName}) in the real world`}
+                  fill
+                  loading="eager"
+                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 45vw, 23vw"
+                  className="object-cover"
+                />
+              ) : (
+                <div
+                  className="h-full w-full bg-[radial-gradient(90%_80%_at_50%_20%,rgba(120,160,130,0.22),rgba(8,16,12,0.9))]"
+                  aria-hidden="true"
+                />
+              )}
               <div className="absolute inset-0 bg-gradient-to-t from-[#08100c] via-transparent to-black/25" />
               <span className="absolute left-3 top-3 rounded-full border border-moss/40 bg-black/55 px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.26em] text-moss-light backdrop-blur">
                 Real world

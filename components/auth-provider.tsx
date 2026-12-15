@@ -54,6 +54,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     const uid = user?.id
     if (!uid) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setFavorites(new Set())
       setFavoritesLoading(false)
       setFavoritesLoadedFor(null)
@@ -137,6 +138,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!user || favoritesLoadedFor !== user.id || !pendingFavorite) return
     const slug = pendingFavorite
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setPendingFavorite(null)
     if (favorites.has(slug)) return
     setFavorites((prev) => new Set(prev).add(slug))

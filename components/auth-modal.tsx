@@ -32,6 +32,7 @@ export function AuthModal() {
   useEffect(() => {
     if (!authModal.open) return
     warmSupabase()
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMode(authModal.mode)
     setError(null)
     setInfo(null)

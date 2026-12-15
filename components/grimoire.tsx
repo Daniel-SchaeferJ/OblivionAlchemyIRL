@@ -18,6 +18,7 @@ export function Grimoire() {
 
   // Signing out should never leave you stuck in an empty "favorites only" view.
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (!user && favoritesOnly) setFavoritesOnly(false)
   }, [user, favoritesOnly])
 

@@ -25,17 +25,3 @@ export function writeCachedFlip(slug: string, flipped: boolean): void {
     // Storage can be full or disabled; the card still works for this session.
   }
 }
-
-/**
- * Warm the browser's HTTP cache for a card's real-world image (and decode it) so the
- * flip reveals the photo immediately instead of fetching it on click.
- */
-export function preloadRealImage(src: string): void {
-  if (typeof window === 'undefined') return
-  const img = new Image()
-  img.decoding = 'async'
-  img.src = src
-  if (typeof img.decode === 'function') {
-    img.decode().catch(() => {})
-  }
-}

@@ -34,7 +34,7 @@ await Promise.all(op.map(async p=>{
   }catch(e){ report.errors.push({slug:p.slug,type:'icon',err:String(e).slice(0,200)}); }
 }));
 fs.writeFileSync('/tmp/img_report.json', JSON.stringify(report,null,1));
-const minRealW=Math.min(...report.real.map(r=>r.w||0)), minIconW=Math.min(...report.icons.map(r=>r.w||0));
+const minRealW=Math.min(...report.real.map(r=>r.w||0));
 console.log('real', report.real.length, 'icons', report.icons.length, 'errors', report.errors.length);
 console.log('real src dims min w:', minRealW, '| output total MB:', (report.real.reduce((a,b)=>a+b.bytes,0)/1e6).toFixed(2));
 console.log('icon dims:', JSON.stringify(report.icons.slice(0,3)));

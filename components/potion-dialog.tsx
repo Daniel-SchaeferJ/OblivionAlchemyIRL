@@ -4,15 +4,6 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { effectTone } from '@/lib/plants'
 import { getPotionInfo, POTION_NOTES, POTION_SOURCE } from '@/lib/potions'
 
-function FlaskIcon() {
-  return (
-    <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-      <path d="M9 3h6M10 3v6.2L5.2 17a2.4 2.4 0 002 3.6h9.6a2.4 2.4 0 002-3.6L14 9.2V3" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M7.5 15.5c1.6-1.1 3.2-1.1 4.8 0s3.2 1.1 4.8 0" strokeLinecap="round" />
-    </svg>
-  )
-}
-
 export function PotionDialog({ slug, onClose }: { slug: string; onClose: () => void }) {
   const dialogRef = useRef<HTMLDialogElement>(null)
   const bodyRef = useRef<HTMLDivElement>(null)
