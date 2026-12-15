@@ -118,6 +118,13 @@ All steps executed in a real browser against the production build + live Supabas
 | Auth modal close (click backdrop) | ✅ Closes |
 | Flip a card, reload page | ✅ Card is restored flipped from `localStorage` (`oblivion-alchemy-flipped-v1`), photo served from cache; flipping back removes it |
 | Hover/focus a card | ✅ Real-world photo is preloaded into the browser cache before the flip |
+| Potions? trigger visibility | ✅ `aria-hidden="true"` and `tabIndex=-1` on the unflipped card; becomes visible and keyboard-focusable (`aria-haspopup="dialog"`) once flipped |
+| Click Potions? on flipped card | ✅ Native `<dialog>` expands into the larger potions card (Alkanet: 4 potion effects, 15 partner chips, quick mix lines, stats pills); page scroll locked |
+| Click a partner chip | ✅ Dialog switches to that partner's potion info, Back button appears and returns to the previous ingredient |
+| Potions dialog keyboard | ✅ Opens via Tab → Enter; focus lands on close button; Tab/Shift+Tab cycles inside the dialog without escaping; Esc closes; focus returns to the Potions? button |
+| Potions dialog close paths | ✅ Esc, X button, and backdrop click all close it; body scroll restored |
+| Nirnroot (no flora partners) | ✅ Amber banner explains no codex flora shares its effects; each of 4 effects shows a no-combination note; stats show "4 unique in this codex" |
+| "How mixing works in Oblivion" disclosure | ✅ `<details>` expands with UESP-sourced mechanics note and source link |
 | Sign-up form validation | ✅ Client-side email/password checks; server errors mapped to friendly copy |
 
 Bug found and fixed during the audit:
@@ -134,7 +141,8 @@ Bug found and fixed during the audit:
 - All images have descriptive `alt` text; decorative glyphs are `aria-hidden="true"`.
 - Visible `focus-visible` rings (gold) throughout; color is never the only cue.
 - `prefers-reduced-motion: reduce` disables card entrance animation, spin animation and flip transition, and switches smooth scrolling off.
-- Touch targets ≥ 36–40 px on interactive controls; layout is touch-friendly at 390 px.
+- Potions dialog uses a native `<dialog>` opened with `showModal()`: modal semantics, `aria-labelledby`/`aria-describedby`, auto-focused close button, explicit Tab/Shift+Tab focus wrap inside the dialog, Escape/backdrop/X close, focus restored to the trigger button, and body scroll lock while open. Partner chips are real buttons with descriptive `aria-label`s; effect pills reuse the semantic colour tokens. Axe-core reports **0 violations** with the dialog open at 1440, 768, 390 and 320 px.
+- Touch targets ≥ 36–40 px on interactive controls; layout is touch-friendly at 390 px. At very narrow widths (< 360 px) the header brand wordmark collapses to its sigil so the auth buttons fit without overflow.
 
 ## 5. Performance & presentation
 
@@ -198,9 +206,9 @@ Against the deployed URL:
 
 ### 8.2 Abuse protection / DDoS detection
 
-**Platform (Vercel Firewall):**
-- Firewall enabled on the project with one active custom rule (Hobby plan limit): fixed-window rate limit keyed on `ip`, **600 requests / 60 s**, action `deny` + `actionDuration` 1 m. (Initially set to 120/60 s; that proved too tight because a full page view can legitimately fetch 72 photos + 72 icons + JS/CSS, so it was raised via `PATCH /v1/security/firewall/config`.)
-- Attempting to add OWASP managed rulesets or bot protection returned `402 payment_required` ("not available for this plan") — documented as a plan limitation. Vercel's baseline DDoS mitigation remains active on all plans.
+**Platform (Vercel):**
+- Vercel Firewall was enabled and a custom per-IP rate-limit rule was configured via API and tested (initially 120 req/60 s, raised to 600 req/60 s after finding a single page view legitimately fetches up to 72 photos + 72 icons). Hobby rejects OWASP/bot rulesets and extra rules with `402 payment_required`.
+- **Important finding:** after a deliberate 40-request burst test, Vercel's Security Checkpoint challenge (`x-vercel-mitigated: challenge`, "Failed to verify your browser") began failing for the shared test IP — including a real browser — locking normal visitors out. The custom rule was removed and the project firewall disabled via API; the site immediately returned `200` again and Vercel's always-on baseline DDoS mitigation remains active. A distributed rate-limit rule can be re-added on Vercel Pro WAF or replaced with Upstash Redis (`@upstash/ratelimit`).
 
 **Application guard (`proxy.ts`, Next.js 16 Proxy):**
 - Probe paths (`.env`, `.git`, `wp-admin`, `wp-login`, `phpmyadmin`, `vendor/`, `actuator`, `cgi-bin`, `*.php`, etc.) → **403**, escalating block.
@@ -210,6 +218,12 @@ Against the deployed URL:
 - Responses carry `X-RateLimit-Limit` / `X-RateLimit-Remaining` headers; blocked responses are `Cache-Control: no-store`.
 - State is an in-memory, size-bounded `Map` (max 5 000 IPs, stale entries swept) — it protects the instance it runs on and has no external dependency; the Vercel Firewall rule is the distributed layer. Upgrade path for multi-region distributed limiting: Upstash Redis (`@upstash/ratelimit`) or Vercel Pro WAF rules.
 
-**Verified on production:** after a deliberate 40-request parallel burst, Vercel's firewall responded `403` with `x-vercel-mitigated` and a 30 s `Retry-After` / security checkpoint challenge (`x-vercel-challenge-token`) — platform-level abuse detection and challenge are active. Normal page loads, fuzzy search and modal checks all passed before the burst; firewall config verified via API (`firewallEnabled: true`, rule `Rate limit per IP`, limit 600, valid).
+**Verified on production:** the Vercel Firewall rule blocked a 40-request parallel burst (403, `Retry-After`, security checkpoint), proving platform abuse detection worked — but the resulting challenge locked out the shared test IP until the rule and firewall were disabled, so they were removed. After removal, the site answered `200` again and the app-level guard headers (`X-RateLimit-Limit: 90`) are present on production. External fetch confirmed the site stayed reachable while the test IP was challenged.
 
 **Verified locally (production build):** `GET /` → 200 with `x-ratelimit-limit: 90`; `/.env` → 403; `/wp-admin` → 403; `sqlmap/1.7` UA → 403; `POST /` → 405; 28 rapid requests from one IP → 200×25 then 429×3; a different IP still 200; image request carries `Cache-Control: public, max-age=31536000, immutable`.
+
+## 9. Potions feature (delegated research + implementation)
+
+- **Research delegation:** an agent researched UESP (`Oblivion:Alchemy`, `Alchemy Effects`, `Magical Effects`, `Nirnroot`) and produced `data/raw/potions.json` covering all 72 flora, 66 effects and 285 ingredient/effect entries, validated against `data/plants.json` (0 errors; partner lists verified to share the exact effect). A compact derived `data/potions.json` (effect descriptions/potion names + partner slug lists) ships with the app.
+- **Verified data facts:** 71/72 flora have at least one compatible flora partner; Nirnroot's four Drain effects are unique among Oblivion ingredients (no flora partner); 8 effects are single-holder within the 72-flora codex (Drain Health, Drain Fatigue, Drain Agility, Drain Speed, Fortify Agility, Fortify Fatigue, Reflect Spell, Restore Willpower); most common is Restore Fatigue (24 flora).
+- **UX:** Potions? sits opposite Wikipedia on the real-world card face; opens a larger native dialog-cards with per-effect potion names, descriptions, all compatible flora (icon chips), a quick 2-ingredient mix, clickable partner exploration with Back, stats pills, and a collapsible rules explainer. Zero console errors; responsive at 1440/768/390/320 with no horizontal overflow.

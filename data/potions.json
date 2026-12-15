@@ -1,0 +1,4065 @@
+{
+  "source": "https://en.uesp.net/wiki/Oblivion:Alchemy",
+  "notes": "In Oblivion a potion combines 2-4 ingredients; any effect shared by at least two ingredients becomes an effect of the potion, while an effect found in only one ingredient is ignored. A mixture with at least one positive effect is a drinkable potion, and one with only negative effects is a poison applied to a weapon; adding more ingredients with the same effect does not increase its strength. Potion strength and duration scale with Alchemy skill, Luck and apparatus quality, not with Intelligence or which ingredients are used. Exceptions: at Alchemy 100 (Master) a potion can be made from a single ingredient, but only its first effect is used; Nirnroot's four Drain effects are unique among Oblivion ingredients, so it has no flora partner here and normally cannot be combined into any potion or poison except the one-ingredient Master Drain Health poison (or with Shivering Isles ingredients outside this list).",
+  "effects": {
+    "Restore Intelligence": {
+      "potionName": "Potion of Restore Intelligence",
+      "description": "Restores Intelligence lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Resist Poison": {
+      "potionName": "Potion of Resist Poison",
+      "description": "Grants resistance to poison damage and poison effects for a time.",
+      "category": "Resist"
+    },
+    "Light": {
+      "potionName": "Potion of Light",
+      "description": "Creates a magical glow that lights the area around you.",
+      "category": "Other"
+    },
+    "Damage Fatigue": {
+      "potionName": "Potion of Damage Fatigue",
+      "description": "Reduces the target's Fatigue, making them tired and easier to knock down.",
+      "category": "Damage"
+    },
+    "Restore Fatigue": {
+      "potionName": "Potion of Restore Fatigue",
+      "description": "Restores Fatigue, the energy spent running, jumping and fighting.",
+      "category": "Restore"
+    },
+    "Restore Health": {
+      "potionName": "Potion of Restore Health",
+      "description": "Restores lost Health points.",
+      "category": "Restore"
+    },
+    "Damage Magicka": {
+      "potionName": "Potion of Damage Magicka",
+      "description": "Reduces the target's Magicka, limiting their spellcasting.",
+      "category": "Damage"
+    },
+    "Invisibility": {
+      "potionName": "Potion of Invisibility",
+      "description": "Makes you invisible to others until you attack, cast a spell or pick something up.",
+      "category": "Other"
+    },
+    "Damage Luck": {
+      "potionName": "Potion of Damage Luck",
+      "description": "Reduces the target's Luck, slightly hurting all of their skills.",
+      "category": "Damage"
+    },
+    "Fortify Willpower": {
+      "potionName": "Potion of Fortify Willpower",
+      "description": "Temporarily increases Willpower and Magicka regeneration.",
+      "category": "Fortify"
+    },
+    "Damage Health": {
+      "potionName": "Potion of Damage Health",
+      "description": "Deals direct damage to the target's Health.",
+      "category": "Damage"
+    },
+    "Restore Agility": {
+      "potionName": "Potion of Restore Agility",
+      "description": "Restores Agility lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Fortify Strength": {
+      "potionName": "Potion of Fortify Strength",
+      "description": "Temporarily increases Strength, melee damage and carrying capacity.",
+      "category": "Fortify"
+    },
+    "Burden": {
+      "potionName": "Potion of Burden",
+      "description": "Increases the target's encumbrance, slowing or immobilizing them when over-encumbered.",
+      "category": "Other"
+    },
+    "Resist Disease": {
+      "potionName": "Potion of Resist Disease",
+      "description": "Grants resistance to catching diseases for a time.",
+      "category": "Resist"
+    },
+    "Dispel": {
+      "potionName": "Potion of Dispel",
+      "description": "Removes active magical effects from the target.",
+      "category": "Other"
+    },
+    "Silence": {
+      "potionName": "Potion of Silence",
+      "description": "Prevents the target from casting spells.",
+      "category": "Other"
+    },
+    "Resist Shock": {
+      "potionName": "Potion of Resist Shock",
+      "description": "Grants resistance to shock (lightning) damage.",
+      "category": "Resist"
+    },
+    "Fortify Endurance": {
+      "potionName": "Potion of Fortify Endurance",
+      "description": "Temporarily increases Endurance, Health and Fatigue.",
+      "category": "Fortify"
+    },
+    "Restore Magicka": {
+      "potionName": "Potion of Restore Magicka",
+      "description": "Restores spent Magicka.",
+      "category": "Restore"
+    },
+    "Chameleon": {
+      "potionName": "Potion of Chameleon",
+      "description": "Makes you partially transparent, making you harder for enemies to see.",
+      "category": "Other"
+    },
+    "Resist Paralysis": {
+      "potionName": "Potion of Resist Paralysis",
+      "description": "Grants resistance to paralysis effects.",
+      "category": "Resist"
+    },
+    "Fortify Health": {
+      "potionName": "Potion of Fortify Health",
+      "description": "Temporarily increases your maximum Health.",
+      "category": "Fortify"
+    },
+    "Shield": {
+      "potionName": "Potion of Shield",
+      "description": "Temporarily adds to your armor rating, absorbing physical damage.",
+      "category": "Shield"
+    },
+    "Damage Personality": {
+      "potionName": "Potion of Damage Personality",
+      "description": "Reduces the target's Personality, hurting Speechcraft and Mercantile.",
+      "category": "Damage"
+    },
+    "Damage Endurance": {
+      "potionName": "Potion of Damage Endurance",
+      "description": "Reduces the target's Endurance, lowering their Health and Fatigue.",
+      "category": "Damage"
+    },
+    "Damage Intelligence": {
+      "potionName": "Potion of Damage Intelligence",
+      "description": "Reduces the target's Intelligence, lowering their Magicka.",
+      "category": "Damage"
+    },
+    "Shock Damage": {
+      "potionName": "Potion of Shock Damage",
+      "description": "Deals shock damage to the target's Health and Magicka.",
+      "category": "Damage"
+    },
+    "Night-Eye": {
+      "potionName": "Potion of Night-Eye",
+      "description": "Allows you to see clearly in darkness for a time.",
+      "category": "Other"
+    },
+    "Fortify Intelligence": {
+      "potionName": "Potion of Fortify Intelligence",
+      "description": "Temporarily increases Intelligence, boosting Magicka.",
+      "category": "Fortify"
+    },
+    "Restore Endurance": {
+      "potionName": "Potion of Restore Endurance",
+      "description": "Restores Endurance lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Reflect Spell": {
+      "potionName": "Potion of Reflect Spell",
+      "description": "Reflects incoming spells back at their caster for a time.",
+      "category": "Other"
+    },
+    "Restore Personality": {
+      "potionName": "Potion of Restore Personality",
+      "description": "Restores Personality lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Resist Frost": {
+      "potionName": "Potion of Resist Frost",
+      "description": "Grants resistance to frost (cold) damage.",
+      "category": "Resist"
+    },
+    "Fortify Magicka": {
+      "potionName": "Potion of Fortify Magicka",
+      "description": "Temporarily increases your maximum Magicka.",
+      "category": "Fortify"
+    },
+    "Damage Agility": {
+      "potionName": "Potion of Damage Agility",
+      "description": "Reduces the target's Agility, hurting stealth and agility-based skills.",
+      "category": "Damage"
+    },
+    "Shock Shield": {
+      "potionName": "Potion of Shock Shield",
+      "description": "Adds armor rating and shock resistance for a time.",
+      "category": "Shield"
+    },
+    "Resist Fire": {
+      "potionName": "Potion of Resist Fire",
+      "description": "Grants resistance to fire damage.",
+      "category": "Resist"
+    },
+    "Fire Shield": {
+      "potionName": "Potion of Fire Shield",
+      "description": "Adds armor rating and fire resistance for a time.",
+      "category": "Shield"
+    },
+    "Restore Luck": {
+      "potionName": "Potion of Restore Luck",
+      "description": "Restores Luck lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Damage Speed": {
+      "potionName": "Potion of Damage Speed",
+      "description": "Reduces the target's Speed, slowing their movement.",
+      "category": "Damage"
+    },
+    "Frost Damage": {
+      "potionName": "Potion of Frost Damage",
+      "description": "Deals frost damage to the target's Health.",
+      "category": "Damage"
+    },
+    "Damage Willpower": {
+      "potionName": "Potion of Damage Willpower",
+      "description": "Reduces the target's Willpower, lowering Magicka regeneration.",
+      "category": "Damage"
+    },
+    "Cure Disease": {
+      "potionName": "Potion of Cure Disease",
+      "description": "Cures all diseases immediately.",
+      "category": "Other"
+    },
+    "Paralyze": {
+      "potionName": "Potion of Paralyze",
+      "description": "Freezes the target in place so they cannot move or act.",
+      "category": "Other"
+    },
+    "Feather": {
+      "potionName": "Potion of Feather",
+      "description": "Temporarily increases how much weight you can carry.",
+      "category": "Other"
+    },
+    "Frost Shield": {
+      "potionName": "Potion of Frost Shield",
+      "description": "Adds armor rating and frost resistance for a time.",
+      "category": "Shield"
+    },
+    "Restore Speed": {
+      "potionName": "Potion of Restore Speed",
+      "description": "Restores Speed lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Cure Poison": {
+      "potionName": "Potion of Cure Poison",
+      "description": "Cures all poisons immediately.",
+      "category": "Other"
+    },
+    "Water Walking": {
+      "potionName": "Potion of Water Walking",
+      "description": "Allows you to walk on the surface of water for a time.",
+      "category": "Other"
+    },
+    "Reflect Damage": {
+      "potionName": "Potion of Reflect Damage",
+      "description": "Reflects part of the damage you take from melee attacks back at the attacker.",
+      "category": "Other"
+    },
+    "Fortify Luck": {
+      "potionName": "Potion of Fortify Luck",
+      "description": "Temporarily increases Luck, slightly improving all of your skills.",
+      "category": "Fortify"
+    },
+    "Fortify Agility": {
+      "potionName": "Potion of Fortify Agility",
+      "description": "Temporarily increases Agility, improving stealth and related skills.",
+      "category": "Fortify"
+    },
+    "Damage Strength": {
+      "potionName": "Potion of Damage Strength",
+      "description": "Reduces the target's Strength, lowering carrying capacity and melee damage.",
+      "category": "Damage"
+    },
+    "Cure Paralysis": {
+      "potionName": "Potion of Cure Paralysis",
+      "description": "Immediately removes paralysis from the target.",
+      "category": "Other"
+    },
+    "Restore Strength": {
+      "potionName": "Potion of Restore Strength",
+      "description": "Restores Strength lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Drain Health": {
+      "potionName": "Potion of Drain Health",
+      "description": "Temporarily drains the target's Health; if it reaches zero, they die.",
+      "category": "Other"
+    },
+    "Drain Fatigue": {
+      "potionName": "Potion of Drain Fatigue",
+      "description": "Temporarily drains the target's Fatigue.",
+      "category": "Other"
+    },
+    "Drain Agility": {
+      "potionName": "Potion of Drain Agility",
+      "description": "Temporarily drains the target's Agility.",
+      "category": "Other"
+    },
+    "Drain Speed": {
+      "potionName": "Potion of Drain Speed",
+      "description": "Temporarily drains the target's Speed.",
+      "category": "Other"
+    },
+    "Water Breathing": {
+      "potionName": "Potion of Water Breathing",
+      "description": "Allows you to breathe underwater for a time.",
+      "category": "Other"
+    },
+    "Detect Life": {
+      "potionName": "Potion of Detect Life",
+      "description": "Reveals nearby living creatures as glowing figures, even through obstacles.",
+      "category": "Other"
+    },
+    "Fortify Speed": {
+      "potionName": "Potion of Fortify Speed",
+      "description": "Temporarily increases your movement Speed.",
+      "category": "Fortify"
+    },
+    "Restore Willpower": {
+      "potionName": "Potion of Restore Willpower",
+      "description": "Restores Willpower lost to Damage Attribute effects.",
+      "category": "Restore"
+    },
+    "Fire Damage": {
+      "potionName": "Potion of Fire Damage",
+      "description": "Deals fire damage to the target's Health.",
+      "category": "Damage"
+    },
+    "Fortify Fatigue": {
+      "potionName": "Potion of Fortify Fatigue",
+      "description": "Temporarily increases your maximum Fatigue.",
+      "category": "Fortify"
+    }
+  },
+  "ingredients": {
+    "alkanet-flower": {
+      "name": "Alkanet Flower",
+      "potions": [
+        {
+          "effect": "Restore Intelligence",
+          "partners": [
+            "clouded-funnel-cap",
+            "corn",
+            "ironwood-nut",
+            "lady-s-smock-leaves"
+          ]
+        },
+        {
+          "effect": "Resist Poison",
+          "partners": [
+            "foxglove-nectar",
+            "mandrake-root",
+            "motherwort-sprig"
+          ]
+        },
+        {
+          "effect": "Light",
+          "partners": [
+            "milk-thistle-seeds",
+            "watermelon",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Damage Fatigue",
+          "partners": [
+            "green-stain-shelf-cap",
+            "ironwood-nut",
+            "lady-s-smock-leaves",
+            "motherwort-sprig",
+            "water-hyacinth-nectar"
+          ]
+        }
+      ]
+    },
+    "aloe-vera-leaves": {
+      "name": "Aloe Vera Leaves",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "cairn-bolete-cap",
+            "dragon-s-tongue",
+            "fly-amanita-cap",
+            "green-stain-shelf-cap",
+            "lady-s-mantle-leaves",
+            "lavender-sprig",
+            "mugwort-seeds"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "harrada",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "tobacco",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Invisibility",
+          "partners": [
+            "motherwort-sprig",
+            "redwort-flower",
+            "stinkhorn-cap",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "apple": {
+      "name": "Apple",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Luck",
+          "partners": [
+            "arrowroot",
+            "ginkgo-leaf",
+            "ginseng",
+            "lavender-sprig",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Fortify Willpower",
+          "partners": [
+            "lavender-sprig",
+            "mandrake-root"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "arrowroot": {
+      "name": "Arrowroot",
+      "potions": [
+        {
+          "effect": "Restore Agility",
+          "partners": [
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "fly-amanita-cap",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Damage Luck",
+          "partners": [
+            "apple",
+            "ginkgo-leaf",
+            "ginseng",
+            "lavender-sprig",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Fortify Strength",
+          "partners": [
+            "elf-cup-cap",
+            "garlic"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        }
+      ]
+    },
+    "bergamot-seeds": {
+      "name": "Bergamot Seeds",
+      "potions": [
+        {
+          "effect": "Resist Disease",
+          "partners": [
+            "foxglove-nectar",
+            "garlic"
+          ]
+        },
+        {
+          "effect": "Dispel",
+          "partners": [
+            "grapes",
+            "sacred-lotus-seeds",
+            "tobacco"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "harrada",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "tobacco",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Silence",
+          "partners": [
+            "harrada",
+            "motherwort-sprig",
+            "rice",
+            "white-seed-pod"
+          ]
+        }
+      ]
+    },
+    "blackberry": {
+      "name": "Blackberry",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Resist Shock",
+          "partners": [
+            "st-jahn-s-wort-nectar"
+          ]
+        },
+        {
+          "effect": "Fortify Endurance",
+          "partners": [
+            "cinnabar-polypore-yellow-cap",
+            "monkshood-root-pulp"
+          ]
+        },
+        {
+          "effect": "Restore Magicka",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "flax-seeds",
+            "steel-blue-entoloma-cap",
+            "stinkhorn-cap",
+            "water-hyacinth-nectar"
+          ]
+        }
+      ]
+    },
+    "bloodgrass": {
+      "name": "Bloodgrass",
+      "potions": [
+        {
+          "effect": "Chameleon",
+          "partners": [
+            "columbine-root-pulp",
+            "radish",
+            "st-jahn-s-wort-nectar"
+          ]
+        },
+        {
+          "effect": "Resist Paralysis",
+          "partners": [
+            "cairn-bolete-cap",
+            "foxglove-nectar",
+            "tobacco",
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Fortify Health",
+          "partners": [
+            "ironwood-nut",
+            "lady-s-smock-leaves",
+            "somnalius-frond",
+            "wheat-grain"
+          ]
+        }
+      ]
+    },
+    "bog-beacon-asco-cap": {
+      "name": "Bog Beacon Asco Cap",
+      "potions": [
+        {
+          "effect": "Restore Magicka",
+          "partners": [
+            "blackberry",
+            "flax-seeds",
+            "steel-blue-entoloma-cap",
+            "stinkhorn-cap",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "flax-seeds",
+            "orange",
+            "potato",
+            "summer-bolete-cap",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "cinnabar-polypore-red-cap",
+            "cinnabar-polypore-yellow-cap",
+            "emetic-russula-cap",
+            "leek",
+            "lettuce",
+            "pumpkin",
+            "summer-bolete-cap",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "carrot",
+            "cinnabar-polypore-red-cap",
+            "clouded-funnel-cap",
+            "emetic-russula-cap",
+            "lady-s-mantle-leaves",
+            "radish",
+            "somnalius-frond",
+            "summer-bolete-cap"
+          ]
+        }
+      ]
+    },
+    "cairn-bolete-cap": {
+      "name": "Cairn Bolete Cap",
+      "potions": [
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "aloe-vera-leaves",
+            "dragon-s-tongue",
+            "fly-amanita-cap",
+            "green-stain-shelf-cap",
+            "lady-s-mantle-leaves",
+            "lavender-sprig",
+            "mugwort-seeds"
+          ]
+        },
+        {
+          "effect": "Damage Intelligence",
+          "partners": [
+            "elf-cup-cap",
+            "fennel-seeds",
+            "monkshood-root-pulp",
+            "wisp-stalk-caps"
+          ]
+        },
+        {
+          "effect": "Resist Paralysis",
+          "partners": [
+            "bloodgrass",
+            "foxglove-nectar",
+            "tobacco",
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Shock Damage",
+          "partners": [
+            "fly-amanita-cap",
+            "ginkgo-leaf"
+          ]
+        }
+      ]
+    },
+    "carrot": {
+      "name": "Carrot",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Night-Eye",
+          "partners": [
+            "lady-s-mantle-leaves",
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Fortify Intelligence",
+          "partners": [
+            "clouded-funnel-cap"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "clouded-funnel-cap",
+            "emetic-russula-cap",
+            "lady-s-mantle-leaves",
+            "radish",
+            "somnalius-frond",
+            "summer-bolete-cap"
+          ]
+        }
+      ]
+    },
+    "cinnabar-polypore-red-cap": {
+      "name": "Cinnabar Polypore Red Cap",
+      "potions": [
+        {
+          "effect": "Restore Agility",
+          "partners": [
+            "arrowroot",
+            "emetic-russula-cap",
+            "fly-amanita-cap",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "emetic-russula-cap",
+            "flax-seeds",
+            "orange",
+            "potato",
+            "summer-bolete-cap",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-yellow-cap",
+            "emetic-russula-cap",
+            "leek",
+            "lettuce",
+            "pumpkin",
+            "summer-bolete-cap",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "carrot",
+            "clouded-funnel-cap",
+            "emetic-russula-cap",
+            "lady-s-mantle-leaves",
+            "radish",
+            "somnalius-frond",
+            "summer-bolete-cap"
+          ]
+        }
+      ]
+    },
+    "cinnabar-polypore-yellow-cap": {
+      "name": "Cinnabar Polypore Yellow Cap",
+      "potions": [
+        {
+          "effect": "Restore Endurance",
+          "partners": [
+            "tiger-lily-nectar"
+          ]
+        },
+        {
+          "effect": "Fortify Endurance",
+          "partners": [
+            "blackberry",
+            "monkshood-root-pulp"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "leek",
+            "lettuce",
+            "pumpkin",
+            "summer-bolete-cap",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Reflect Spell",
+          "partners": []
+        }
+      ]
+    },
+    "clouded-funnel-cap": {
+      "name": "Clouded Funnel Cap",
+      "potions": [
+        {
+          "effect": "Restore Intelligence",
+          "partners": [
+            "alkanet-flower",
+            "corn",
+            "ironwood-nut",
+            "lady-s-smock-leaves"
+          ]
+        },
+        {
+          "effect": "Fortify Intelligence",
+          "partners": [
+            "carrot"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "carrot",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "lady-s-mantle-leaves",
+            "radish",
+            "somnalius-frond",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "fennel-seeds",
+            "harrada",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "tobacco",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "columbine-root-pulp": {
+      "name": "Columbine Root Pulp",
+      "potions": [
+        {
+          "effect": "Restore Personality",
+          "partners": [
+            "lavender-sprig",
+            "primrose-leaves"
+          ]
+        },
+        {
+          "effect": "Resist Frost",
+          "partners": [
+            "dryad-saddle-polypore-cap",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "steel-blue-entoloma-cap"
+          ]
+        },
+        {
+          "effect": "Fortify Magicka",
+          "partners": [
+            "ginkgo-leaf",
+            "ginseng",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Chameleon",
+          "partners": [
+            "bloodgrass",
+            "radish",
+            "st-jahn-s-wort-nectar"
+          ]
+        }
+      ]
+    },
+    "corn": {
+      "name": "Corn",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Restore Intelligence",
+          "partners": [
+            "alkanet-flower",
+            "clouded-funnel-cap",
+            "ironwood-nut",
+            "lady-s-smock-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Agility",
+          "partners": [
+            "garlic",
+            "mandrake-root",
+            "pumpkin",
+            "rice"
+          ]
+        },
+        {
+          "effect": "Shock Shield",
+          "partners": [
+            "rice"
+          ]
+        }
+      ]
+    },
+    "dragon-s-tongue": {
+      "name": "Dragon's Tongue",
+      "potions": [
+        {
+          "effect": "Resist Fire",
+          "partners": [
+            "ironwood-nut",
+            "lady-s-smock-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "aloe-vera-leaves",
+            "cairn-bolete-cap",
+            "fly-amanita-cap",
+            "green-stain-shelf-cap",
+            "lady-s-mantle-leaves",
+            "lavender-sprig",
+            "mugwort-seeds"
+          ]
+        },
+        {
+          "effect": "Fire Shield",
+          "partners": [
+            "lettuce"
+          ]
+        }
+      ]
+    },
+    "dryad-saddle-polypore-cap": {
+      "name": "Dryad Saddle Polypore Cap",
+      "potions": [
+        {
+          "effect": "Restore Luck",
+          "partners": [
+            "foxglove-nectar",
+            "green-stain-shelf-cap",
+            "lettuce"
+          ]
+        },
+        {
+          "effect": "Resist Frost",
+          "partners": [
+            "columbine-root-pulp",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "steel-blue-entoloma-cap"
+          ]
+        },
+        {
+          "effect": "Damage Speed",
+          "partners": [
+            "green-stain-cup-cap",
+            "pear",
+            "peony-seeds"
+          ]
+        },
+        {
+          "effect": "Frost Damage",
+          "partners": [
+            "milk-thistle-seeds"
+          ]
+        }
+      ]
+    },
+    "elf-cup-cap": {
+      "name": "Elf Cup Cap",
+      "potions": [
+        {
+          "effect": "Damage Willpower",
+          "partners": [
+            "morning-glory-root-pulp",
+            "tiger-lily-nectar",
+            "wisp-stalk-caps"
+          ]
+        },
+        {
+          "effect": "Cure Disease",
+          "partners": [
+            "mandrake-root"
+          ]
+        },
+        {
+          "effect": "Fortify Strength",
+          "partners": [
+            "arrowroot",
+            "garlic"
+          ]
+        },
+        {
+          "effect": "Damage Intelligence",
+          "partners": [
+            "cairn-bolete-cap",
+            "fennel-seeds",
+            "monkshood-root-pulp",
+            "wisp-stalk-caps"
+          ]
+        }
+      ]
+    },
+    "emetic-russula-cap": {
+      "name": "Emetic Russula Cap",
+      "potions": [
+        {
+          "effect": "Restore Agility",
+          "partners": [
+            "arrowroot",
+            "cinnabar-polypore-red-cap",
+            "fly-amanita-cap",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "flax-seeds",
+            "orange",
+            "potato",
+            "summer-bolete-cap",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "cinnabar-polypore-yellow-cap",
+            "leek",
+            "lettuce",
+            "pumpkin",
+            "summer-bolete-cap",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "carrot",
+            "cinnabar-polypore-red-cap",
+            "clouded-funnel-cap",
+            "lady-s-mantle-leaves",
+            "radish",
+            "somnalius-frond",
+            "summer-bolete-cap"
+          ]
+        }
+      ]
+    },
+    "fennel-seeds": {
+      "name": "Fennel Seeds",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Intelligence",
+          "partners": [
+            "cairn-bolete-cap",
+            "elf-cup-cap",
+            "monkshood-root-pulp",
+            "wisp-stalk-caps"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "harrada",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "tobacco",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Paralyze",
+          "partners": [
+            "harrada",
+            "milk-thistle-seeds"
+          ]
+        }
+      ]
+    },
+    "flax-seeds": {
+      "name": "Flax Seeds",
+      "potions": [
+        {
+          "effect": "Restore Magicka",
+          "partners": [
+            "blackberry",
+            "bog-beacon-asco-cap",
+            "steel-blue-entoloma-cap",
+            "stinkhorn-cap",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Feather",
+          "partners": [
+            "lady-s-mantle-leaves",
+            "sacred-lotus-seeds",
+            "somnalius-frond"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "orange",
+            "potato",
+            "summer-bolete-cap",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "fly-amanita-cap": {
+      "name": "Fly Amanita Cap",
+      "potions": [
+        {
+          "effect": "Restore Agility",
+          "partners": [
+            "arrowroot",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "aloe-vera-leaves",
+            "cairn-bolete-cap",
+            "dragon-s-tongue",
+            "green-stain-shelf-cap",
+            "lady-s-mantle-leaves",
+            "lavender-sprig",
+            "mugwort-seeds"
+          ]
+        },
+        {
+          "effect": "Shock Damage",
+          "partners": [
+            "cairn-bolete-cap",
+            "ginkgo-leaf"
+          ]
+        }
+      ]
+    },
+    "foxglove-nectar": {
+      "name": "Foxglove Nectar",
+      "potions": [
+        {
+          "effect": "Resist Poison",
+          "partners": [
+            "alkanet-flower",
+            "mandrake-root",
+            "motherwort-sprig"
+          ]
+        },
+        {
+          "effect": "Resist Paralysis",
+          "partners": [
+            "bloodgrass",
+            "cairn-bolete-cap",
+            "tobacco",
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Restore Luck",
+          "partners": [
+            "dryad-saddle-polypore-cap",
+            "green-stain-shelf-cap",
+            "lettuce"
+          ]
+        },
+        {
+          "effect": "Resist Disease",
+          "partners": [
+            "bergamot-seeds",
+            "garlic"
+          ]
+        }
+      ]
+    },
+    "garlic": {
+      "name": "Garlic",
+      "potions": [
+        {
+          "effect": "Resist Disease",
+          "partners": [
+            "bergamot-seeds",
+            "foxglove-nectar"
+          ]
+        },
+        {
+          "effect": "Damage Agility",
+          "partners": [
+            "corn",
+            "mandrake-root",
+            "pumpkin",
+            "rice"
+          ]
+        },
+        {
+          "effect": "Frost Shield",
+          "partners": [
+            "morning-glory-root-pulp",
+            "potato"
+          ]
+        },
+        {
+          "effect": "Fortify Strength",
+          "partners": [
+            "arrowroot",
+            "elf-cup-cap"
+          ]
+        }
+      ]
+    },
+    "ginkgo-leaf": {
+      "name": "Ginkgo Leaf",
+      "potions": [
+        {
+          "effect": "Restore Speed",
+          "partners": [
+            "somnalius-frond"
+          ]
+        },
+        {
+          "effect": "Fortify Magicka",
+          "partners": [
+            "columbine-root-pulp",
+            "ginseng",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Damage Luck",
+          "partners": [
+            "apple",
+            "arrowroot",
+            "ginseng",
+            "lavender-sprig",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Shock Damage",
+          "partners": [
+            "cairn-bolete-cap",
+            "fly-amanita-cap"
+          ]
+        }
+      ]
+    },
+    "ginseng": {
+      "name": "Ginseng",
+      "potions": [
+        {
+          "effect": "Damage Luck",
+          "partners": [
+            "apple",
+            "arrowroot",
+            "ginkgo-leaf",
+            "lavender-sprig",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Cure Poison",
+          "partners": [
+            "redwort-flower",
+            "st-jahn-s-wort-nectar",
+            "strawberry"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Fortify Magicka",
+          "partners": [
+            "columbine-root-pulp",
+            "ginkgo-leaf",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        }
+      ]
+    },
+    "grapes": {
+      "name": "Grapes",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Water Walking",
+          "partners": [
+            "stinkhorn-cap",
+            "tiger-lily-nectar"
+          ]
+        },
+        {
+          "effect": "Dispel",
+          "partners": [
+            "bergamot-seeds",
+            "sacred-lotus-seeds",
+            "tobacco"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "green-stain-cup-cap": {
+      "name": "Green Stain Cup Cap",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Speed",
+          "partners": [
+            "dryad-saddle-polypore-cap",
+            "pear",
+            "peony-seeds"
+          ]
+        },
+        {
+          "effect": "Reflect Damage",
+          "partners": [
+            "strawberry"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "green-stain-shelf-cap": {
+      "name": "Green Stain Shelf Cap",
+      "potions": [
+        {
+          "effect": "Restore Luck",
+          "partners": [
+            "dryad-saddle-polypore-cap",
+            "foxglove-nectar",
+            "lettuce"
+          ]
+        },
+        {
+          "effect": "Fortify Luck",
+          "partners": [
+            "primrose-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Fatigue",
+          "partners": [
+            "alkanet-flower",
+            "ironwood-nut",
+            "lady-s-smock-leaves",
+            "motherwort-sprig",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "aloe-vera-leaves",
+            "cairn-bolete-cap",
+            "dragon-s-tongue",
+            "fly-amanita-cap",
+            "lady-s-mantle-leaves",
+            "lavender-sprig",
+            "mugwort-seeds"
+          ]
+        }
+      ]
+    },
+    "harrada": {
+      "name": "Harrada",
+      "potions": [
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "tobacco",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Silence",
+          "partners": [
+            "bergamot-seeds",
+            "motherwort-sprig",
+            "rice",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Paralyze",
+          "partners": [
+            "fennel-seeds",
+            "milk-thistle-seeds"
+          ]
+        }
+      ]
+    },
+    "ironwood-nut": {
+      "name": "Ironwood Nut",
+      "potions": [
+        {
+          "effect": "Restore Intelligence",
+          "partners": [
+            "alkanet-flower",
+            "clouded-funnel-cap",
+            "corn",
+            "lady-s-smock-leaves"
+          ]
+        },
+        {
+          "effect": "Resist Fire",
+          "partners": [
+            "dragon-s-tongue",
+            "lady-s-smock-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Fatigue",
+          "partners": [
+            "alkanet-flower",
+            "green-stain-shelf-cap",
+            "lady-s-smock-leaves",
+            "motherwort-sprig",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Fortify Health",
+          "partners": [
+            "bloodgrass",
+            "lady-s-smock-leaves",
+            "somnalius-frond",
+            "wheat-grain"
+          ]
+        }
+      ]
+    },
+    "lady-s-mantle-leaves": {
+      "name": "Lady's Mantle Leaves",
+      "potions": [
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "aloe-vera-leaves",
+            "cairn-bolete-cap",
+            "dragon-s-tongue",
+            "fly-amanita-cap",
+            "green-stain-shelf-cap",
+            "lavender-sprig",
+            "mugwort-seeds"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "carrot",
+            "cinnabar-polypore-red-cap",
+            "clouded-funnel-cap",
+            "emetic-russula-cap",
+            "radish",
+            "somnalius-frond",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Night-Eye",
+          "partners": [
+            "carrot",
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Feather",
+          "partners": [
+            "flax-seeds",
+            "sacred-lotus-seeds",
+            "somnalius-frond"
+          ]
+        }
+      ]
+    },
+    "lady-s-smock-leaves": {
+      "name": "Lady's Smock Leaves",
+      "potions": [
+        {
+          "effect": "Restore Intelligence",
+          "partners": [
+            "alkanet-flower",
+            "clouded-funnel-cap",
+            "corn",
+            "ironwood-nut"
+          ]
+        },
+        {
+          "effect": "Resist Fire",
+          "partners": [
+            "dragon-s-tongue",
+            "ironwood-nut"
+          ]
+        },
+        {
+          "effect": "Damage Fatigue",
+          "partners": [
+            "alkanet-flower",
+            "green-stain-shelf-cap",
+            "ironwood-nut",
+            "motherwort-sprig",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Fortify Health",
+          "partners": [
+            "bloodgrass",
+            "ironwood-nut",
+            "somnalius-frond",
+            "wheat-grain"
+          ]
+        }
+      ]
+    },
+    "lavender-sprig": {
+      "name": "Lavender Sprig",
+      "potions": [
+        {
+          "effect": "Restore Personality",
+          "partners": [
+            "columbine-root-pulp",
+            "primrose-leaves"
+          ]
+        },
+        {
+          "effect": "Fortify Willpower",
+          "partners": [
+            "apple",
+            "mandrake-root"
+          ]
+        },
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "aloe-vera-leaves",
+            "cairn-bolete-cap",
+            "dragon-s-tongue",
+            "fly-amanita-cap",
+            "green-stain-shelf-cap",
+            "lady-s-mantle-leaves",
+            "mugwort-seeds"
+          ]
+        },
+        {
+          "effect": "Damage Luck",
+          "partners": [
+            "apple",
+            "arrowroot",
+            "ginkgo-leaf",
+            "ginseng",
+            "nightshade",
+            "water-hyacinth-nectar"
+          ]
+        }
+      ]
+    },
+    "leek": {
+      "name": "Leek",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Fortify Agility",
+          "partners": []
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "cinnabar-polypore-yellow-cap",
+            "emetic-russula-cap",
+            "lettuce",
+            "pumpkin",
+            "summer-bolete-cap",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Strength",
+          "partners": [
+            "primrose-leaves",
+            "tiger-lily-nectar"
+          ]
+        }
+      ]
+    },
+    "lettuce": {
+      "name": "Lettuce",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Restore Luck",
+          "partners": [
+            "dryad-saddle-polypore-cap",
+            "foxglove-nectar",
+            "green-stain-shelf-cap"
+          ]
+        },
+        {
+          "effect": "Fire Shield",
+          "partners": [
+            "dragon-s-tongue"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "cinnabar-polypore-yellow-cap",
+            "emetic-russula-cap",
+            "leek",
+            "pumpkin",
+            "summer-bolete-cap",
+            "wheat-grain"
+          ]
+        }
+      ]
+    },
+    "mandrake-root": {
+      "name": "Mandrake Root",
+      "potions": [
+        {
+          "effect": "Cure Disease",
+          "partners": [
+            "elf-cup-cap"
+          ]
+        },
+        {
+          "effect": "Resist Poison",
+          "partners": [
+            "alkanet-flower",
+            "foxglove-nectar",
+            "motherwort-sprig"
+          ]
+        },
+        {
+          "effect": "Damage Agility",
+          "partners": [
+            "corn",
+            "garlic",
+            "pumpkin",
+            "rice"
+          ]
+        },
+        {
+          "effect": "Fortify Willpower",
+          "partners": [
+            "apple",
+            "lavender-sprig"
+          ]
+        }
+      ]
+    },
+    "milk-thistle-seeds": {
+      "name": "Milk Thistle Seeds",
+      "potions": [
+        {
+          "effect": "Light",
+          "partners": [
+            "alkanet-flower",
+            "watermelon",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Frost Damage",
+          "partners": [
+            "dryad-saddle-polypore-cap"
+          ]
+        },
+        {
+          "effect": "Cure Paralysis",
+          "partners": [
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Paralyze",
+          "partners": [
+            "fennel-seeds",
+            "harrada"
+          ]
+        }
+      ]
+    },
+    "monkshood-root-pulp": {
+      "name": "Monkshood Root Pulp",
+      "potions": [
+        {
+          "effect": "Restore Strength",
+          "partners": [
+            "peony-seeds",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Damage Intelligence",
+          "partners": [
+            "cairn-bolete-cap",
+            "elf-cup-cap",
+            "fennel-seeds",
+            "wisp-stalk-caps"
+          ]
+        },
+        {
+          "effect": "Fortify Endurance",
+          "partners": [
+            "blackberry",
+            "cinnabar-polypore-yellow-cap"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        }
+      ]
+    },
+    "morning-glory-root-pulp": {
+      "name": "Morning Glory Root Pulp",
+      "potions": [
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Damage Willpower",
+          "partners": [
+            "elf-cup-cap",
+            "tiger-lily-nectar",
+            "wisp-stalk-caps"
+          ]
+        },
+        {
+          "effect": "Frost Shield",
+          "partners": [
+            "garlic",
+            "potato"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "harrada",
+            "spiddal-stick",
+            "tobacco",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "motherwort-sprig": {
+      "name": "Motherwort Sprig",
+      "potions": [
+        {
+          "effect": "Resist Poison",
+          "partners": [
+            "alkanet-flower",
+            "foxglove-nectar",
+            "mandrake-root"
+          ]
+        },
+        {
+          "effect": "Damage Fatigue",
+          "partners": [
+            "alkanet-flower",
+            "green-stain-shelf-cap",
+            "ironwood-nut",
+            "lady-s-smock-leaves",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Silence",
+          "partners": [
+            "bergamot-seeds",
+            "harrada",
+            "rice",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Invisibility",
+          "partners": [
+            "aloe-vera-leaves",
+            "redwort-flower",
+            "stinkhorn-cap",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "mugwort-seeds": {
+      "name": "Mugwort Seeds",
+      "potions": [
+        {
+          "effect": "Restore Health",
+          "partners": [
+            "aloe-vera-leaves",
+            "cairn-bolete-cap",
+            "dragon-s-tongue",
+            "fly-amanita-cap",
+            "green-stain-shelf-cap",
+            "lady-s-mantle-leaves",
+            "lavender-sprig"
+          ]
+        }
+      ]
+    },
+    "nightshade": {
+      "name": "Nightshade",
+      "potions": [
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Damage Luck",
+          "partners": [
+            "apple",
+            "arrowroot",
+            "ginkgo-leaf",
+            "ginseng",
+            "lavender-sprig",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Fortify Magicka",
+          "partners": [
+            "columbine-root-pulp",
+            "ginkgo-leaf",
+            "ginseng",
+            "water-hyacinth-nectar"
+          ]
+        }
+      ]
+    },
+    "nirnroot": {
+      "name": "Nirnroot",
+      "potions": [
+        {
+          "effect": "Drain Health",
+          "partners": []
+        },
+        {
+          "effect": "Drain Fatigue",
+          "partners": []
+        },
+        {
+          "effect": "Drain Agility",
+          "partners": []
+        },
+        {
+          "effect": "Drain Speed",
+          "partners": []
+        }
+      ]
+    },
+    "onion": {
+      "name": "Onion",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Water Breathing",
+          "partners": [
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Detect Life",
+          "partners": [
+            "orange",
+            "pumpkin",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "orange": {
+      "name": "Orange",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Detect Life",
+          "partners": [
+            "onion",
+            "pumpkin",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "flax-seeds",
+            "potato",
+            "summer-bolete-cap",
+            "tomato"
+          ]
+        }
+      ]
+    },
+    "pear": {
+      "name": "Pear",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Speed",
+          "partners": [
+            "dryad-saddle-polypore-cap",
+            "green-stain-cup-cap",
+            "peony-seeds"
+          ]
+        },
+        {
+          "effect": "Fortify Speed",
+          "partners": [
+            "wisp-stalk-caps"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "peony-seeds": {
+      "name": "Peony Seeds",
+      "potions": [
+        {
+          "effect": "Restore Strength",
+          "partners": [
+            "monkshood-root-pulp",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Speed",
+          "partners": [
+            "dryad-saddle-polypore-cap",
+            "green-stain-cup-cap",
+            "pear"
+          ]
+        },
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        }
+      ]
+    },
+    "potato": {
+      "name": "Potato",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "flax-seeds",
+            "orange",
+            "summer-bolete-cap",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Frost Shield",
+          "partners": [
+            "garlic",
+            "morning-glory-root-pulp"
+          ]
+        }
+      ]
+    },
+    "primrose-leaves": {
+      "name": "Primrose Leaves",
+      "potions": [
+        {
+          "effect": "Restore Willpower",
+          "partners": []
+        },
+        {
+          "effect": "Restore Personality",
+          "partners": [
+            "columbine-root-pulp",
+            "lavender-sprig"
+          ]
+        },
+        {
+          "effect": "Fortify Luck",
+          "partners": [
+            "green-stain-shelf-cap"
+          ]
+        },
+        {
+          "effect": "Damage Strength",
+          "partners": [
+            "leek",
+            "tiger-lily-nectar"
+          ]
+        }
+      ]
+    },
+    "pumpkin": {
+      "name": "Pumpkin",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Agility",
+          "partners": [
+            "corn",
+            "garlic",
+            "mandrake-root",
+            "rice"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "cinnabar-polypore-yellow-cap",
+            "emetic-russula-cap",
+            "leek",
+            "lettuce",
+            "summer-bolete-cap",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Detect Life",
+          "partners": [
+            "onion",
+            "orange",
+            "tomato"
+          ]
+        }
+      ]
+    },
+    "radish": {
+      "name": "Radish",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "carrot",
+            "cinnabar-polypore-red-cap",
+            "clouded-funnel-cap",
+            "emetic-russula-cap",
+            "lady-s-mantle-leaves",
+            "somnalius-frond",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Chameleon",
+          "partners": [
+            "bloodgrass",
+            "columbine-root-pulp",
+            "st-jahn-s-wort-nectar"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        }
+      ]
+    },
+    "redwort-flower": {
+      "name": "Redwort Flower",
+      "potions": [
+        {
+          "effect": "Resist Frost",
+          "partners": [
+            "columbine-root-pulp",
+            "dryad-saddle-polypore-cap",
+            "sacred-lotus-seeds",
+            "steel-blue-entoloma-cap"
+          ]
+        },
+        {
+          "effect": "Cure Poison",
+          "partners": [
+            "ginseng",
+            "st-jahn-s-wort-nectar",
+            "strawberry"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Invisibility",
+          "partners": [
+            "aloe-vera-leaves",
+            "motherwort-sprig",
+            "stinkhorn-cap",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "rice": {
+      "name": "Rice",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Silence",
+          "partners": [
+            "bergamot-seeds",
+            "harrada",
+            "motherwort-sprig",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Shock Shield",
+          "partners": [
+            "corn"
+          ]
+        },
+        {
+          "effect": "Damage Agility",
+          "partners": [
+            "corn",
+            "garlic",
+            "mandrake-root",
+            "pumpkin"
+          ]
+        }
+      ]
+    },
+    "sacred-lotus-seeds": {
+      "name": "Sacred Lotus Seeds",
+      "potions": [
+        {
+          "effect": "Resist Frost",
+          "partners": [
+            "columbine-root-pulp",
+            "dryad-saddle-polypore-cap",
+            "redwort-flower",
+            "steel-blue-entoloma-cap"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Feather",
+          "partners": [
+            "flax-seeds",
+            "lady-s-mantle-leaves",
+            "somnalius-frond"
+          ]
+        },
+        {
+          "effect": "Dispel",
+          "partners": [
+            "bergamot-seeds",
+            "grapes",
+            "tobacco"
+          ]
+        }
+      ]
+    },
+    "somnalius-frond": {
+      "name": "Somnalius Frond",
+      "potions": [
+        {
+          "effect": "Restore Speed",
+          "partners": [
+            "ginkgo-leaf"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "carrot",
+            "cinnabar-polypore-red-cap",
+            "clouded-funnel-cap",
+            "emetic-russula-cap",
+            "lady-s-mantle-leaves",
+            "radish",
+            "summer-bolete-cap"
+          ]
+        },
+        {
+          "effect": "Fortify Health",
+          "partners": [
+            "bloodgrass",
+            "ironwood-nut",
+            "lady-s-smock-leaves",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Feather",
+          "partners": [
+            "flax-seeds",
+            "lady-s-mantle-leaves",
+            "sacred-lotus-seeds"
+          ]
+        }
+      ]
+    },
+    "spiddal-stick": {
+      "name": "Spiddal Stick",
+      "potions": [
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "harrada",
+            "morning-glory-root-pulp",
+            "tobacco",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Fire Damage",
+          "partners": [
+            "steel-blue-entoloma-cap"
+          ]
+        },
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        }
+      ]
+    },
+    "st-jahn-s-wort-nectar": {
+      "name": "St. Jahn's Wort Nectar",
+      "potions": [
+        {
+          "effect": "Resist Shock",
+          "partners": [
+            "blackberry"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Cure Poison",
+          "partners": [
+            "ginseng",
+            "redwort-flower",
+            "strawberry"
+          ]
+        },
+        {
+          "effect": "Chameleon",
+          "partners": [
+            "bloodgrass",
+            "columbine-root-pulp",
+            "radish"
+          ]
+        }
+      ]
+    },
+    "steel-blue-entoloma-cap": {
+      "name": "Steel-Blue Entoloma Cap",
+      "potions": [
+        {
+          "effect": "Restore Magicka",
+          "partners": [
+            "blackberry",
+            "bog-beacon-asco-cap",
+            "flax-seeds",
+            "stinkhorn-cap",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Fire Damage",
+          "partners": [
+            "spiddal-stick"
+          ]
+        },
+        {
+          "effect": "Resist Frost",
+          "partners": [
+            "columbine-root-pulp",
+            "dryad-saddle-polypore-cap",
+            "redwort-flower",
+            "sacred-lotus-seeds"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "tomato",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        }
+      ]
+    },
+    "stinkhorn-cap": {
+      "name": "Stinkhorn Cap",
+      "potions": [
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Restore Magicka",
+          "partners": [
+            "blackberry",
+            "bog-beacon-asco-cap",
+            "flax-seeds",
+            "steel-blue-entoloma-cap",
+            "water-hyacinth-nectar"
+          ]
+        },
+        {
+          "effect": "Water Walking",
+          "partners": [
+            "grapes",
+            "tiger-lily-nectar"
+          ]
+        },
+        {
+          "effect": "Invisibility",
+          "partners": [
+            "aloe-vera-leaves",
+            "motherwort-sprig",
+            "redwort-flower",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "strawberry": {
+      "name": "Strawberry",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "tobacco",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Cure Poison",
+          "partners": [
+            "ginseng",
+            "redwort-flower",
+            "st-jahn-s-wort-nectar"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "watermelon",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Reflect Damage",
+          "partners": [
+            "green-stain-cup-cap"
+          ]
+        }
+      ]
+    },
+    "summer-bolete-cap": {
+      "name": "Summer Bolete Cap",
+      "potions": [
+        {
+          "effect": "Restore Agility",
+          "partners": [
+            "arrowroot",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "fly-amanita-cap"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "flax-seeds",
+            "orange",
+            "potato",
+            "tomato"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "cinnabar-polypore-yellow-cap",
+            "emetic-russula-cap",
+            "leek",
+            "lettuce",
+            "pumpkin",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Damage Endurance",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "carrot",
+            "cinnabar-polypore-red-cap",
+            "clouded-funnel-cap",
+            "emetic-russula-cap",
+            "lady-s-mantle-leaves",
+            "radish",
+            "somnalius-frond"
+          ]
+        }
+      ]
+    },
+    "tiger-lily-nectar": {
+      "name": "Tiger Lily Nectar",
+      "potions": [
+        {
+          "effect": "Restore Endurance",
+          "partners": [
+            "cinnabar-polypore-yellow-cap"
+          ]
+        },
+        {
+          "effect": "Damage Strength",
+          "partners": [
+            "leek",
+            "primrose-leaves"
+          ]
+        },
+        {
+          "effect": "Water Walking",
+          "partners": [
+            "grapes",
+            "stinkhorn-cap"
+          ]
+        },
+        {
+          "effect": "Damage Willpower",
+          "partners": [
+            "elf-cup-cap",
+            "morning-glory-root-pulp",
+            "wisp-stalk-caps"
+          ]
+        }
+      ]
+    },
+    "tobacco": {
+      "name": "Tobacco",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tomato",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Resist Paralysis",
+          "partners": [
+            "bloodgrass",
+            "cairn-bolete-cap",
+            "foxglove-nectar",
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "harrada",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "wheat-grain",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Dispel",
+          "partners": [
+            "bergamot-seeds",
+            "grapes",
+            "sacred-lotus-seeds"
+          ]
+        }
+      ]
+    },
+    "tomato": {
+      "name": "Tomato",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "watermelon",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Detect Life",
+          "partners": [
+            "onion",
+            "orange",
+            "pumpkin"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "viper-s-bugloss-leaves",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Shield",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "emetic-russula-cap",
+            "flax-seeds",
+            "orange",
+            "potato",
+            "summer-bolete-cap"
+          ]
+        }
+      ]
+    },
+    "viper-s-bugloss-leaves": {
+      "name": "Viper's Bugloss Leaves",
+      "potions": [
+        {
+          "effect": "Resist Paralysis",
+          "partners": [
+            "bloodgrass",
+            "cairn-bolete-cap",
+            "foxglove-nectar",
+            "tobacco"
+          ]
+        },
+        {
+          "effect": "Night-Eye",
+          "partners": [
+            "carrot",
+            "lady-s-mantle-leaves"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Cure Paralysis",
+          "partners": [
+            "milk-thistle-seeds"
+          ]
+        }
+      ]
+    },
+    "water-hyacinth-nectar": {
+      "name": "Water Hyacinth Nectar",
+      "potions": [
+        {
+          "effect": "Damage Luck",
+          "partners": [
+            "apple",
+            "arrowroot",
+            "ginkgo-leaf",
+            "ginseng",
+            "lavender-sprig",
+            "nightshade"
+          ]
+        },
+        {
+          "effect": "Damage Fatigue",
+          "partners": [
+            "alkanet-flower",
+            "green-stain-shelf-cap",
+            "ironwood-nut",
+            "lady-s-smock-leaves",
+            "motherwort-sprig"
+          ]
+        },
+        {
+          "effect": "Restore Magicka",
+          "partners": [
+            "blackberry",
+            "bog-beacon-asco-cap",
+            "flax-seeds",
+            "steel-blue-entoloma-cap",
+            "stinkhorn-cap"
+          ]
+        },
+        {
+          "effect": "Fortify Magicka",
+          "partners": [
+            "columbine-root-pulp",
+            "ginkgo-leaf",
+            "ginseng",
+            "nightshade"
+          ]
+        }
+      ]
+    },
+    "watermelon": {
+      "name": "Watermelon",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "wheat-grain"
+          ]
+        },
+        {
+          "effect": "Light",
+          "partners": [
+            "alkanet-flower",
+            "milk-thistle-seeds",
+            "white-seed-pod"
+          ]
+        },
+        {
+          "effect": "Burden",
+          "partners": [
+            "arrowroot",
+            "bloodgrass",
+            "fly-amanita-cap",
+            "ginseng",
+            "monkshood-root-pulp",
+            "morning-glory-root-pulp",
+            "nightshade",
+            "orange",
+            "potato",
+            "radish",
+            "steel-blue-entoloma-cap",
+            "tomato",
+            "viper-s-bugloss-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "wisp-stalk-caps",
+            "wormwood-leaves"
+          ]
+        }
+      ]
+    },
+    "wheat-grain": {
+      "name": "Wheat Grain",
+      "potions": [
+        {
+          "effect": "Restore Fatigue",
+          "partners": [
+            "aloe-vera-leaves",
+            "apple",
+            "blackberry",
+            "carrot",
+            "corn",
+            "fennel-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "leek",
+            "lettuce",
+            "onion",
+            "orange",
+            "pear",
+            "peony-seeds",
+            "potato",
+            "pumpkin",
+            "radish",
+            "rice",
+            "spiddal-stick",
+            "strawberry",
+            "tobacco",
+            "tomato",
+            "watermelon"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "harrada",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "tobacco",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Fortify Health",
+          "partners": [
+            "bloodgrass",
+            "ironwood-nut",
+            "lady-s-smock-leaves",
+            "somnalius-frond"
+          ]
+        },
+        {
+          "effect": "Damage Personality",
+          "partners": [
+            "bog-beacon-asco-cap",
+            "cinnabar-polypore-red-cap",
+            "cinnabar-polypore-yellow-cap",
+            "emetic-russula-cap",
+            "leek",
+            "lettuce",
+            "pumpkin",
+            "summer-bolete-cap"
+          ]
+        }
+      ]
+    },
+    "white-seed-pod": {
+      "name": "White Seed Pod",
+      "potions": [
+        {
+          "effect": "Restore Strength",
+          "partners": [
+            "monkshood-root-pulp",
+            "peony-seeds"
+          ]
+        },
+        {
+          "effect": "Water Breathing",
+          "partners": [
+            "onion"
+          ]
+        },
+        {
+          "effect": "Silence",
+          "partners": [
+            "bergamot-seeds",
+            "harrada",
+            "motherwort-sprig",
+            "rice"
+          ]
+        },
+        {
+          "effect": "Light",
+          "partners": [
+            "alkanet-flower",
+            "milk-thistle-seeds",
+            "watermelon"
+          ]
+        }
+      ]
+    },
+    "wisp-stalk-caps": {
+      "name": "Wisp Stalk Caps",
+      "potions": [
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wormwood-leaves"
+          ]
+        },
+        {
+          "effect": "Damage Willpower",
+          "partners": [
+            "elf-cup-cap",
+            "morning-glory-root-pulp",
+            "tiger-lily-nectar"
+          ]
+        },
+        {
+          "effect": "Damage Intelligence",
+          "partners": [
+            "cairn-bolete-cap",
+            "elf-cup-cap",
+            "fennel-seeds",
+            "monkshood-root-pulp"
+          ]
+        },
+        {
+          "effect": "Fortify Speed",
+          "partners": [
+            "pear"
+          ]
+        }
+      ]
+    },
+    "wormwood-leaves": {
+      "name": "Wormwood Leaves",
+      "potions": [
+        {
+          "effect": "Fortify Fatigue",
+          "partners": []
+        },
+        {
+          "effect": "Invisibility",
+          "partners": [
+            "aloe-vera-leaves",
+            "motherwort-sprig",
+            "redwort-flower",
+            "stinkhorn-cap"
+          ]
+        },
+        {
+          "effect": "Damage Health",
+          "partners": [
+            "apple",
+            "dragon-s-tongue",
+            "flax-seeds",
+            "grapes",
+            "green-stain-cup-cap",
+            "harrada",
+            "nightshade",
+            "onion",
+            "pear",
+            "peony-seeds",
+            "redwort-flower",
+            "sacred-lotus-seeds",
+            "spiddal-stick",
+            "st-jahn-s-wort-nectar",
+            "stinkhorn-cap",
+            "strawberry",
+            "watermelon",
+            "wisp-stalk-caps"
+          ]
+        },
+        {
+          "effect": "Damage Magicka",
+          "partners": [
+            "aloe-vera-leaves",
+            "bergamot-seeds",
+            "clouded-funnel-cap",
+            "fennel-seeds",
+            "harrada",
+            "morning-glory-root-pulp",
+            "spiddal-stick",
+            "tobacco",
+            "wheat-grain"
+          ]
+        }
+      ]
+    }
+  }
+}

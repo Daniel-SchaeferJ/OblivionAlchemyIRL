@@ -18,7 +18,7 @@ export function SiteHeader() {
               <path d="M12 16.5V21M8.5 19.2c.8-1 2-1.7 3.5-2 1.5.3 2.7 1 3.5 2" strokeLinecap="round" />
             </svg>
           </span>
-          <span className="flex flex-col whitespace-nowrap leading-tight">
+          <span className="flex flex-col whitespace-nowrap leading-tight max-[359px]:hidden">
             <span className="font-display text-[12px] font-semibold tracking-[0.07em] text-parchment sm:text-[15px] sm:tracking-[0.14em]">
               OBLIVION ALCHEMY
             </span>

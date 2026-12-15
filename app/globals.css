@@ -98,3 +98,66 @@ body {
     animation: none;
   }
 }
+
+/* Native modal dialog used for the "Potions?" expanded card */
+.potion-dialog {
+  width: min(920px, calc(100vw - 1.5rem));
+  max-width: none;
+  max-height: min(88dvh, 900px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(217, 164, 65, 0.28);
+  border-radius: 1.25rem;
+  background: #0d0a13;
+  color: #f2e8d5;
+  box-shadow: 0 35px 90px rgba(0, 0, 0, 0.75), 0 0 60px -30px rgba(217, 164, 65, 0.35);
+}
+
+.potion-dialog::backdrop {
+  background: rgba(4, 3, 8, 0.8);
+  backdrop-filter: blur(8px);
+}
+
+.potion-dialog[open] {
+  animation: potion-dialog-in 180ms ease-out;
+}
+
+.potion-dialog[open]::backdrop {
+  animation: potion-backdrop-in 180ms ease-out;
+}
+
+@keyframes potion-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes potion-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .potion-dialog {
+    width: calc(100vw - 0.75rem);
+    max-height: calc(100dvh - 1rem);
+    border-radius: 1.1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .potion-dialog[open],
+  .potion-dialog[open]::backdrop {
+    animation: none;
+  }
+}

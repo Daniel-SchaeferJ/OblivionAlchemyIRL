@@ -24,7 +24,15 @@ function HeartIcon({ filled }: { filled: boolean }) {
   )
 }
 
-export const PlantCard = memo(function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }) {
+export const PlantCard = memo(function PlantCard({
+  plant,
+  index = 0,
+  onShowPotions,
+}: {
+  plant: Plant
+  index?: number
+  onShowPotions: (slug: string) => void
+}) {
   const [flipped, setFlipped] = useState(false)
   const { favorites, toggleFavorite, user } = useAuth()
   const isFavorite = favorites.has(plant.slug)
@@ -181,11 +189,11 @@ export const PlantCard = memo(function PlantCard({ plant, index = 0 }: { plant: 
                 </p>
               )}
 
-              <div className="mt-auto border-t border-white/5 pt-2">
+              <div className="mt-auto border-t border-white/5 pb-8 pt-2">
                 <p className="line-clamp-1 text-[9px] text-parchment/35" title={plant.real.credit}>
                   {plant.real.credit}
                 </p>
-                <p className="mt-1 flex items-center gap-1 pr-20 text-[10px] text-gold-light/65">
+                <p className="mt-1 flex items-center gap-1 text-[10px] text-gold-light/65">
                   <svg viewBox="0 0 24 24" className="h-3 w-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
                     <path d="M9 15l6-6M8 7h.01M16 17h.01" strokeLinecap="round" />
                     <circle cx="12" cy="12" r="9" />
@@ -238,6 +246,28 @@ export const PlantCard = memo(function PlantCard({ plant, index = 0 }: { plant: 
         <HeartIcon filled={isFavorite} />
       </button>
 
+      {/* Potions trigger — opposite the Wikipedia link; active only when the back face is showing */}
+      <button
+        type="button"
+        tabIndex={flipped ? 0 : -1}
+        aria-hidden={!flipped}
+        aria-haspopup="dialog"
+        onClick={(e) => {
+          e.stopPropagation()
+          onShowPotions(plant.slug)
+        }}
+        aria-label={`Show potions and combinations for ${plant.name}`}
+        className={`absolute bottom-3 left-3 z-30 inline-flex items-center gap-1 rounded-full border border-gold/35 bg-black/70 px-2.5 py-1 text-[10px] font-semibold text-gold-light backdrop-blur transition hover:border-gold/70 hover:bg-gold/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 ${
+          flipped ? 'opacity-100' : 'pointer-events-none opacity-0'
+        }`}
+      >
+        <svg viewBox="0 0 24 24" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <path d="M9 3h6M10 3v6.2L5.2 17a2.4 2.4 0 002 3.6h9.6a2.4 2.4 0 002-3.6L14 9.2V3" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M7.5 15.5c1.6-1.1 3.2-1.1 4.8 0s3.2 1.1 4.8 0" strokeLinecap="round" />
+        </svg>
+        Potions?
+      </button>
+
       {/* Wikipedia link — active only when the back face is showing */}
       <a
         href={plant.real.wikipediaUrl}
@@ -246,7 +276,7 @@ export const PlantCard = memo(function PlantCard({ plant, index = 0 }: { plant: 
         tabIndex={flipped ? 0 : -1}
         aria-hidden={!flipped}
         onClick={(e) => e.stopPropagation()}
-        className={`absolute bottom-3.5 right-3.5 z-30 rounded-full border border-gold/30 bg-black/65 px-2.5 py-1 text-[10px] font-medium text-gold-light backdrop-blur transition hover:border-gold/60 hover:text-gold-light/100 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 ${
+        className={`absolute bottom-3 right-3 z-30 rounded-full border border-gold/30 bg-black/65 px-2.5 py-1 text-[10px] font-medium text-gold-light backdrop-blur transition hover:border-gold/60 hover:text-gold-light/100 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 ${
           flipped ? 'opacity-100' : 'pointer-events-none opacity-0'
         }`}
       >

@@ -30,6 +30,7 @@ Flip a card to leave Cyrodiil behind: the front is the in-game ingredient (icon,
 | **Grimoire** | Logged-in users can toggle **My grimoire** to see only their favorites, with an empty state that guides them back to the card grid. |
 | **Delight** | If a signed-out visitor taps a heart, the sign-in dialog opens and the favorite is completed automatically once they authenticate. |
 | **Speed** | Card photos and icons are cached in the browser/CDN for a year (`immutable`); photos are preloaded on hover/focus/touch; flipped cards are remembered in `localStorage` so reopened cards are already flipped when you return. |
+| **Potions?** | On the real-world side of every flipped card, **Potions?** opens a large responsive card listing every potion effect that ingredient can contribute to, what each potion does, and which other flora in the codex share that effect (with icons) so you can combine them. Partner chips are clickable to explore their potions, with Back navigation, a quick 2-ingredient mix suggestion, and a collapsible "How mixing works in Oblivion" explainer. |
 
 ## Tech stack
 
@@ -46,6 +47,7 @@ app/                     Next.js App Router (layout, page, global styles, icon)
 components/              AuthProvider/AuthModal, SiteHeader, Grimoire, PlantCard
 lib/                     Typed plant catalogue + Supabase browser client
 data/plants.json         Merged, verified dataset (72 plants)
+data/potions.json        Potion effects & compatible flora per ingredient (from UESP research)
 data/raw/                Source datasets collected by delegated research agents
 public/images/real/      72 optimised WebP photos (≈900px wide)
 public/images/oblivion/  72 in-game ingredient icons (from UESP)
@@ -56,6 +58,7 @@ scripts/fetch-images.mjs Image downloader/optimiser used during data prep
 
 ### Database & security model
 
+- `data/potions.json` — Oblivion potion information researched and validated by a delegated agent from UESP: 66 effect descriptions/potion names and, for each of the 72 flora, every effect it can contribute to with the list of other codex flora that share it. `data/raw/potions.json` keeps the full research artifact.
 - `public.plants` — reference catalogue. `SELECT` granted to `anon`/`authenticated`; writes are not granted to API roles at all (seeded by the project owner).
 - `public.favorites` — `(user_id, plant_slug)` primary key, `user_id` FK → `auth.users` (cascade), `plant_slug` FK → `plants` (cascade).
   - RLS enabled. Policies allow **select / insert / delete only when `auth.uid() = user_id`**.
@@ -65,10 +68,10 @@ scripts/fetch-images.mjs Image downloader/optimiser used during data prep
 
 ### Caching, rate limiting & abuse protection
 
-- **CDN & browser caching:** the prerendered HTML is served with `s-maxage=31536000`; `/images/*` is served with `Cache-Control: public, max-age=31536000, immutable`; `/_next/static/*` is immutable by Next.js default.
+- **CDN & browser caching:** the prerendered HTML is CDN-cached; `/images/*` is served with `Cache-Control: public, max-age=31536000, immutable`; `/_next/static/*` is immutable by Next.js default.
 - **Client card cache (`lib/card-cache.ts`):** flipped card slugs are stored in `localStorage` and restored on load, and the real-world photo is preloaded/decoded on hover, focus, touch or flip so the reveal is instant.
-- **Platform DDoS protection:** Vercel's built-in DDoS mitigation plus an active Vercel Firewall rate-limit rule on the project (600 requests / 60 s per IP, 1-minute block — a full page load legitimately fetches up to 150 card photos/icons, so the threshold leaves room for real browsing while stopping floods). Vercel's managed bot/OWASP rulesets require a Pro plan on Hobby, so the project-level rule covers the free tier, alongside Vercel's automatic anomaly challenge for suspicious bursts.
-- **Application guard (`proxy.ts`):** runs before HTML/route requests as defence in depth — blocks scanner user agents and common probe paths (`.env`, `.git`, `wp-admin`, `phpmyadmin`, `*.php`, …) with 403, enforces a 25-req/10 s burst and 90-req/min sustained limit with 429 + `Retry-After`, escalates repeat offenders up to 15 minutes, and rejects non-GET/HEAD/OPTIONS methods. Static assets bypass the proxy and are served straight from the CDN.
+- **Application guard (`proxy.ts`):** runs before HTML/route requests — blocks scanner user agents and common probe paths (`.env`, `.git`, `wp-admin`, `phpmyadmin`, `*.php`, …) with 403, enforces a 25-req/10 s burst and 90-req/min sustained limit with 429 + `Retry-After`, escalates repeat offenders up to 15 minutes, and rejects non-GET/HEAD/OPTIONS methods. Static assets bypass the proxy and are served straight from the CDN.
+- **Platform DDoS protection:** Vercel's automatic DDoS mitigation remains active on all plans. A project-level Vercel Firewall rate-limit rule was tested and then **removed**: on the Hobby plan, the resulting Vercel Security Checkpoint challenge could lock out legitimate visitors sharing an IP after a traffic burst ("Failed to verify your browser"). Distributed rate limiting can be layered back in on Vercel Pro WAF or with Upstash Redis; the in-app guard stays dependency-free and protects the served routes.
 
 Full results are in [`AUDIT.md`](./AUDIT.md).
 
