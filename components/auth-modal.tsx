@@ -132,7 +132,7 @@ export function AuthModal() {
           type="button"
           onClick={closeAuth}
           aria-label="Close sign in dialog"
-          className="absolute right-4 top-4 rounded-full p-1.5 text-parchment/50 transition hover:bg-white/5 hover:text-parchment focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60"
+          className="absolute right-4 top-4 z-10 rounded-full p-1.5 text-parchment/50 transition hover:bg-white/5 hover:text-parchment focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60"
         >
           <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />

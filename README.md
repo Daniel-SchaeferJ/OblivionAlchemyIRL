@@ -29,6 +29,7 @@ Flip a card to leave Cyrodiil behind: the front is the in-game ingredient (icon,
 | **Favorites** | Signed-in users tap the heart on any card; favorites persist in Postgres per user and survive reloads. Favorites are protected by row-level security. |
 | **Grimoire** | Logged-in users can toggle **My grimoire** to see only their favorites, with an empty state that guides them back to the card grid. |
 | **Delight** | If a signed-out visitor taps a heart, the sign-in dialog opens and the favorite is completed automatically once they authenticate. |
+| **Speed** | Card photos and icons are cached in the browser/CDN for a year (`immutable`); photos are preloaded on hover/focus/touch; flipped cards are remembered in `localStorage` so reopened cards are already flipped when you return. |
 
 ## Tech stack
 
@@ -61,6 +62,13 @@ scripts/fetch-images.mjs Image downloader/optimiser used during data prep
   - No `UPDATE` policy and no `UPDATE` grant — favorites are immutable rows.
   - `anon` has no privileges on `favorites`.
 - The browser uses only the public `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY`. The service-role key is never referenced by client code (verified in the built bundle).
+
+### Caching, rate limiting & abuse protection
+
+- **CDN & browser caching:** the prerendered HTML is served with `s-maxage=31536000`; `/images/*` is served with `Cache-Control: public, max-age=31536000, immutable`; `/_next/static/*` is immutable by Next.js default.
+- **Client card cache (`lib/card-cache.ts`):** flipped card slugs are stored in `localStorage` and restored on load, and the real-world photo is preloaded/decoded on hover, focus, touch or flip so the reveal is instant.
+- **Platform DDoS protection:** Vercel's built-in DDoS mitigation plus an active Vercel Firewall rate-limit rule on the project (120 requests / 60 s per IP, 1-minute block). Vercel's managed bot/OWASP rulesets require a Pro plan on Hobby, so the project-level rule covers the free tier.
+- **Application guard (`proxy.ts`):** runs before HTML/route requests as defence in depth — blocks scanner user agents and common probe paths (`.env`, `.git`, `wp-admin`, `phpmyadmin`, `*.php`, …) with 403, enforces a 25-req/10 s burst and 90-req/min sustained limit with 429 + `Retry-After`, escalates repeat offenders up to 15 minutes, and rejects non-GET/HEAD/OPTIONS methods. Static assets bypass the proxy and are served straight from the CDN.
 
 Full results are in [`AUDIT.md`](./AUDIT.md).
 

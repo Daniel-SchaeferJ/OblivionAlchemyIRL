@@ -1,9 +1,10 @@
 'use client'
 
-import { useState } from 'react'
+import { memo, useCallback, useEffect, useState } from 'react'
 import Image from 'next/image'
 import { effectTone, type Plant } from '@/lib/plants'
 import { useAuth } from '@/components/auth-context'
+import { preloadRealImage, readCachedFlips, writeCachedFlip } from '@/lib/card-cache'
 
 function HeartIcon({ filled }: { filled: boolean }) {
   return (
@@ -23,17 +24,39 @@ function HeartIcon({ filled }: { filled: boolean }) {
   )
 }
 
-export function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }) {
+export const PlantCard = memo(function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }) {
   const [flipped, setFlipped] = useState(false)
   const { favorites, toggleFavorite, user } = useAuth()
   const isFavorite = favorites.has(plant.slug)
 
-  const toggleFlip = () => setFlipped((v) => !v)
+  // Restore cached flip state for cards the visitor already opened, and warm their photos.
+  useEffect(() => {
+    if (readCachedFlips().has(plant.slug)) {
+      setFlipped(true)
+      preloadRealImage(plant.real.image)
+    }
+  }, [plant.slug, plant.real.image])
+
+  const warmPhoto = useCallback(() => {
+    preloadRealImage(plant.real.image)
+  }, [plant.real.image])
+
+  const toggleFlip = useCallback(() => {
+    setFlipped((v) => {
+      const next = !v
+      writeCachedFlip(plant.slug, next)
+      if (next) preloadRealImage(plant.real.image)
+      return next
+    })
+  }, [plant.slug, plant.real.image])
 
   return (
     <div
       className="flip-scene card-enter relative aspect-[3/4.35] w-full"
       style={{ animationDelay: `${Math.min(index, 12) * 35}ms` }}
+      onPointerEnter={warmPhoto}
+      onFocus={warmPhoto}
+      onTouchStart={warmPhoto}
     >
       <div className={`flip-inner rounded-[22px] ${flipped ? 'is-flipped' : ''}`}>
         {/* ───────────── FRONT · OBLIVION ───────────── */}
@@ -231,4 +254,4 @@ export function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }
       </a>
     </div>
   )
-}
+})

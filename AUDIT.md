@@ -114,6 +114,10 @@ All steps executed in a real browser against the production build + live Supabas
 | Card flip (mouse) | ✅ `aria-pressed` flips; back face + "Wikipedia ↗" link becomes active only when flipped |
 | Card flip (keyboard `Enter`) | ✅ Flips back; `aria-pressed` false |
 | Auth modal close (`Esc`) | ✅ Closes |
+| Auth modal close (`X` button) | ✅ Closes — fixed a stacking bug where the dialog content painted over the `X` button and intercepted clicks (`z-10` added) |
+| Auth modal close (click backdrop) | ✅ Closes |
+| Flip a card, reload page | ✅ Card is restored flipped from `localStorage` (`oblivion-alchemy-flipped-v1`), photo served from cache; flipping back removes it |
+| Hover/focus a card | ✅ Real-world photo is preloaded into the browser cache before the flip |
 | Sign-up form validation | ✅ Client-side email/password checks; server errors mapped to friendly copy |
 
 Bug found and fixed during the audit:
@@ -179,3 +183,31 @@ Against the deployed URL:
   - Deployed search: `ninroot`, `nirnrot`, `lavnder`, `wormwoood`, `dragon tongue` each returned the intended 1 result; `restore fatigue` returned 29; `zzzzqqqq` returned 0 with empty state. `ninroot` → **Nirnroot** (flip label confirms the specimen).
   - Deployed axe-core: **0 violations**; `<link rel="preconnect">` present for the Supabase origin.
   - Deployed auth: Create account (~0.9 s Playwright wall time incl. click overhead; in-page network ≈0.3 s) → signed in immediately, header shows email; favorite → 1 favorites; reload → favorite persists; sign out → sign in again (~0.9 s wall) with "Signing in…" busy label; 0 console errors. Test QA accounts deleted afterwards (only the owner's account remains).
+
+## 8. Caching, rate limiting & abuse protection
+
+### 8.1 Caching
+
+| Surface | Result |
+|---|---|
+| Prerendered HTML | `Cache-Control: s-maxage=31536000` with `x-nextjs-cache: HIT` on repeat requests |
+| `/images/real/*.webp`, `/images/oblivion/*.png` | `Cache-Control: public, max-age=31536000, immutable` (verified locally and on Vercel) |
+| `/_next/static/*` | Next.js default immutable hashed assets |
+| Card flip state | Persisted per browser in `localStorage` (`oblivion-alchemy-flipped-v1`); restored on reload so previously opened cards render flipped immediately |
+| Card photo warm-up | `preloadRealImage()` creates/decodes the image on hover, focus, touch or flip; combined with immutable caching, repeat flips/revisits are instant |
+
+### 8.2 Abuse protection / DDoS detection
+
+**Platform (Vercel Firewall):**
+- Firewall enabled on the project with one active custom rule (Hobby plan limit): fixed-window rate limit keyed on `ip`, **120 requests / 60 s**, action `deny` + `actionDuration` 1 m.
+- Attempting to add OWASP managed rulesets or bot protection returned `402 payment_required` ("not available for this plan") — documented as a plan limitation. Vercel's baseline DDoS mitigation remains active on all plans.
+
+**Application guard (`proxy.ts`, Next.js 16 Proxy):**
+- Probe paths (`.env`, `.git`, `wp-admin`, `wp-login`, `phpmyadmin`, `vendor/`, `actuator`, `cgi-bin`, `*.php`, etc.) → **403**, escalating block.
+- Known vulnerability-scanner user agents (`sqlmap`, `nikto`, `nmap`, `masscan`, `acunetix`, `nucleus`, …) → **403**, escalating block.
+- Per-IP burst limit **25 requests / 10 s** and sustained limit **90 requests / 60 s** → **429** with `Retry-After`; repeat offenders escalate up to 15 minutes.
+- Methods other than `GET`/`HEAD`/`OPTIONS` → **405** (the site has no write API).
+- Responses carry `X-RateLimit-Limit` / `X-RateLimit-Remaining` headers; blocked responses are `Cache-Control: no-store`.
+- State is an in-memory, size-bounded `Map` (max 5 000 IPs, stale entries swept) — it protects the instance it runs on and has no external dependency; the Vercel Firewall rule is the distributed layer. Upgrade path for multi-region distributed limiting: Upstash Redis (`@upstash/ratelimit`) or Vercel Pro WAF rules.
+
+**Verified locally (production build):** `GET /` → 200 with `x-ratelimit-limit: 90`; `/.env` → 403; `/wp-admin` → 403; `sqlmap/1.7` UA → 403; `POST /` → 405; 28 rapid requests from one IP → 200×25 then 429×3; a different IP still 200; image request carries `Cache-Control: public, max-age=31536000, immutable`.
