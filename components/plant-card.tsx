@@ -280,7 +280,7 @@ export const PlantCard = memo(function PlantCard({
       {/* Front-side flip hint — sits in the bottom row next to Potions? on the Oblivion face */}
       <span
         aria-hidden={flipped}
-        className={`pointer-events-none absolute bottom-3 right-3 z-30 flex h-[25px] items-center gap-1 whitespace-nowrap text-[10px] font-medium leading-none text-gold-light/80 transition ${
+        className={`pointer-events-none absolute bottom-3 right-5 z-30 flex h-[25px] items-center gap-1 whitespace-nowrap text-[10px] font-medium leading-none text-gold-light/80 transition ${
           flipped ? 'opacity-0' : 'opacity-100'
         }`}
       >
