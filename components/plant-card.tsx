@@ -1,0 +1,232 @@
+'use client'
+
+import { useState } from 'react'
+import Image from 'next/image'
+import { effectTone, type Plant } from '@/lib/plants'
+import { useAuth } from '@/components/auth-context'
+
+function HeartIcon({ filled }: { filled: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className="h-[18px] w-[18px]"
+      fill={filled ? 'currentColor' : 'none'}
+      stroke="currentColor"
+      strokeWidth="1.8"
+      aria-hidden="true"
+    >
+      <path
+        d="M12 20.5s-7.5-4.6-9.3-8.6C1.2 8.3 3.3 4.9 6.8 4.9c2 0 3.8 1.1 5.2 3 1.4-1.9 3.2-3 5.2-3 3.5 0 5.6 3.4 4.1 7-1.8 4-9.3 8.6-9.3 8.6z"
+        strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
+
+export function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }) {
+  const [flipped, setFlipped] = useState(false)
+  const { favorites, toggleFavorite, user } = useAuth()
+  const isFavorite = favorites.has(plant.slug)
+
+  const toggleFlip = () => setFlipped((v) => !v)
+
+  return (
+    <div
+      className="flip-scene card-enter relative aspect-[3/4.35] w-full"
+      style={{ animationDelay: `${Math.min(index, 12) * 35}ms` }}
+    >
+      <div
+        role="button"
+        tabIndex={0}
+        aria-pressed={flipped}
+        aria-label={
+          flipped
+            ? `Flip ${plant.name} back to the Oblivion side`
+            : `Flip ${plant.name} to reveal its real-world counterpart, ${plant.real.commonName}`
+        }
+        onClick={toggleFlip}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault()
+            toggleFlip()
+          }
+        }}
+        className={`flip-inner cursor-pointer rounded-[22px] outline-none focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-2 focus-visible:ring-offset-[#08070c] ${
+          flipped ? 'is-flipped' : ''
+        }`}
+      >
+        {/* ───────────── FRONT · OBLIVION ───────────── */}
+        <div className="flip-face border border-gold/25 bg-[#0d0a13] shadow-[0_20px_50px_-24px_rgba(0,0,0,0.95)]">
+          <div className="absolute inset-0 bg-[radial-gradient(120%_85%_at_50%_-10%,rgba(200,87,31,0.34),transparent_55%),radial-gradient(90%_55%_at_50%_112%,rgba(217,164,65,0.14),transparent_62%),linear-gradient(165deg,#16101f_0%,#0b0910_55%,#150d08_100%)]" />
+          <div className="absolute inset-0 opacity-[0.05] [background-image:radial-gradient(#fff_1px,transparent_1px)] [background-size:15px_15px]" />
+          <div className="absolute inset-0 ring-1 ring-inset ring-white/5" />
+          {/* corner ornaments */}
+          <span className="absolute left-3 top-3 h-4 w-4 rounded-tl border-l border-t border-gold/45" aria-hidden="true" />
+          <span className="absolute right-3 top-3 h-4 w-4 rounded-tr border-r border-t border-gold/45" aria-hidden="true" />
+          <span className="absolute bottom-3 left-3 h-4 w-4 rounded-bl border-b border-l border-gold/45" aria-hidden="true" />
+          <span className="absolute bottom-3 right-3 h-4 w-4 rounded-br border-b border-r border-gold/45" aria-hidden="true" />
+
+          <div className="relative flex h-full flex-col items-center px-5 pb-5 pt-6 text-center">
+            <span className="rounded-full border border-gold/25 bg-gold/10 px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.28em] text-gold-light/90">
+              Oblivion
+            </span>
+
+            <div className="relative mt-5 flex h-24 w-24 items-center justify-center rounded-full border border-gold/30 bg-black/35 shadow-[0_0_55px_rgba(200,87,31,0.3)]">
+              <span className="absolute inset-1.5 rounded-full border border-gold/15" aria-hidden="true" />
+              <Image
+                src={plant.icon}
+                alt={`${plant.name} in-game ingredient icon from Oblivion`}
+                width={48}
+                height={48}
+                priority={index < 4}
+                className="relative h-12 w-12 object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.65)]"
+              />
+            </div>
+
+            <h2 className="mt-5 font-display text-xl font-semibold leading-tight tracking-wide text-parchment">
+              {plant.name}
+            </h2>
+            <p className="mt-1 text-[10px] uppercase tracking-[0.22em] text-parchment/40">
+              Flora · Alchemy ingredient
+            </p>
+
+            <ul className="mt-4 flex max-w-full flex-wrap justify-center gap-1.5" aria-label="Alchemy effects">
+              {plant.effects.map((effect) => (
+                <li
+                  key={effect}
+                  className={`rounded-full border px-2.5 py-1 text-[11px] font-medium leading-none ${effectTone(effect)}`}
+                >
+                  {effect}
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-auto w-full">
+              <div className="flex items-center justify-center gap-5 text-[11px] text-parchment/45">
+                <span>
+                  WT <span className="text-parchment/80">{plant.weight}</span>
+                </span>
+                <span className="h-3 w-px bg-white/10" aria-hidden="true" />
+                <span>
+                  VAL <span className="text-parchment/80">{plant.value}</span>
+                </span>
+              </div>
+              <div className="mt-3 flex items-center justify-center gap-1.5 text-[11px] font-medium text-gold-light/80">
+                <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                  <path d="M20 12a8 8 0 10-2.3 5.7M20 7v5h-5" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+                Tap to cross into the real world
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* ───────────── BACK · REAL WORLD ───────────── */}
+        <div className="flip-face flip-back border border-moss/35 bg-[#08100c] shadow-[0_20px_50px_-24px_rgba(0,0,0,0.95)]">
+          <div className="absolute inset-0 bg-[linear-gradient(170deg,#0e1712_0%,#070d0a_55%,#0b0d0f_100%)]" />
+          <div className="absolute inset-0 ring-1 ring-inset ring-white/5" />
+          <span className="absolute left-3 top-3 z-10 h-4 w-4 rounded-tl border-l border-t border-moss/50" aria-hidden="true" />
+          <span className="absolute bottom-3 left-3 h-4 w-4 rounded-bl border-b border-l border-moss/50" aria-hidden="true" />
+
+          <div className="relative flex h-full flex-col">
+            <div className="relative h-[45%] w-full shrink-0 overflow-hidden">
+              <Image
+                src={plant.real.image}
+                alt={`${plant.real.commonName} (${plant.real.scientificName}) in the real world`}
+                fill
+                sizes="(max-width: 640px) 92vw, (max-width: 1024px) 45vw, 23vw"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#08100c] via-transparent to-black/25" />
+              <span className="absolute left-3 top-3 rounded-full border border-moss/40 bg-black/55 px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.26em] text-moss-light backdrop-blur">
+                Real world
+              </span>
+            </div>
+
+            <div className="flex min-h-0 flex-1 flex-col px-4 pb-4 pt-2.5">
+              <h2 className="font-display text-lg font-semibold leading-tight text-parchment">
+                {plant.real.commonName}
+              </h2>
+              <p className="text-[12px] italic text-moss-light/90">{plant.real.scientificName}</p>
+
+              <div className="mt-2 flex flex-wrap gap-1.5">
+                {plant.real.matchTypes.includes('looks') && (
+                  <span className="rounded-full border border-gold/25 bg-gold/10 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-gold-light/90">
+                    Looks alike
+                  </span>
+                )}
+                {plant.real.matchTypes.includes('qualities') && (
+                  <span className="rounded-full border border-moss/30 bg-moss/10 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-moss-light">
+                    Qualities alike
+                  </span>
+                )}
+              </div>
+
+              <p className="mt-2 line-clamp-3 text-[12px] leading-[1.35rem] text-parchment/70 sm:line-clamp-2">
+                {plant.real.looksMatch}
+              </p>
+              {plant.real.matchTypes.includes('qualities') && (
+                <p className="mt-1.5 line-clamp-2 text-[12px] leading-[1.35rem] text-parchment/70">
+                  {plant.real.qualitiesMatch}
+                </p>
+              )}
+
+              <div className="mt-auto border-t border-white/5 pt-2">
+                <p className="line-clamp-1 text-[9px] text-parchment/35" title={plant.real.credit}>
+                  {plant.real.credit}
+                </p>
+                <p className="mt-1 flex items-center gap-1 pr-20 text-[10px] text-gold-light/65">
+                  <svg viewBox="0 0 24 24" className="h-3 w-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+                    <path d="M9 15l6-6M8 7h.01M16 17h.01" strokeLinecap="round" />
+                    <circle cx="12" cy="12" r="9" />
+                  </svg>
+                  <span className="truncate">Oblivion: {plant.name}</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Favorite toggle — sibling of the flip target so it is never a nested interactive element */}
+      <button
+        type="button"
+        onClick={(e) => {
+          e.stopPropagation()
+          toggleFavorite(plant.slug)
+        }}
+        aria-pressed={isFavorite}
+        aria-label={
+          isFavorite
+            ? `Remove ${plant.name} from your favorites`
+            : user
+              ? `Save ${plant.name} to your favorites`
+              : `Sign in to save ${plant.name} to your favorites`
+        }
+        title={isFavorite ? 'Remove from favorites' : 'Save to favorites'}
+        className={`absolute right-3 top-3 z-30 flex h-9 w-9 items-center justify-center rounded-full border backdrop-blur transition focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-light ${
+          isFavorite
+            ? 'border-rose-300/50 bg-rose-500/25 text-rose-200 shadow-[0_0_18px_rgba(244,63,94,0.35)]'
+            : 'border-white/15 bg-black/50 text-parchment/70 hover:border-gold/50 hover:text-gold-light'
+        }`}
+      >
+        <HeartIcon filled={isFavorite} />
+      </button>
+
+      {/* Wikipedia link — active only when the back face is showing */}
+      <a
+        href={plant.real.wikipediaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        tabIndex={flipped ? 0 : -1}
+        aria-hidden={!flipped}
+        onClick={(e) => e.stopPropagation()}
+        className={`absolute bottom-3.5 right-3.5 z-30 rounded-full border border-gold/30 bg-black/65 px-2.5 py-1 text-[10px] font-medium text-gold-light backdrop-blur transition hover:border-gold/60 hover:text-gold-light/100 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 ${
+          flipped ? 'opacity-100' : 'pointer-events-none opacity-0'
+        }`}
+      >
+        Wikipedia ↗
+      </a>
+    </div>
+  )
+}

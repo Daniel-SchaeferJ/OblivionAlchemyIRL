@@ -18,6 +18,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const [authLoading, setAuthLoading] = useState(true)
   const [favorites, setFavorites] = useState<Set<string>>(new Set())
   const [favoritesLoading, setFavoritesLoading] = useState(false)
+  const [favoritesLoadedFor, setFavoritesLoadedFor] = useState<string | null>(null)
   const [pendingFavorite, setPendingFavorite] = useState<string | null>(null)
   const [authModal, setAuthModal] = useState<AuthModalState>({ open: false, mode: 'signin' })
   const [toast, setToast] = useState<ToastState | null>(null)
@@ -54,10 +55,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     if (!uid) {
       setFavorites(new Set())
       setFavoritesLoading(false)
+      setFavoritesLoadedFor(null)
       return
     }
     let cancelled = false
     setFavoritesLoading(true)
+    setFavoritesLoadedFor(null)
     getSupabase()
       .from('favorites')
       .select('plant_slug')
@@ -69,6 +72,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           setFavorites(new Set((data ?? []).map((row) => row.plant_slug as string)))
         }
         setFavoritesLoading(false)
+        setFavoritesLoadedFor(uid)
       })
     return () => {
       cancelled = true
@@ -126,9 +130,10 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     [user, favorites, openAuth, notify],
   )
 
-  // If an anonymous visitor tried to favorite a card, finish that action after they sign in.
+  // If an anonymous visitor tried to favorite a card, finish that action AFTER their favorites
+  // have finished loading (otherwise the initial fetch could overwrite the optimistic add).
   useEffect(() => {
-    if (!user || favoritesLoading || !pendingFavorite) return
+    if (!user || favoritesLoadedFor !== user.id || !pendingFavorite) return
     const slug = pendingFavorite
     setPendingFavorite(null)
     if (favorites.has(slug)) return
@@ -148,7 +153,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           notify('Saved to your grimoire.', 'success')
         }
       })
-  }, [user, favoritesLoading, pendingFavorite, favorites, notify])
+  }, [user, favoritesLoadedFor, pendingFavorite, favorites, notify])
 
   const value = useMemo<AuthContextValue>(
     () => ({
