@@ -1,7 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
-import Image from 'next/image'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { effectTone } from '@/lib/plants'
 import { getPotionInfo, POTION_NOTES, POTION_SOURCE } from '@/lib/potions'
 
@@ -21,7 +20,7 @@ export function PotionDialog({ slug, onClose }: { slug: string; onClose: () => v
   const [stack, setStack] = useState<string[]>([slug])
 
   const currentSlug = stack[stack.length - 1]
-  const info = getPotionInfo(currentSlug)
+  const info = useMemo(() => getPotionInfo(currentSlug), [currentSlug])
 
   // Open the native modal dialog (focus trap + Escape handling for free) and lock page scroll.
   useEffect(() => {
@@ -114,7 +113,9 @@ export function PotionDialog({ slug, onClose }: { slug: string; onClose: () => v
 
             <div className="flex items-start gap-3.5 pr-10">
               <span className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-gold/30 bg-black/40 shadow-[0_0_35px_rgba(200,87,31,0.25)]">
-                <Image src={plant.icon} alt="" width={32} height={32} className="h-8 w-8 object-contain" />
+                {/* Direct static icon (no image-optimizer round trip) so the dialog opens instantly */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={plant.icon} alt="" width={32} height={32} decoding="async" className="h-8 w-8 object-contain" />
               </span>
               <div className="min-w-0">
                 <p className="text-[10px] font-semibold uppercase tracking-[0.28em] text-gold/75">
@@ -204,11 +205,14 @@ export function PotionDialog({ slug, onClose }: { slug: string; onClose: () => v
                             title={`Shares ${potion.effect} — view ${partner.name}'s potions`}
                             className="group inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] py-1 pl-1 pr-2.5 text-xs text-parchment/80 transition hover:border-gold/50 hover:bg-gold/10 hover:text-parchment focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60"
                           >
-                            <Image
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
                               src={partner.icon}
                               alt=""
                               width={20}
                               height={20}
+                              loading="lazy"
+                              decoding="async"
                               className="h-5 w-5 object-contain"
                             />
                             {partner.name}

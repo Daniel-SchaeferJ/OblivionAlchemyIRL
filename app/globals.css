@@ -111,20 +111,20 @@ body {
   border-radius: 1.25rem;
   background: #0d0a13;
   color: #f2e8d5;
-  box-shadow: 0 35px 90px rgba(0, 0, 0, 0.75), 0 0 60px -30px rgba(217, 164, 65, 0.35);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.7);
 }
 
 .potion-dialog::backdrop {
-  background: rgba(4, 3, 8, 0.8);
-  backdrop-filter: blur(8px);
+  /* Solid dim layer — no backdrop-filter blur, which is slow over a 72-card page */
+  background: rgba(4, 3, 8, 0.84);
 }
 
 .potion-dialog[open] {
-  animation: potion-dialog-in 180ms ease-out;
+  animation: potion-dialog-in 150ms ease-out;
 }
 
 .potion-dialog[open]::backdrop {
-  animation: potion-backdrop-in 180ms ease-out;
+  animation: potion-backdrop-in 150ms ease-out;
 }
 
 @keyframes potion-dialog-in {
