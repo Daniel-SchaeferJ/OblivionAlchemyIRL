@@ -199,7 +199,7 @@ Against the deployed URL:
 ### 8.2 Abuse protection / DDoS detection
 
 **Platform (Vercel Firewall):**
-- Firewall enabled on the project with one active custom rule (Hobby plan limit): fixed-window rate limit keyed on `ip`, **120 requests / 60 s**, action `deny` + `actionDuration` 1 m.
+- Firewall enabled on the project with one active custom rule (Hobby plan limit): fixed-window rate limit keyed on `ip`, **600 requests / 60 s**, action `deny` + `actionDuration` 1 m. (Initially set to 120/60 s; that proved too tight because a full page view can legitimately fetch 72 photos + 72 icons + JS/CSS, so it was raised via `PATCH /v1/security/firewall/config`.)
 - Attempting to add OWASP managed rulesets or bot protection returned `402 payment_required` ("not available for this plan") — documented as a plan limitation. Vercel's baseline DDoS mitigation remains active on all plans.
 
 **Application guard (`proxy.ts`, Next.js 16 Proxy):**
@@ -209,5 +209,7 @@ Against the deployed URL:
 - Methods other than `GET`/`HEAD`/`OPTIONS` → **405** (the site has no write API).
 - Responses carry `X-RateLimit-Limit` / `X-RateLimit-Remaining` headers; blocked responses are `Cache-Control: no-store`.
 - State is an in-memory, size-bounded `Map` (max 5 000 IPs, stale entries swept) — it protects the instance it runs on and has no external dependency; the Vercel Firewall rule is the distributed layer. Upgrade path for multi-region distributed limiting: Upstash Redis (`@upstash/ratelimit`) or Vercel Pro WAF rules.
+
+**Verified on production:** after a deliberate 40-request parallel burst, Vercel's firewall responded `403` with `x-vercel-mitigated` and a 30 s `Retry-After` / security checkpoint challenge (`x-vercel-challenge-token`) — platform-level abuse detection and challenge are active. Normal page loads, fuzzy search and modal checks all passed before the burst; firewall config verified via API (`firewallEnabled: true`, rule `Rate limit per IP`, limit 600, valid).
 
 **Verified locally (production build):** `GET /` → 200 with `x-ratelimit-limit: 90`; `/.env` → 403; `/wp-admin` → 403; `sqlmap/1.7` UA → 403; `POST /` → 405; 28 rapid requests from one IP → 200×25 then 429×3; a different IP still 200; image request carries `Cache-Control: public, max-age=31536000, immutable`.
