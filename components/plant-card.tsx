@@ -35,28 +35,12 @@ export function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }
       className="flip-scene card-enter relative aspect-[3/4.35] w-full"
       style={{ animationDelay: `${Math.min(index, 12) * 35}ms` }}
     >
-      <div
-        role="button"
-        tabIndex={0}
-        aria-pressed={flipped}
-        aria-label={
-          flipped
-            ? `Flip ${plant.name} back to the Oblivion side`
-            : `Flip ${plant.name} to reveal its real-world counterpart, ${plant.real.commonName}`
-        }
-        onClick={toggleFlip}
-        onKeyDown={(e) => {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault()
-            toggleFlip()
-          }
-        }}
-        className={`flip-inner cursor-pointer rounded-[22px] outline-none focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-2 focus-visible:ring-offset-[#08070c] ${
-          flipped ? 'is-flipped' : ''
-        }`}
-      >
+      <div className={`flip-inner rounded-[22px] ${flipped ? 'is-flipped' : ''}`}>
         {/* ───────────── FRONT · OBLIVION ───────────── */}
-        <div className="flip-face border border-gold/25 bg-[#0d0a13] shadow-[0_20px_50px_-24px_rgba(0,0,0,0.95)]">
+        <div
+          aria-hidden={flipped}
+          className="flip-face border border-gold/25 bg-[#0d0a13] shadow-[0_20px_50px_-24px_rgba(0,0,0,0.95)]"
+        >
           <div className="absolute inset-0 bg-[radial-gradient(120%_85%_at_50%_-10%,rgba(200,87,31,0.34),transparent_55%),radial-gradient(90%_55%_at_50%_112%,rgba(217,164,65,0.14),transparent_62%),linear-gradient(165deg,#16101f_0%,#0b0910_55%,#150d08_100%)]" />
           <div className="absolute inset-0 opacity-[0.05] [background-image:radial-gradient(#fff_1px,transparent_1px)] [background-size:15px_15px]" />
           <div className="absolute inset-0 ring-1 ring-inset ring-white/5" />
@@ -122,7 +106,10 @@ export function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }
         </div>
 
         {/* ───────────── BACK · REAL WORLD ───────────── */}
-        <div className="flip-face flip-back border border-moss/35 bg-[#08100c] shadow-[0_20px_50px_-24px_rgba(0,0,0,0.95)]">
+        <div
+          aria-hidden={!flipped}
+          className="flip-face flip-back border border-moss/35 bg-[#08100c] shadow-[0_20px_50px_-24px_rgba(0,0,0,0.95)]"
+        >
           <div className="absolute inset-0 bg-[linear-gradient(170deg,#0e1712_0%,#070d0a_55%,#0b0d0f_100%)]" />
           <div className="absolute inset-0 ring-1 ring-inset ring-white/5" />
           <span className="absolute left-3 top-3 z-10 h-4 w-4 rounded-tl border-l border-t border-moss/50" aria-hidden="true" />
@@ -187,6 +174,21 @@ export function PlantCard({ plant, index = 0 }: { plant: Plant; index?: number }
           </div>
         </div>
       </div>
+
+      {/* Flip control — a real, invisible overlay button covering the card. Kept as a sibling of
+          the card faces (and layered below the favorite/Wikipedia controls) so semantics stay clean
+          and nothing is nested. */}
+      <button
+        type="button"
+        onClick={toggleFlip}
+        aria-pressed={flipped}
+        aria-label={
+          flipped
+            ? `Flip ${plant.name} back to the Oblivion side`
+            : `Flip ${plant.name} to reveal its real-world counterpart, ${plant.real.commonName}`
+        }
+        className="absolute inset-0 z-20 cursor-pointer rounded-[22px] outline-none focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-2 focus-visible:ring-offset-[#08070c]"
+      />
 
       {/* Favorite toggle — sibling of the flip target so it is never a nested interactive element */}
       <button

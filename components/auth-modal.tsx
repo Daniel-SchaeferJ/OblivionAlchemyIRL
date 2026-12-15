@@ -255,7 +255,7 @@ export function AuthModal() {
             </button>
           </form>
 
-          <p className="mt-4 text-center text-[11px] leading-relaxed text-parchment/35">
+          <p className="mt-4 text-center text-[11px] leading-relaxed text-parchment/55">
             Real email &amp; password authentication, powered by Supabase. No demo accounts.
           </p>
         </div>

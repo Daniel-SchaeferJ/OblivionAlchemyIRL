@@ -116,7 +116,8 @@ Bug found and fixed during the audit:
 ## 4. Accessibility checklist
 
 - Semantic landmarks: `header`, `main`, `section`, `footer`; single `h1`; card titles `h2`.
-- Card flip target is a focusable `role="button"` with `aria-pressed`, `aria-label` describing the action in both states, and keyboard support (`Enter` / `Space`). Favorite button and Wikipedia link are **siblings** (not nested interactives); the link is removed from tab order when the card is face-down.
+- Card flip target is a real overlay `<button>` covering the card, with `aria-pressed` and an `aria-label` describing the action in both states; native keyboard support (`Enter` / `Space`) comes for free. The card faces are `aria-hidden` when turned away, so assistive tech only reads the visible side. Favorite button, flip button and Wikipedia link are **siblings** (no nested interactives); the Wikipedia link is removed from tab order when the card is face-down.
+- **Automated axe-core audit** (run against the page, flipped state, and auth modal) now reports **0 violations**. It previously flagged two serious issues, both fixed: (1) `label-content-name-mismatch` on the old `role="button"` card wrapper — solved by moving the control to the invisible overlay `<button>` so the card's visible text is no longer a widget label; (2) `color-contrast` on the modal footnote (`text-parchment/35` → `/55`).
 - Auth dialog: `role="dialog"`, `aria-modal="true"`, labelled by heading, Esc to close, backdrop click, focus moved to the email field on open, `X` button has an accessible name.
 - Form inputs have explicit `<label>`s, correct `autoComplete` hints, show/hide password button with `aria-label`, error and info regions use `role="alert"` / `role="status"`.
 - Search, effect select and favorites toggle have labels (`sr-only`) and `aria-pressed` where applicable; result count uses `aria-live="polite"`; toast is `role="status"`.
