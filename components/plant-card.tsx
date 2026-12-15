@@ -88,7 +88,7 @@ export const PlantCard = memo(function PlantCard({
           <span className="absolute bottom-3 left-3 h-4 w-4 rounded-bl border-b border-l border-gold/45" aria-hidden="true" />
           <span className="absolute bottom-3 right-3 h-4 w-4 rounded-br border-b border-r border-gold/45" aria-hidden="true" />
 
-          <div className="relative flex h-full flex-col items-center px-5 pb-10 pt-6 text-center">
+          <div className="relative flex h-full flex-col items-center px-5 pb-12 pt-6 text-center">
             <span className="rounded-full border border-gold/25 bg-gold/10 px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.28em] text-gold-light/90">
               Oblivion
             </span>
@@ -132,12 +132,6 @@ export const PlantCard = memo(function PlantCard({
                 <span>
                   VAL <span className="text-parchment/80">{plant.value}</span>
                 </span>
-              </div>
-              <div className="mt-3 flex items-center justify-center gap-1.5 text-[11px] font-medium text-gold-light/80">
-                <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-                  <path d="M20 12a8 8 0 10-2.3 5.7M20 7v5h-5" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-                Tap to cross into the real world
               </div>
             </div>
           </div>
@@ -282,6 +276,19 @@ export const PlantCard = memo(function PlantCard({
         </svg>
         Potions?
       </button>
+
+      {/* Front-side flip hint — sits in the bottom row next to Potions? on the Oblivion face */}
+      <span
+        aria-hidden={flipped}
+        className={`pointer-events-none absolute bottom-3 right-3 z-30 flex items-center gap-1 whitespace-nowrap text-[10px] font-medium text-gold-light/80 transition ${
+          flipped ? 'opacity-0' : 'opacity-100'
+        }`}
+      >
+        <svg viewBox="0 0 24 24" className="h-3 w-3 shrink-0" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <path d="M20 12a8 8 0 10-2.3 5.7M20 7v5h-5" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+        Tap to cross into the real world
+      </span>
 
       {/* Potions trigger (back / real-world side) — opposite the Wikipedia link; active only when flipped */}
       <button
