@@ -151,3 +151,16 @@ curl -sI http://localhost:3000/ | grep -iE 'content-security|x-frame|x-content|r
 ```
 
 Playwright scripts used for the interaction and responsive checks were run ad hoc during the build; results are recorded in sections 2–4 above.
+
+## 7. Deployed verification (Vercel)
+
+Auto-deploy from `main` via the Vercel GitHub integration was confirmed: the `docs:` commit produced a production deployment that reached `READY` and was served at https://oblivionalcemyirl.vercel.app.
+
+Against the deployed URL:
+
+- `HTTP/2 200`, CSP and all security headers present (identical to the local production build), title/OG metadata correct.
+- Playwright at 1440×1000 and 390×844: **72 cards**, zero horizontal overflow (`scrollWidth === innerWidth`), zero console errors; card flip works (`aria-pressed` → true), search works (1 result for "lavender").
+- Auth + favorites against the deployed app with the live Supabase project: anonymous heart click opens the modal → sign in → header shows the user email and **1 favorites**, heart is filled; after a hard reload the favorite is still there; sign out returns to the signed-out header.
+- Sign-up probe returned Supabase's **429 rate limit** ("Too many attempts — please wait a moment and try again.") after the test accounts were created in quick succession — this confirms Supabase's built-in auth rate limiting is active and that the UI surfaces it gracefully. The browser console recorded the expected 429 network entry for that failed request.
+- Test accounts (`reviewer…`, `intruder…`, `prodprobe…`, `probe…`) and their favorites were deleted after testing; the project has **0 users** left.
+- Account toggle still needed in the Supabase dashboard: **Authentication → Sign In / Providers → Email → Confirm email = OFF**, so new reviewers can sign up and use the app without an email round-trip.
