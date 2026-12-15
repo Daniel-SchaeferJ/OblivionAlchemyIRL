@@ -102,6 +102,12 @@ All steps executed in a real browser against the production build + live Supabas
 | Toggle **My grimoire** | ✅ Shows only the favorited card ("Showing 1 of 72 specimens · favorites only") |
 | Unfavorite from grimoire view | ✅ Count 0; empty state "Your grimoire is empty" with "Browse all specimens" CTA |
 | Search "nightshade" | ✅ 1 card, summary "Showing 1 of 72 specimens" |
+| Fuzzy search `ninroot` / `nirnrot` / `nirroot` / `NIRNROOT` | ✅ Each returns exactly **Nirnroot** (1 of 72, summary shows the query) |
+| Fuzzy search `lavnder` → Lavender, `wormwoood` → Wormwood | ✅ 1 result each |
+| Multi-word search `restore fatigue` | ✅ 29 cards (AND across tokens, phrase bonus) |
+| Search `dragon tongue` | ✅ 1 card — Dragon's Tongue (punctuation normalized) |
+| Search `zzzzqqqq` | ✅ 0 results with empty state copy |
+| Submitting auth shows busy state | ✅ Button text becomes "Signing in…" / "Creating account…", `aria-busy="true"`, spinner |
 | Effect filter "Restore Fatigue" | ✅ 24 cards, summary "Showing 24 of 72 specimens · effect: Restore Fatigue" |
 | Clear filters | ✅ Returns to 72 cards |
 | Sign out | ✅ Header returns to Sign in / Create account; favorites filter resets |
@@ -128,6 +134,8 @@ Bug found and fixed during the audit:
 
 ## 5. Performance & presentation
 
+- **Search robustness:** `lib/search.ts` normalizes text (lowercase, diacritics, punctuation), scores each query token per field (name 10, counterpart 8, scientific 7, effects 6, description/reasoning 3) with exact/token/prefix/includes tiers and bounded Levenshtein typo tolerance (1 edit for 4–6 letter tokens, 2 edits for 7+), requires every token to match (AND), adds a phrase bonus, and sorts by relevance then name.
+- **Auth latency:** measured in-page on the production build: click → `/auth/v1/token` request starts within 0 ms; token response (Supabase password verification + network) ≈315 ms; modal closes 9 ms later. Improvements applied: `<link rel="preconnect">` + `dns-prefetch` to the Supabase origin, a warmed `/auth/v1/health` fetch at page load / modal open (reuses TLS connection: connection time 0 ms on the token request, and no 401 console noise since it sends the anon `apikey`), and replacing `@supabase/ssr` cookie storage with `@supabase/supabase-js` `localStorage` persistence + `detectSessionInUrl: false`. Wait time beyond the network is rendered as an explicit busy state.
 - All pages statically prerendered (`/`, `/_not-found`, `/icon.svg`).
 - Real-world photos pre-optimised from source (often 1280–1920 px) to 900 px WebP (≈9.3 MB total for 72 images) and served through `next/image` with responsive `sizes`; first four card icons are prioritised.
 - In-game icons rendered at native 48 px inside a 96 px ornate frame so 48 px assets are not upscaled.

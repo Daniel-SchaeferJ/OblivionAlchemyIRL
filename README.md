@@ -24,7 +24,7 @@ Flip a card to leave Cyrodiil behind: the front is the in-game ingredient (icon,
 | Area | What you can do |
 |---|---|
 | **Cards** | Click/tap or press `Enter`/`Space` to flip a card; the back shows the real-world plant, match badges, reasoning and Wikipedia link. Respects `prefers-reduced-motion`. |
-| **Explore** | Search across ingredient names, counterpart names, scientific names and effects; filter by any of the 66 effects; see live result counts and clear filters. |
+| **Explore** | Typo-tolerant, relevance-ranked search across ingredient names, counterpart names, scientific names, effects and descriptions (e.g. `ninroot` → **Nirnroot**, `lavnder` → **Lavender**, multi-word queries are AND-ed with a phrase bonus); filter by any of the 66 effects; see live result counts and clear filters. |
 | **Auth** | Real email + password accounts via Supabase Auth — create account, sign in, sign out, inline validation and friendly error messages. No demo accounts or hardcoded users. |
 | **Favorites** | Signed-in users tap the heart on any card; favorites persist in Postgres per user and survive reloads. Favorites are protected by row-level security. |
 | **Grimoire** | Logged-in users can toggle **My grimoire** to see only their favorites, with an empty state that guides them back to the card grid. |
@@ -115,8 +115,8 @@ npm run start      # serve production build
 
 - Full catalogue of 72 Oblivion flora ingredients with verified effects, weight/value, description and in-game icon.
 - 3D flip cards to real-world counterparts with photos, scientific names, match badges, reasoning and licence credits.
-- Search, effect filter, result count, clear filters, empty state.
-- Real email/password sign-up, sign-in, sign-out with validation and friendly error states.
+- Fuzzy, typo-tolerant, relevance-ranked search (`lib/search.ts`) plus effect filter, result count, clear filters, empty state.
+- Real email/password sign-up, sign-in, sign-out with validation and friendly error states. Supabase connection is preconnected/warmed at page load so the first auth request skips DNS/TLS setup, and the session is stored in `localStorage` for a single-request token exchange.
 - Favorites persisted per-user in Postgres with RLS; **My grimoire** filter view; optimistic UI with revert on error; pending favorite auto-completes after sign-in.
 - Responsive layout verified at 390 / 768 / 1440 px with no horizontal overflow and no console errors.
 - Security headers, CSP, strict RLS/grant model, `npm audit` clean; see [`AUDIT.md`](./AUDIT.md).

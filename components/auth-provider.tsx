@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
-import { getSupabase } from '@/lib/supabase/client'
+import { getSupabase, warmSupabase } from '@/lib/supabase/client'
 import {
   AuthContext,
   type AuthContextValue,
@@ -32,6 +32,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   // Session bootstrap + auth state listener
   useEffect(() => {
+    warmSupabase()
     const sb = getSupabase()
     let active = true
     sb.auth.getSession().then(({ data }) => {
@@ -80,6 +81,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   }, [user?.id, notify])
 
   const openAuth = useCallback((mode: AuthMode = 'signin', message?: string) => {
+    warmSupabase()
     setAuthModal({ open: true, mode, message })
   }, [])
 

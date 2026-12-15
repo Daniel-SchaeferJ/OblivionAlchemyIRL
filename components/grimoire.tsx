@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import { EFFECTS, PLANTS } from '@/lib/plants'
+import { searchPlants } from '@/lib/search'
 import { useAuth } from '@/components/auth-context'
 import { PlantCard } from '@/components/plant-card'
 
@@ -17,19 +18,14 @@ export function Grimoire() {
   }, [user, favoritesOnly])
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase()
-    return PLANTS.filter((plant) => {
+    const base = PLANTS.filter((plant) => {
       if (effect && !plant.effects.includes(effect)) return false
       if (favoritesOnly && !favorites.has(plant.slug)) return false
-      if (!q) return true
-      return [
-        plant.name,
-        plant.real.commonName,
-        plant.real.scientificName,
-        plant.description,
-        ...plant.effects,
-      ].some((value) => value.toLowerCase().includes(q))
+      return true
     })
+    const trimmed = query.trim()
+    // Fuzzy, typo-tolerant, relevance-ranked search (e.g. "ninroot" → Nirnroot).
+    return trimmed ? searchPlants(base, trimmed) : base
   }, [query, effect, favoritesOnly, favorites])
 
   const hasActiveFilters = query.trim() !== '' || effect !== '' || favoritesOnly
@@ -70,7 +66,7 @@ export function Grimoire() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search 72 specimens — name, plant, effect…"
+              placeholder="Search 72 specimens — name, effect, or a close guess…"
               className="w-full rounded-xl border border-white/10 bg-black/35 py-2.5 pl-10 pr-4 text-sm text-parchment placeholder:text-parchment/30 transition focus:border-gold/60 focus:outline-none focus:ring-2 focus:ring-gold/20"
             />
           </label>
@@ -131,6 +127,7 @@ export function Grimoire() {
           <p aria-live="polite">
             Showing <span className="font-semibold text-gold-light">{filtered.length}</span> of {PLANTS.length}{' '}
             specimens
+            {query.trim() && <span> · search: “{query.trim()}”</span>}
             {favoritesOnly && <span> · favorites only</span>}
             {effect && <span> · effect: {effect}</span>}
           </p>
@@ -166,7 +163,7 @@ export function Grimoire() {
           <p className="mt-2 text-sm leading-relaxed text-parchment/55">
             {favoritesOnly && favorites.size === 0
               ? 'Tap the heart on any card you love and it will be kept here for your next visit.'
-              : 'Try a different name, a broader effect, or clear the filters to see all 72 plants again.'}
+              : 'Try a shorter word, a different spelling, a broader effect, or clear the filters to see all 72 plants again.'}
           </p>
           <button
             type="button"

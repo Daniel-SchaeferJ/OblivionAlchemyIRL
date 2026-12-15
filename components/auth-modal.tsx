@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { useAuth, type AuthMode } from '@/components/auth-context'
-import { getSupabase } from '@/lib/supabase/client'
+import { getSupabase, warmSupabase } from '@/lib/supabase/client'
 
 function friendlyAuthError(message: string): string {
   const m = message.toLowerCase()
@@ -31,6 +31,7 @@ export function AuthModal() {
 
   useEffect(() => {
     if (!authModal.open) return
+    warmSupabase()
     setMode(authModal.mode)
     setError(null)
     setInfo(null)
@@ -243,6 +244,7 @@ export function AuthModal() {
             <button
               type="submit"
               disabled={submitting}
+              aria-busy={submitting}
               className="flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-b from-[#e7c172] to-[#b8862f] px-4 py-2.5 text-sm font-semibold text-[#1a1206] shadow-[0_6px_20px_rgba(217,164,65,0.2)] transition hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-2 focus-visible:ring-offset-[#100d17] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {submitting && (
@@ -251,7 +253,13 @@ export function AuthModal() {
                   <path d="M21 12a9 9 0 00-9-9" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
                 </svg>
               )}
-              {mode === 'signin' ? 'Sign in' : 'Create account'}
+              {submitting
+                ? mode === 'signin'
+                  ? 'Signing in…'
+                  : 'Creating account…'
+                : mode === 'signin'
+                  ? 'Sign in'
+                  : 'Create account'}
             </button>
           </form>
 
