@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { EFFECTS, PLANTS } from '@/lib/plants'
 import { searchPlants } from '@/lib/search'
 import { useAuth } from '@/components/auth-context'
-import { PlantCard } from '@/components/plant-card'
+import { PlantCard, type PotionsSide } from '@/components/plant-card'
 import { PotionDialog } from '@/components/potion-dialog'
 
 export function Grimoire() {
@@ -12,9 +12,9 @@ export function Grimoire() {
   const [query, setQuery] = useState('')
   const [effect, setEffect] = useState('')
   const [favoritesOnly, setFavoritesOnly] = useState(false)
-  const [potionSlug, setPotionSlug] = useState<string | null>(null)
-  const openPotions = useCallback((slug: string) => setPotionSlug(slug), [])
-  const closePotions = useCallback(() => setPotionSlug(null), [])
+  const [potionView, setPotionView] = useState<{ slug: string; side: PotionsSide } | null>(null)
+  const openPotions = useCallback((slug: string, side: PotionsSide) => setPotionView({ slug, side }), [])
+  const closePotions = useCallback(() => setPotionView(null), [])
 
   // Signing out should never leave you stuck in an empty "favorites only" view.
   useEffect(() => {
@@ -186,7 +186,9 @@ export function Grimoire() {
         </div>
       )}
 
-      {potionSlug && <PotionDialog slug={potionSlug} onClose={closePotions} />}
+      {potionView && (
+        <PotionDialog slug={potionView.slug} side={potionView.side} onClose={closePotions} />
+      )}
     </section>
   )
 }

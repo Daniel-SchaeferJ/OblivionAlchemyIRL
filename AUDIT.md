@@ -287,3 +287,32 @@ anon reads plants 200 · anon reads favorites 401 · anon writes plants 401 · a
 - HTML payload is 740 KB raw (30.5 KB Brotli) because the RSC payload carries the full 72-plant dataset; slice/stream card data if the catalogue grows substantially.
 - Re-enable distributed rate limiting (Vercel Pro WAF or Upstash Redis) and Supabase CAPTCHA before a wide public launch.
 - Add Lighthouse CI / automated Playwright checks to catch regressions in bundle size, LCP, CLS and a11y.
+
+## 11. Dual-sided Potions card: Oblivion potions + real-world uses (2026-12-15)
+
+**Requirement:** the **Potions?** tab must exist on both sides of the card. Front/Oblivion side keeps the existing behaviour (potion effects + compatible combinations); back/real-world side opens the same style of expanded card describing the real-life usages/potions of the real-world counterpart.
+
+### 11.1 Research (delegated) & data validation
+
+- Delegated research agent produced `data/raw/real-uses.json`: 72/72 ingredients matched to `data/plants.json` slugs and real common/scientific names (0 mismatches), 271 real-world uses across 7 categories (Culinary, Herbal & traditional, Fragrance, Dye & craft, Industrial, Ornamental, Other), `summary` for every ingredient, `traditionalPotions` for 62/72, `safety` notes for 52/72, 90 verified source URLs, and a top-level educational disclaimer.
+- `data/real-uses.json` (runtime copy, minified ~81 KB) + `lib/real-uses.ts` expose typed `getRealUses(slug)` (cached) and category pill tones. Validation confirmed 0 missing slugs, 0 empty use lists, 0 entries without sources.
+
+### 11.2 Implementation
+
+- `components/plant-card.tsx`: two Potions? triggers — front trigger active only when unflipped (opens side `oblivion`), back trigger active only when flipped (opens side `real`, opposite Wikipedia). Each has `aria-hidden`/`tabIndex` toggling with flip state, `aria-haspopup="dialog"`, and an accessible name that starts with the visible text ("Potions? — …"). Front face reserves bottom padding so the button never overlaps the stats/flip hint.
+- `components/grimoire.tsx`: dialog state tracks `{ slug, side }`.
+- `components/potion-dialog.tsx`: same native `<dialog>` shell, focus trap, scroll lock, Esc/X/backdrop close and focus return for both modes. Real mode shows the counterpart photo, common + scientific name, "In Oblivion this is …" cross-reference, summary, stats pills, a prominent **Safety note** banner when present, use cards with category pills, a **Traditional preparations & potions** panel, and a collapsible "About these notes & sources" section with the disclaimer and source links. Header eyebrow tracking reduced on small screens so it stays on one line on mobile.
+
+### 11.3 Verification (Playwright, local production build)
+
+| Check | Result |
+|---|---|
+| Front Potions? | ✅ Visible/active only on unflipped card; opens `data-side="oblivion"` with Oblivion name, partner chips, UESP link; partner navigation + Back works |
+| Back Potions? | ✅ Active only when flipped; opens `data-side="real"` with real common name (e.g. Foxglove), summary, 4 use cards, Safety note, Traditional preparations, 2 sources |
+| Other plants | ✅ Nirnroot ↔ Sweet flag shows 4 uses, safety + traditional preparations; data spot-check across 72 entries |
+| Keyboard & focus | ✅ Focus lands on close button; 25–30 Tab presses stay inside dialog in both modes; Esc and X close; focus returns to the exact trigger (front or back) |
+| Accessibility | ✅ axe-core **0 violations** on the page and with the real-world dialog open; accessible names include visible "Potions?" text |
+| Console | ✅ 0 console/page errors |
+| Responsiveness | ✅ 0 horizontal overflow at 1440, 390 and 320 px; dialog bounded (390: 367×803 in 844 viewport; 320: 301×670 in 700 viewport) |
+| Performance | ✅ Real-world dialog click → open ≈ 69 ms local (first open, cold component); reuses cached immutable card photo + static dialog shell; Oblivion dialog ≈ 81 ms; 0 optimizer requests |
+| Lint / build | ✅ `npm run lint` 0 errors/0 warnings; `npm run build` succeeds |

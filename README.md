@@ -30,7 +30,7 @@ Flip a card to leave Cyrodiil behind: the front is the in-game ingredient (icon,
 | **Grimoire** | Logged-in users can toggle **My grimoire** to see only their favorites, with an empty state that guides them back to the card grid. |
 | **Delight** | If a signed-out visitor taps a heart, the sign-in dialog opens and the favorite is completed automatically once they authenticate. |
 | **Speed** | Card photos and icons are cached in the browser/CDN for a year (`immutable`); photos are preloaded on hover/focus/touch; flipped cards are remembered in `localStorage` so reopened cards are already flipped when you return. |
-| **Potions?** | On the real-world side of every flipped card, **Potions?** opens a large responsive card listing every potion effect that ingredient can contribute to, what each potion does, and which other flora in the codex share that effect (with icons) so you can combine them. Partner chips are clickable to explore their potions, with Back navigation, a quick 2-ingredient mix suggestion, and a collapsible "How mixing works in Oblivion" explainer. Icons are direct immutable static images and the dialog opens without backdrop blur so it appears instantly. |
+| **Potions?** | Every card has a **Potions?** link at the bottom-left of **both** faces. On the **Oblivion (front) side** it opens a large responsive card listing every potion effect that ingredient can contribute to, what each potion does, and which other flora in the codex share that effect (with icons) so you can combine them — partner chips are clickable with Back navigation, a quick 2-ingredient mix suggestion, and a collapsible "How mixing works in Oblivion" explainer. On the **real-world (back) side** it opens the same style of card describing the real counterpart's real-life uses (culinary, herbal/traditional, dye, fragrance, industrial, ornamental) with category pills, traditional preparations, a prominent safety note for toxic plants, and a collapsible disclaimer + verified sources. Icons/photos are direct immutable static images and the dialog has no backdrop blur, so it opens almost instantly. |
 
 ## Tech stack
 
@@ -47,7 +47,8 @@ app/                     Next.js App Router (layout, page, global styles, icon)
 components/              AuthProvider/AuthModal, SiteHeader, Grimoire, PlantCard
 lib/                     Typed plant catalogue + Supabase browser client
 data/plants.json         Merged, verified dataset (72 plants)
-data/potions.json        Potion effect metadata & mechanics notes (compatible partners derived from plant effects)
+data/potions.json        Oblivion potion effect metadata & mechanics notes (compatible partners derived from plant effects)
+data/real-uses.json      Real-world usages, preparations, safety notes & sources per ingredient
 data/raw/                Source datasets collected by delegated research agents
 public/images/real/      72 optimised WebP photos (≈900px wide)
 public/images/oblivion/  72 in-game ingredient icons (from UESP)
@@ -59,6 +60,7 @@ scripts/fetch-images.mjs Image downloader/optimiser used during data prep
 ### Database & security model
 
 - `data/raw/potions.json` — full Oblivion potion research artifact produced and validated by a delegated agent from UESP: 66 effect descriptions/potion names and, for each of the 72 flora, every effect it can contribute to with the list of other codex flora that share it. `data/potions.json` ships the compact effect metadata; compatible partner lists are derived at runtime from the plant effects and verified identical to the research output.
+- `data/raw/real-uses.json` — real-world usages research artifact produced by a delegated agent and validated against all 72 real counterparts: 271 uses across 7 categories, traditional preparations for 62/72, safety notes for 52/72 (toxic species such as foxglove, monkshood, deadly nightshade and fly agaric are flagged), and 90 verified source URLs, plus an educational-use disclaimer. `data/real-uses.json` is the minified runtime data consumed by `lib/real-uses.ts`.
 - `public.plants` — reference catalogue. `SELECT` granted to `anon`/`authenticated`; writes are not granted to API roles at all (seeded by the project owner).
 - `public.favorites` — `(user_id, plant_slug)` primary key, `user_id` FK → `auth.users` (cascade), `plant_slug` FK → `plants` (cascade).
   - RLS enabled. Policies allow **select / insert / delete only when `auth.uid() = user_id`**.

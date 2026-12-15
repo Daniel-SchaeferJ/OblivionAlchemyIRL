@@ -6,6 +6,8 @@ import { effectTone, type Plant } from '@/lib/plants'
 import { useAuth } from '@/components/auth-context'
 import { readCachedFlips, writeCachedFlip } from '@/lib/card-cache'
 
+export type PotionsSide = 'oblivion' | 'real'
+
 function HeartIcon({ filled }: { filled: boolean }) {
   return (
     <svg
@@ -31,7 +33,7 @@ export const PlantCard = memo(function PlantCard({
 }: {
   plant: Plant
   index?: number
-  onShowPotions: (slug: string) => void
+  onShowPotions: (slug: string, side: PotionsSide) => void
 }) {
   const [flipped, setFlipped] = useState(false)
   // The real-world photo is only mounted/loaded once the visitor shows intent to flip
@@ -86,7 +88,7 @@ export const PlantCard = memo(function PlantCard({
           <span className="absolute bottom-3 left-3 h-4 w-4 rounded-bl border-b border-l border-gold/45" aria-hidden="true" />
           <span className="absolute bottom-3 right-3 h-4 w-4 rounded-br border-b border-r border-gold/45" aria-hidden="true" />
 
-          <div className="relative flex h-full flex-col items-center px-5 pb-5 pt-6 text-center">
+          <div className="relative flex h-full flex-col items-center px-5 pb-10 pt-6 text-center">
             <span className="rounded-full border border-gold/25 bg-gold/10 px-2.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.28em] text-gold-light/90">
               Oblivion
             </span>
@@ -259,7 +261,29 @@ export const PlantCard = memo(function PlantCard({
         <HeartIcon filled={isFavorite} />
       </button>
 
-      {/* Potions trigger — opposite the Wikipedia link; active only when the back face is showing */}
+      {/* Potions trigger (front / Oblivion side) — active only while the front face is showing */}
+      <button
+        type="button"
+        tabIndex={flipped ? -1 : 0}
+        aria-hidden={flipped}
+        aria-haspopup="dialog"
+        onClick={(e) => {
+          e.stopPropagation()
+          onShowPotions(plant.slug, 'oblivion')
+        }}
+        aria-label={`Potions? — show Oblivion potions and combinations for ${plant.name}`}
+        className={`absolute bottom-3 left-3 z-30 inline-flex items-center gap-1 rounded-full border border-gold/35 bg-black/70 px-2.5 py-1 text-[10px] font-semibold text-gold-light backdrop-blur transition hover:border-gold/70 hover:bg-gold/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 ${
+          flipped ? 'pointer-events-none opacity-0' : 'opacity-100'
+        }`}
+      >
+        <svg viewBox="0 0 24 24" className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <path d="M9 3h6M10 3v6.2L5.2 17a2.4 2.4 0 002 3.6h9.6a2.4 2.4 0 002-3.6L14 9.2V3" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M7.5 15.5c1.6-1.1 3.2-1.1 4.8 0s3.2 1.1 4.8 0" strokeLinecap="round" />
+        </svg>
+        Potions?
+      </button>
+
+      {/* Potions trigger (back / real-world side) — opposite the Wikipedia link; active only when flipped */}
       <button
         type="button"
         tabIndex={flipped ? 0 : -1}
@@ -267,10 +291,10 @@ export const PlantCard = memo(function PlantCard({
         aria-haspopup="dialog"
         onClick={(e) => {
           e.stopPropagation()
-          onShowPotions(plant.slug)
+          onShowPotions(plant.slug, 'real')
         }}
-        aria-label={`Show potions and combinations for ${plant.name}`}
-        className={`absolute bottom-3 left-3 z-30 inline-flex items-center gap-1 rounded-full border border-gold/35 bg-black/70 px-2.5 py-1 text-[10px] font-semibold text-gold-light backdrop-blur transition hover:border-gold/70 hover:bg-gold/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 ${
+        aria-label={`Potions? — show real-world uses and preparations for ${plant.real.commonName}`}
+        className={`absolute bottom-3 left-3 z-30 inline-flex items-center gap-1 rounded-full border border-moss/45 bg-black/70 px-2.5 py-1 text-[10px] font-semibold text-moss-light backdrop-blur transition hover:border-moss/80 hover:bg-moss/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-moss/60 ${
           flipped ? 'opacity-100' : 'pointer-events-none opacity-0'
         }`}
       >
