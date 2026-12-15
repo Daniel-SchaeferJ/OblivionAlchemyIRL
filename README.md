@@ -37,7 +37,7 @@ Flip a card to leave Cyrodiil behind: the front is the in-game ingredient (icon,
 - **Language:** TypeScript (required: Rust or TypeScript)
 - **Framework:** Next.js 16 (App Router, React 19, Tailwind CSS 4)
 - **Auth + database:** Supabase — Auth (email/password) + Postgres with row-level security, attached through the Vercel Marketplace integration
-- **Hosting:** Vercel, auto-deploying on pushes to `main` via the Vercel GitHub integration
+- **Hosting:** Vercel (Hobby), auto-deploying on pushes to `main` via the Vercel GitHub integration; security headers include CSP, HSTS, `X-Frame-Options: DENY`, COOP/CORP `same-origin`
 - **Data:** static JSON (`data/plants.json`) drives the catalogue; the same data is seeded into the `plants` table, and `favorites` references it with a foreign key.
 
 ### Project layout
@@ -69,7 +69,7 @@ scripts/fetch-images.mjs Image downloader/optimiser used during data prep
 ### Caching, rate limiting & abuse protection
 
 - **CDN & browser caching:** the prerendered HTML is CDN-cached; `/images/*` is served with `Cache-Control: public, max-age=31536000, immutable`; `/_next/static/*` is immutable by Next.js default.
-- **Client card cache (`lib/card-cache.ts`):** flipped card slugs are stored in `localStorage` and restored on load, and the real-world photo is preloaded/decoded on hover, focus, touch or flip so the reveal is instant.
+- **Client card cache (`lib/card-cache.ts`):** flipped card slugs are stored in `localStorage` and restored on load; back-face photos are mounted only on hover, focus, touch, flip or cached restore, so the initial page doesn't download hidden photos.
 - **Application guard (`proxy.ts`):** runs before HTML/route requests — blocks scanner user agents and common probe paths (`.env`, `.git`, `wp-admin`, `phpmyadmin`, `*.php`, …) with 403, enforces a 25-req/10 s burst and 90-req/min sustained limit with 429 + `Retry-After`, escalates repeat offenders up to 15 minutes, and rejects non-GET/HEAD/OPTIONS methods. Static assets bypass the proxy and are served straight from the CDN.
 - **Platform DDoS protection:** Vercel's automatic DDoS mitigation remains active on all plans. A project-level Vercel Firewall rate-limit rule was tested and then **removed**: on the Hobby plan, the resulting Vercel Security Checkpoint challenge could lock out legitimate visitors sharing an IP after a traffic burst ("Failed to verify your browser"). Distributed rate limiting can be layered back in on Vercel Pro WAF or with Upstash Redis; the in-app guard stays dependency-free and protects the served routes.
 

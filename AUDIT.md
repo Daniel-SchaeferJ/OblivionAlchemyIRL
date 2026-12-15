@@ -56,6 +56,8 @@ Design notes:
 | `Content-Security-Policy` | `default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'` |
 | `X-Content-Type-Options` | `nosniff` |
 | `X-Frame-Options` | `DENY` |
+| `Cross-Origin-Opener-Policy` | `same-origin` |
+| `Cross-Origin-Resource-Policy` | `same-origin` |
 | `Referrer-Policy` | `strict-origin-when-cross-origin` |
 | `Permissions-Policy` | `camera=(), microphone=(), geolocation=(), browsing-topics=()` |
 | `Strict-Transport-Security` | `max-age=63072000; includeSubDomains; preload` |
@@ -64,15 +66,18 @@ Design notes:
 Note: `'unsafe-inline'` is required for Next.js's inline hydration scripts/style attributes; `'unsafe-eval'` is only added in development and is absent from production. A nonce-based CSP (middleware) would remove `'unsafe-inline'` but adds complexity not warranted for this app; Supabase is the only allowed third-party origin.
 
 ### 1.6 Dependency audit
-- `npm audit --omit=dev`: **0 vulnerabilities** (last run 2026-12-15).
+- `npm audit` (full and `--omit=dev`): **0 vulnerabilities** (re-run 2026-12-15).
+- `next` and `eslint-config-next` updated to **16.5.2**; unused `zod` dependency removed.
+- `npm run lint`: **0 errors, 0 warnings**.
 - No unused scaffold assets shipped (default SVGs/favicon removed).
 
 ### 1.7 Accepted risks / follow-ups
-- Email confirmation is ON in the Supabase project until the dashboard toggle is flipped (product decision, not a vulnerability). Supabase's built-in rate limits protect sign-up/sign-in.
-- No CAPTCHA/bot protection on sign-up (Supabase defaults apply).
-- Client-side error message for network failure is generic; no telemetry/error reporting configured.
-- The anon key is public by design; all authorization relies on RLS, which was verified above.
-- Exposure of the Vercel/GitHub tokens used during development is a process risk — rotate any key shared in chat.
+- Email confirmation is **OFF** (`mailer_autoconfirm: true`) as required by the product brief, and sign-up is open with no CAPTCHA configured; Supabase's built-in rate limits (429) apply. Before wider public launch, enable Supabase CAPTCHA (Turnstile/hCaptcha) and/or email confirmation.
+- CSP keeps `'unsafe-inline'` for Next.js hydration scripts/styles (no `'unsafe-eval'` in production, no dangerous HTML sinks, no third-party scripts).
+- Hobby-plan Vercel Firewall custom rules were removed after the Security Checkpoint challenge locked out legitimate shared-IP visitors; protection relies on Vercel's baseline DDoS mitigation plus the in-app `proxy.ts` guard. For distributed rate limiting, upgrade to Vercel Pro WAF or add Upstash Redis.
+- No password-reset flow yet; no telemetry/error reporting configured.
+- The anon key is public by design; all authorization relies on RLS, which was verified live.
+- Rotate any Vercel/GitHub/Supabase API keys shared during development as a process hygiene step.
 
 ## 2. Responsiveness audit
 
@@ -228,3 +233,57 @@ Against the deployed URL:
 - **Verified data facts:** 71/72 flora have at least one compatible flora partner; Nirnroot's four Drain effects are unique among Oblivion ingredients (no flora partner); 8 effects are single-holder within the 72-flora codex (Drain Health, Drain Fatigue, Drain Agility, Drain Speed, Fortify Agility, Fortify Fatigue, Reflect Spell, Restore Willpower); most common is Restore Fatigue (24 flora).
 - **UX:** Potions? sits opposite Wikipedia on the real-world card face; opens a larger native dialog-cards with per-effect potion names, descriptions, all compatible flora (icon chips), a quick 2-ingredient mix, clickable partner exploration with Back, stats pills, and a collapsible rules explainer. Zero console errors; responsive at 1440/768/390/320 with no horizontal overflow.
 - **Performance pass (Potions dialog):** measured click → dialog open ≈ 20 ms and first paint ≈ 34 ms. Removed three sources of slowness: (1) partner/header icons now render as direct static `/images/oblivion/*.png` `<img>` elements (cached `immutable`) instead of going through the `/_next/image` optimizer for new 32/48 px variants — all 16 icons decode ≈ 80 ms after open instead of ≈ 203 ms before even on a warm localhost CDN, with far larger savings on Vercel cold image-optimization; (2) dropped `backdrop-filter: blur(8px)` and the heavy multi-layer shadow on the dialog/backdrop, which forced expensive compositing over the 72-card page, and shortened the entrance animation to 150 ms; (3) `data/potions.json` shrank from ~100 KB to ~13 KB by shipping only effect metadata + mechanics notes and deriving compatible partners from the already-bundled plant effects (validated identical to the delegated research output). `getPotionInfo` is cached per slug and the dialog memoizes lookups; card grid re-renders are skipped via `React.memo` with a stable callback.
+
+
+## 10. Fresh security & performance audit (post-Potions, 2026-12-15)
+
+### 10.1 Security
+
+| Check | Result |
+|---|---|
+| `npm audit` (prod + full) | ✅ 0 vulnerabilities |
+| Dependencies | ✅ `next` / `eslint-config-next` updated 16.5.1 → 16.5.2; unused `zod` removed |
+| Lint | ✅ `npm run lint` 0 errors / 0 warnings |
+| Secret scan of built client output (188 files) | ✅ 0 hits for service-role key, secret key, JWT secret, Postgres password; only the intended `NEXT_PUBLIC_*` Supabase URL/anon/publishable keys are embedded |
+| Git history / tracked files | ✅ No tokens (`vcp_`/`vck_`/`sb_secret_`) in history; `.env.local` untracked and gitignored |
+| Vercel env audit | ✅ 18 encrypted vars; only 3 `NEXT_PUBLIC_*`; server secrets never referenced by client code |
+| Unsafe sinks in source | ✅ No `dangerouslySetInnerHTML`, `innerHTML`, `eval(`, `new Function`, `document.write` |
+| Source maps | ✅ None emitted in `.next/static` |
+| External links (`target="_blank"`) | ✅ All 3 links include `rel="noopener noreferrer"` |
+| Supabase Auth settings | ✅ Only `email` provider enabled; email confirmation off as required; login/sign-up protected by Supabase rate limits (429 observed earlier) |
+| HTTP → HTTPS | ✅ 308 redirect to HTTPS |
+| Security headers (prod + local) | ✅ CSP, nosniff, `X-Frame-Options: DENY`, COOP/CORP `same-origin`, strict referrer policy, Permissions-Policy, HSTS preload; no `X-Powered-By` (see §1.5) |
+| App guard (`proxy.ts`) API/route tests (local, per-IP) | ✅ HEAD 200, OPTIONS 204, DELETE 405; probe paths (`.env`, `.env.local`, `.git/config`, `wp-login.php`, `xmlrpc.php`, `config.json`, `index.php`, `vendor/autoload.php`, `actuator/health`, `.aws/credentials`) → 403; trailing-slash variants 308 → 403; scanner UAs (sqlmap, Nikto, nmap, masscan, Acunetix) → 403; normal `curl` UA 200; burst 25×200 then 429 `Retry-After: 60` |
+| App guard on production | ✅ `sqlmap` UA → 403; `/.env` → 403, immediate follow-up from same IP → 429 with `Retry-After: 120` (escalation) |
+
+**Live RLS & grant matrix (anon key + two fresh temp users, deleted afterwards — 18/18 PASS):**
+anon reads plants 200 · anon reads favorites 401 · anon writes plants 401 · authenticated writes plants 403 · user A inserts own favorite 201 · user B sees `[]` of A · user B inserts favorite for A 403 (RLS) · user B delete of A row is a no-op (A's row survives) · favorites PATCH 403 (no UPDATE grant/policy) · duplicate favorite 409 · nonexistent plant FK 409 · user A deletes own favorite 204 · anon writes favorites 401 · plants columns contain no sensitive fields · temp audit users cleaned (only owner account remains) · `mailer_autoconfirm: true` · only email provider enabled.
+
+### 10.2 Performance (production, 1440×1000, cold cache, CDP)
+
+**Issue found & fixed in this audit:** every card previously mounted its hidden back-face real-world photo (Next.js `<Image>`) on initial load, so the first viewport downloaded 32 hidden photos. Back photos now mount only on hover/focus/touch/flip (or when restored from the flip cache), while the flip animation still shows a loaded image.
+
+| Metric | Before fix (local measurement) | After fix (production) |
+|---|---|---|
+| Requests on initial load | 76 | **44** (−42%) |
+| Transfer size | 1,190 KB | **423 KB** (−64%) |
+| Decoded bytes | 1,818 KB | **1,055 KB** (−42%) |
+| Hidden back-face photos loaded up front | 32 (774 KB) | **0 (0 KB)** |
+| `/ _next/image` requests | 60 | 28 (visible front icons only, 42 KB) |
+| JS transfer / decoded | 233 KB / 830 KB (6 files) | 240 KB / 830 KB (6 files; largest chunks 102 / 72 / 50 KB br) |
+| CSS | 12 KB | 12 KB |
+| Fonts | 130 KB (8 woff2) | 130 KB (8 woff2) |
+| HTML | — | 30.5 KB Brotli (740 KB identity) |
+| TTFB / FCP / LCP | 63 / 288 / 288 ms (localhost) | **58 / 560 / 560 ms** |
+| CLS | 0.0004 | **0.0004** |
+| Long tasks | 1 (86 ms local) | 1 (63 ms) |
+| CDN cache | — | HTML `x-vercel-cache: HIT`; images `public, max-age=31536000, immutable` |
+| Potions dialog open | — | 18 ms click → open, 33 ms → first paint; 0 optimizer requests |
+
+**Post-deploy functional smoke on production:** lazy back-face photo loads on hover/flip/keyboard/reload; Potions dialog opens, partner navigation, Esc/X/backdrop close, focus returns, 0 axe violations, 0 console errors, 0 horizontal overflow at 390 / 768 / 1440.
+
+**Recommendations (not blocking):**
+- Fonts are now the largest static asset class (130 KB / 8 files); trim unused Spectral/Cinzel weights or subset italic only where used if further savings are needed.
+- HTML payload is 740 KB raw (30.5 KB Brotli) because the RSC payload carries the full 72-plant dataset; slice/stream card data if the catalogue grows substantially.
+- Re-enable distributed rate limiting (Vercel Pro WAF or Upstash Redis) and Supabase CAPTCHA before a wide public launch.
+- Add Lighthouse CI / automated Playwright checks to catch regressions in bundle size, LCP, CLS and a11y.
