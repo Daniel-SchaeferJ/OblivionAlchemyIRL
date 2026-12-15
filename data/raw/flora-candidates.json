@@ -1,0 +1,819 @@
+[
+  {
+    "name": "Alkanet Flower",
+    "page": "https://en.uesp.net/wiki/Oblivion:Alkanet_Flower",
+    "effects": [
+      "Restore Intelligence",
+      "Resist Poison",
+      "Light"
+    ],
+    "description": "Harvested from Alkanet, a fairly common flower in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/8/8e/OBR-icon-ingredient-Alkanet_Flower.png/96px-OBR-icon-ingredient-Alkanet_Flower.png",
+    "slug": "alkanet-flower"
+  },
+  {
+    "name": "Aloe Vera Leaves",
+    "page": "https://en.uesp.net/wiki/Oblivion:Aloe_Vera_Leaves",
+    "effects": [
+      "Restore Fatigue",
+      "Restore Health",
+      "Invisibility"
+    ],
+    "description": "Harvested from Aloe Vera, a plant that grows primarily in the Gold Coast.",
+    "icon_url": "https://images.uesp.net/thumb/1/15/OBR-icon-ingredient-Aloe_Vera_Leaves.png/96px-OBR-icon-ingredient-Aloe_Vera_Leaves.png",
+    "slug": "aloe-vera-leaves"
+  },
+  {
+    "name": "Apple",
+    "page": "https://en.uesp.net/wiki/Oblivion:Apple",
+    "effects": [
+      "Restore Fatigue",
+      "Fortify Willpower"
+    ],
+    "description": "Food, widely found in houses and dining halls.",
+    "icon_url": "https://images.uesp.net/thumb/a/a5/OBR-icon-ingredient-Apple.png/96px-OBR-icon-ingredient-Apple.png",
+    "slug": "apple"
+  },
+  {
+    "name": "Arrowroot",
+    "page": "https://en.uesp.net/wiki/Oblivion:Arrowroot",
+    "effects": [
+      "Restore Agility",
+      "Fortify Strength"
+    ],
+    "description": "Harvested from Arrowroot Plant, a plant that is found in the Gold Coast and Nibenay Valley.",
+    "icon_url": "https://images.uesp.net/thumb/f/f6/OB-icon-ingredient-Arrowroot.png/48px-OB-icon-ingredient-Arrowroot.png",
+    "slug": "arrowroot"
+  },
+  {
+    "name": "Bergamot Seeds",
+    "page": "https://en.uesp.net/wiki/Oblivion:Bergamot_Seeds",
+    "effects": [
+      "Resist Disease",
+      "Dispel"
+    ],
+    "description": "Harvested from Bergamot, a flower, particularly common along the Orange Road and near Bravil.",
+    "icon_url": "https://images.uesp.net/thumb/d/d4/OB-icon-ingredient-Seeds.png/48px-OB-icon-ingredient-Seeds.png",
+    "slug": "bergamot-seeds"
+  },
+  {
+    "name": "Blackberry",
+    "page": "https://en.uesp.net/wiki/Oblivion:Blackberry",
+    "effects": [
+      "Restore Fatigue",
+      "Resist Shock",
+      "Fortify Endurance",
+      "Restore Magicka"
+    ],
+    "description": "Food, found in many houses and dining halls. It can also be harvested from Blackberry Bushes found on some farms and in the wild in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/5/57/OB-icon-ingredient-Blackberry.png/48px-OB-icon-ingredient-Blackberry.png",
+    "slug": "blackberry"
+  },
+  {
+    "name": "Bloodgrass",
+    "page": "https://en.uesp.net/wiki/Oblivion:Bloodgrass",
+    "effects": [
+      "Chameleon",
+      "Resist Paralysis",
+      "Fortify Health"
+    ],
+    "description": "Harvested from Blood Grass, a common plant in the Planes of Oblivion.",
+    "icon_url": "https://images.uesp.net/thumb/0/01/OB-icon-ingredient-Bloodgrass.png/48px-OB-icon-ingredient-Bloodgrass.png",
+    "slug": "bloodgrass"
+  },
+  {
+    "name": "Bog Beacon Asco Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Bog_Beacon_Asco_Cap",
+    "effects": [
+      "Restore Magicka",
+      "Shield"
+    ],
+    "description": "Harvested from Bog Beacon, a plant found in Blackwood.",
+    "icon_url": "https://images.uesp.net/thumb/8/8f/OB-icon-ingredient-Bog_Beacon_Cap.png/48px-OB-icon-ingredient-Bog_Beacon_Cap.png",
+    "slug": "bog-beacon-asco-cap"
+  },
+  {
+    "name": "Cairn Bolete Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Cairn_Bolete_Cap",
+    "effects": [
+      "Restore Health",
+      "Resist Paralysis"
+    ],
+    "description": "Harvested from Cairn Bolete, a mushroom found in many caves.",
+    "icon_url": "https://images.uesp.net/thumb/5/55/OB-icon-ingredient-Cairn_Bolete_Cap.png/48px-OB-icon-ingredient-Cairn_Bolete_Cap.png",
+    "slug": "cairn-bolete-cap"
+  },
+  {
+    "name": "Carrot",
+    "page": "https://en.uesp.net/wiki/Oblivion:Carrot",
+    "effects": [
+      "Restore Fatigue",
+      "Night-Eye",
+      "Fortify Intelligence"
+    ],
+    "description": "Food, commonly found in houses and dining halls. Can also be harvested from Carrot Plants, which are found growing on many farms.",
+    "icon_url": "https://images.uesp.net/thumb/e/ed/OB-icon-ingredient-Carrot.png/48px-OB-icon-ingredient-Carrot.png",
+    "slug": "carrot"
+  },
+  {
+    "name": "Cinnabar Polypore Red Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Cinnabar_Polypore_Red_Cap",
+    "effects": [
+      "Restore Agility",
+      "Shield"
+    ],
+    "description": "Harvested from red-colored Cinnabar Polypores, a mushroom that grows sparsely in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/2/2d/OB-icon-ingredient-Cinnabar_Polypore_Red_Cap.png/48px-OB-icon-ingredient-Cinnabar_Polypore_Red_Cap.png",
+    "slug": "cinnabar-polypore-red-cap"
+  },
+  {
+    "name": "Cinnabar Polypore Yellow Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Cinnabar_Polypore_Yellow_Cap",
+    "effects": [
+      "Restore Endurance",
+      "Fortify Endurance",
+      "Reflect Spell"
+    ],
+    "description": "Harvested from yellow-colored Cinnabar Polypores, a mushroom that grows sparsely in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/b/b9/OB-icon-ingredient-Cinnabar_Polypore_Yellow_Cap.png/48px-OB-icon-ingredient-Cinnabar_Polypore_Yellow_Cap.png",
+    "slug": "cinnabar-polypore-yellow-cap"
+  },
+  {
+    "name": "Clouded Funnel Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Clouded_Funnel_Cap",
+    "effects": [
+      "Restore Intelligence",
+      "Fortify Intelligence"
+    ],
+    "description": "Harvested from Clouded Funnel Cap, a mushroom common in mountainous regions (Jerall and Valus Mountains) and Blackwood.",
+    "icon_url": "https://images.uesp.net/thumb/a/a0/OB-icon-ingredient-Clouded_Funnel_Cap.png/48px-OB-icon-ingredient-Clouded_Funnel_Cap.png",
+    "slug": "clouded-funnel-cap"
+  },
+  {
+    "name": "Columbine Root Pulp",
+    "page": "https://en.uesp.net/wiki/Oblivion:Columbine_Root_Pulp",
+    "effects": [
+      "Restore Personality",
+      "Resist Frost",
+      "Fortify Magicka",
+      "Chameleon"
+    ],
+    "description": "Harvested from Columbine, a flower that is common in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/7/7a/OB-icon-ingredient-Root_Pulp.png/48px-OB-icon-ingredient-Root_Pulp.png",
+    "slug": "columbine-root-pulp"
+  },
+  {
+    "name": "Corn",
+    "page": "https://en.uesp.net/wiki/Oblivion:Corn",
+    "effects": [
+      "Restore Fatigue",
+      "Restore Intelligence",
+      "Shock Shield"
+    ],
+    "description": "Food, commonly found in houses and dining halls. Can also be harvested from Corn Stalks, which are found growing in many farms.",
+    "icon_url": "https://images.uesp.net/thumb/3/35/OB-icon-ingredient-Corn.png/48px-OB-icon-ingredient-Corn.png",
+    "slug": "corn"
+  },
+  {
+    "name": "Dragon's Tongue",
+    "page": "https://en.uesp.net/wiki/Oblivion:Dragon%27s_Tongue",
+    "effects": [
+      "Resist Fire",
+      "Restore Health",
+      "Fire Shield"
+    ],
+    "description": "Harvested from Dragon's Tongue Plants, a flower found in a few clusters south of Bravil and more sparsely throughout the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/a/aa/OB-icon-ingredient-Dragon_Tongue.png/48px-OB-icon-ingredient-Dragon_Tongue.png",
+    "slug": "dragon-s-tongue"
+  },
+  {
+    "name": "Dryad Saddle Polypore Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Dryad_Saddle_Polypore_Cap",
+    "effects": [
+      "Restore Luck",
+      "Resist Frost"
+    ],
+    "description": "Harvested from Dryad's Saddel [sic] Polypore, a rare mushroom that only grows in a few select locations.",
+    "icon_url": "https://images.uesp.net/thumb/9/90/OB-icon-ingredient-Dryad_Saddle_Polypore_Cap.png/48px-OB-icon-ingredient-Dryad_Saddle_Polypore_Cap.png",
+    "slug": "dryad-saddle-polypore-cap"
+  },
+  {
+    "name": "Elf Cup Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Elf_Cup_Cap",
+    "effects": [
+      "Cure Disease",
+      "Fortify Strength"
+    ],
+    "description": "Harvested from Elf Cups, a mushroom found growing sparsely in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/4/4b/OB-icon-ingredient-Elf_Cup.png/48px-OB-icon-ingredient-Elf_Cup.png",
+    "slug": "elf-cup-cap"
+  },
+  {
+    "name": "Emetic Russula Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Emetic_Russula_Cap",
+    "effects": [
+      "Restore Agility",
+      "Shield"
+    ],
+    "description": "Harvested from Emetic Russula, a mushroom found growing sparsely in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/d/d1/OB-icon-ingredient-Emetic_Russula_Cap.png/48px-OB-icon-ingredient-Emetic_Russula_Cap.png",
+    "slug": "emetic-russula-cap"
+  },
+  {
+    "name": "Fennel Seeds",
+    "page": "https://en.uesp.net/wiki/Oblivion:Fennel_Seeds",
+    "effects": [
+      "Restore Fatigue"
+    ],
+    "description": "Harvested from Fennel, a plant found primarily in the northern section of the Gold Coast.",
+    "icon_url": "https://images.uesp.net/thumb/d/d4/OB-icon-ingredient-Seeds.png/48px-OB-icon-ingredient-Seeds.png",
+    "slug": "fennel-seeds"
+  },
+  {
+    "name": "Flax Seeds",
+    "page": "https://en.uesp.net/wiki/Oblivion:Flax_Seeds",
+    "effects": [
+      "Restore Magicka",
+      "Feather",
+      "Shield"
+    ],
+    "description": "Harvested from Flax, a common flower found in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/d/d4/OB-icon-ingredient-Seeds.png/48px-OB-icon-ingredient-Seeds.png",
+    "slug": "flax-seeds"
+  },
+  {
+    "name": "Fly Amanita Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Fly_Amanita_Cap",
+    "effects": [
+      "Restore Agility",
+      "Restore Health"
+    ],
+    "description": "Harvested from Fly Amanita, a common mushroom in cities and in the Great Forest.",
+    "icon_url": "https://images.uesp.net/thumb/0/06/OB-icon-ingredient-Fly_Amanita_Cap.png/48px-OB-icon-ingredient-Fly_Amanita_Cap.png",
+    "slug": "fly-amanita-cap"
+  },
+  {
+    "name": "Foxglove Nectar",
+    "page": "https://en.uesp.net/wiki/Oblivion:Foxglove_Nectar",
+    "effects": [
+      "Resist Poison",
+      "Resist Paralysis",
+      "Restore Luck",
+      "Resist Disease"
+    ],
+    "description": "Harvested from Foxglove, a common flower in certain parts of the Nibenay Valley and Nibenay Basin.",
+    "icon_url": "https://images.uesp.net/thumb/c/c0/OB-icon-ingredient-Wax.png/48px-OB-icon-ingredient-Wax.png",
+    "slug": "foxglove-nectar"
+  },
+  {
+    "name": "Garlic",
+    "page": "https://en.uesp.net/wiki/Oblivion:Garlic",
+    "effects": [
+      "Resist Disease",
+      "Frost Shield",
+      "Fortify Strength"
+    ],
+    "description": "Found in several houses and dining halls, but not technically classified as food. It can also be harvested from Garlic Clusters (treated as plants), which are found in some houses' basements (especially in Skingrad).",
+    "icon_url": "https://images.uesp.net/thumb/8/80/OB-icon-ingredient-Garlic.png/48px-OB-icon-ingredient-Garlic.png",
+    "slug": "garlic"
+  },
+  {
+    "name": "Ginkgo Leaf",
+    "page": "https://en.uesp.net/wiki/Oblivion:Ginkgo_Leaf",
+    "effects": [
+      "Restore Speed",
+      "Fortify Magicka"
+    ],
+    "description": "Cannot be harvested or collected. There are a few guaranteed samples, but otherwise it is randomly found on alchemists and in some containers.",
+    "icon_url": "https://images.uesp.net/thumb/c/c3/OB-icon-ingredient-Red_Ginkgo.png/48px-OB-icon-ingredient-Red_Ginkgo.png",
+    "slug": "ginkgo-leaf"
+  },
+  {
+    "name": "Ginseng",
+    "page": "https://en.uesp.net/wiki/Oblivion:Ginseng",
+    "effects": [
+      "Cure Poison",
+      "Fortify Magicka"
+    ],
+    "description": "Harvested from Ginseng Plants, flowers which grow sparsely in the Gold Coast and Nibenay Valley.",
+    "icon_url": "https://images.uesp.net/thumb/2/23/OB-icon-ingredient-Ginseng.png/48px-OB-icon-ingredient-Ginseng.png",
+    "slug": "ginseng"
+  },
+  {
+    "name": "Grapes",
+    "page": "https://en.uesp.net/wiki/Oblivion:Grapes",
+    "effects": [
+      "Restore Fatigue",
+      "Water Walking",
+      "Dispel"
+    ],
+    "description": "Harvested from Grape Vines, which are abundant in several vineyards outside of Skingrad. Can also be found as food in several houses and dining halls.",
+    "icon_url": "https://images.uesp.net/thumb/c/ce/OB-icon-ingredient-Grapes.png/48px-OB-icon-ingredient-Grapes.png",
+    "slug": "grapes"
+  },
+  {
+    "name": "Green Stain Cup Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Green_Stain_Cup_Cap",
+    "effects": [
+      "Restore Fatigue",
+      "Reflect Damage"
+    ],
+    "description": "Harvested from Green Stain Cups, a mushroom that is common in several regions, but particularly abundant in Blackwood.",
+    "icon_url": "https://images.uesp.net/thumb/5/55/OB-icon-ingredient-Green_Stain_Cup_Cap.png/48px-OB-icon-ingredient-Green_Stain_Cup_Cap.png",
+    "slug": "green-stain-cup-cap"
+  },
+  {
+    "name": "Green Stain Shelf Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Green_Stain_Shelf_Cap",
+    "effects": [
+      "Restore Luck",
+      "Fortify Luck",
+      "Restore Health"
+    ],
+    "description": "Harvested from Green Stain Shelf plants, a rare mushroom that is hard to distinguish from the more common Cup variety.",
+    "icon_url": "https://images.uesp.net/thumb/a/a1/OB-icon-ingredient-Green_Stain_Shelf_Cap.png/48px-OB-icon-ingredient-Green_Stain_Shelf_Cap.png",
+    "slug": "green-stain-shelf-cap"
+  },
+  {
+    "name": "Harrada",
+    "page": "https://en.uesp.net/wiki/Oblivion:Harrada",
+    "effects": [],
+    "description": "Harvested from Harrada Root plants, which are common in the Planes of Oblivion, but also possibly hostile.",
+    "icon_url": "https://images.uesp.net/thumb/8/89/OB-icon-ingredient-Harrada.png/48px-OB-icon-ingredient-Harrada.png",
+    "slug": "harrada"
+  },
+  {
+    "name": "Ironwood Nut",
+    "page": "https://en.uesp.net/wiki/Oblivion:Ironwood_Nut",
+    "effects": [
+      "Restore Intelligence",
+      "Resist Fire",
+      "Fortify Health"
+    ],
+    "description": "Cannot be harvested, collected, or even bought from alchemists. There are 26 guaranteed samples; otherwise they are found randomly in some containers.",
+    "icon_url": "https://images.uesp.net/thumb/9/9d/OBR-icon-ingredient-Ironwood_Nut.png/96px-OBR-icon-ingredient-Ironwood_Nut.png",
+    "slug": "ironwood-nut"
+  },
+  {
+    "name": "Lady's Mantle Leaves",
+    "page": "https://en.uesp.net/wiki/Oblivion:Lady%27s_Mantle_Leaves",
+    "effects": [
+      "Restore Health",
+      "Night-Eye",
+      "Feather"
+    ],
+    "description": "Harvested from Lady's Mantle, a flower found near Gottlesfont Priory and in the Gold Coast.",
+    "icon_url": "https://images.uesp.net/thumb/b/b6/OB-icon-ingredient-Ladys_Mantle_Leaves.png/48px-OB-icon-ingredient-Ladys_Mantle_Leaves.png",
+    "slug": "lady-s-mantle-leaves"
+  },
+  {
+    "name": "Lady's Smock Leaves",
+    "page": "https://en.uesp.net/wiki/Oblivion:Lady%27s_Smock_Leaves",
+    "effects": [
+      "Restore Intelligence",
+      "Resist Fire",
+      "Fortify Health"
+    ],
+    "description": "Harvested from Lady's Smock, a flower common in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/b/b8/OB-icon-ingredient-Lady_Smock_Leaves.png/48px-OB-icon-ingredient-Lady_Smock_Leaves.png",
+    "slug": "lady-s-smock-leaves"
+  },
+  {
+    "name": "Lavender Sprig",
+    "page": "https://en.uesp.net/wiki/Oblivion:Lavender_Sprig",
+    "effects": [
+      "Restore Personality",
+      "Fortify Willpower",
+      "Restore Health"
+    ],
+    "description": "Harvested from Lavender, a flower common in the Nibenay Basin.",
+    "icon_url": "https://images.uesp.net/thumb/6/63/OB-icon-ingredient-Rice.png/48px-OB-icon-ingredient-Rice.png",
+    "slug": "lavender-sprig"
+  },
+  {
+    "name": "Leek",
+    "page": "https://en.uesp.net/wiki/Oblivion:Leek",
+    "effects": [
+      "Restore Fatigue",
+      "Fortify Agility"
+    ],
+    "description": "Food, found in several houses and dining halls. It can also be harvested from Leek Plants, which are found growing in a handful of farms.",
+    "icon_url": "https://images.uesp.net/thumb/5/5c/OB-icon-ingredient-Leek.png/48px-OB-icon-ingredient-Leek.png",
+    "slug": "leek"
+  },
+  {
+    "name": "Lettuce",
+    "page": "https://en.uesp.net/wiki/Oblivion:Lettuce",
+    "effects": [
+      "Restore Fatigue",
+      "Restore Luck",
+      "Fire Shield"
+    ],
+    "description": "Food, widely found in houses and dining halls. It can also be harvested from Lettuce Plants, which are found growing on several farms.",
+    "icon_url": "https://images.uesp.net/thumb/1/13/OB-icon-ingredient-Lettuce.png/48px-OB-icon-ingredient-Lettuce.png",
+    "slug": "lettuce"
+  },
+  {
+    "name": "Mandrake Root",
+    "page": "https://en.uesp.net/wiki/Oblivion:Mandrake_Root",
+    "effects": [
+      "Cure Disease",
+      "Resist Poison",
+      "Fortify Willpower"
+    ],
+    "description": "Harvested from Mandrake, a flower found growing in the Colovian Highlands and also near Bravil.",
+    "icon_url": "https://images.uesp.net/thumb/3/34/OBR-icon-ingredient-Mandrake_Root.png/96px-OBR-icon-ingredient-Mandrake_Root.png",
+    "slug": "mandrake-root"
+  },
+  {
+    "name": "Milk Thistle Seeds",
+    "page": "https://en.uesp.net/wiki/Oblivion:Milk_Thistle_Seeds",
+    "effects": [
+      "Light",
+      "Cure Paralysis"
+    ],
+    "description": "Harvested from Milk Thistle, a flower found throughout mountainous regions (Jerall and Valus Mountains) and in some clusters in the Gold Coast.",
+    "icon_url": "https://images.uesp.net/thumb/d/d4/OB-icon-ingredient-Seeds.png/48px-OB-icon-ingredient-Seeds.png",
+    "slug": "milk-thistle-seeds"
+  },
+  {
+    "name": "Monkshood Root Pulp",
+    "page": "https://en.uesp.net/wiki/Oblivion:Monkshood_Root_Pulp",
+    "effects": [
+      "Restore Strength",
+      "Fortify Endurance"
+    ],
+    "description": "Harvested from Monkshood, a common flower in the Great Forest and Nibenay Basin.",
+    "icon_url": "https://images.uesp.net/thumb/7/7a/OB-icon-ingredient-Root_Pulp.png/48px-OB-icon-ingredient-Root_Pulp.png",
+    "slug": "monkshood-root-pulp"
+  },
+  {
+    "name": "Morning Glory Root Pulp",
+    "page": "https://en.uesp.net/wiki/Oblivion:Morning_Glory_Root_Pulp",
+    "effects": [
+      "Frost Shield"
+    ],
+    "description": "Harvested from Morning Glory, a flowering vine found growing on houses and walls in the West Weald and Heartlands.",
+    "icon_url": "https://images.uesp.net/thumb/7/7a/OB-icon-ingredient-Root_Pulp.png/48px-OB-icon-ingredient-Root_Pulp.png",
+    "slug": "morning-glory-root-pulp"
+  },
+  {
+    "name": "Motherwort Sprig",
+    "page": "https://en.uesp.net/wiki/Oblivion:Motherwort_Sprig",
+    "effects": [
+      "Resist Poison",
+      "Invisibility"
+    ],
+    "description": "Harvested from Motherwort, a flower common in most regions of Cyrodiil.",
+    "icon_url": "https://images.uesp.net/thumb/6/69/OB-icon-ingredient-Motherwort_Sprig.png/48px-OB-icon-ingredient-Motherwort_Sprig.png",
+    "slug": "motherwort-sprig"
+  },
+  {
+    "name": "Mugwort Seeds",
+    "page": "https://en.uesp.net/wiki/Oblivion:Mugwort_Seeds",
+    "effects": [
+      "Restore Health"
+    ],
+    "description": "Cannot be harvested or collected. The only way to obtain them is by purchasing them from alchemy vendors, who may randomly have some in stock.",
+    "icon_url": "https://images.uesp.net/thumb/a/a2/OBR-icon-ingredient-Seeds.png/96px-OBR-icon-ingredient-Seeds.png",
+    "slug": "mugwort-seeds"
+  },
+  {
+    "name": "Nightshade",
+    "page": "https://en.uesp.net/wiki/Oblivion:Nightshade",
+    "effects": [
+      "Fortify Magicka"
+    ],
+    "description": "Harvested from Nightshade Plants, a flower found in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/c/c5/OB-icon-ingredient-Nightshade.png/48px-OB-icon-ingredient-Nightshade.png",
+    "slug": "nightshade"
+  },
+  {
+    "name": "Nirnroot",
+    "page": "https://en.uesp.net/wiki/Oblivion:Nirnroot",
+    "effects": [],
+    "description": "",
+    "icon_url": "https://images.uesp.net/thumb/5/5b/OB-icon-ingredient-Nirnroot.png/48px-OB-icon-ingredient-Nirnroot.png",
+    "slug": "nirnroot"
+  },
+  {
+    "name": "Onion",
+    "page": "https://en.uesp.net/wiki/Oblivion:Onion",
+    "effects": [
+      "Restore Fatigue",
+      "Water Breathing",
+      "Detect Life"
+    ],
+    "description": "Food, found in many houses and dining halls.",
+    "icon_url": "https://images.uesp.net/thumb/0/04/OBR-icon-ingredient-Onion.png/96px-OBR-icon-ingredient-Onion.png",
+    "slug": "onion"
+  },
+  {
+    "name": "Orange",
+    "page": "https://en.uesp.net/wiki/Oblivion:Orange",
+    "effects": [
+      "Restore Fatigue",
+      "Detect Life",
+      "Shield"
+    ],
+    "description": "Food, found in many houses and dining halls.",
+    "icon_url": "https://images.uesp.net/thumb/a/af/OBR-icon-ingredient-Orange.png/96px-OBR-icon-ingredient-Orange.png",
+    "slug": "orange"
+  },
+  {
+    "name": "Pear",
+    "page": "https://en.uesp.net/wiki/Oblivion:Pear",
+    "effects": [
+      "Restore Fatigue",
+      "Fortify Speed"
+    ],
+    "description": "Food, found in many houses and dining halls.",
+    "icon_url": "https://images.uesp.net/thumb/8/80/OBR-icon-ingredient-Pear.png/96px-OBR-icon-ingredient-Pear.png",
+    "slug": "pear"
+  },
+  {
+    "name": "Peony Seeds",
+    "page": "https://en.uesp.net/wiki/Oblivion:Peony_Seeds",
+    "effects": [
+      "Restore Strength",
+      "Restore Fatigue"
+    ],
+    "description": "Harvested from Peonies, flowers common in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/d/d4/OB-icon-ingredient-Seeds.png/48px-OB-icon-ingredient-Seeds.png",
+    "slug": "peony-seeds"
+  },
+  {
+    "name": "Potato",
+    "page": "https://en.uesp.net/wiki/Oblivion:Potato",
+    "effects": [
+      "Restore Fatigue",
+      "Shield",
+      "Frost Shield"
+    ],
+    "description": "Food, widely found in houses and dining halls. Can also be harvested from Potato Plants, which are found growing on several farms.",
+    "icon_url": "https://images.uesp.net/thumb/c/cb/OB-icon-ingredient-Potato.png/48px-OB-icon-ingredient-Potato.png",
+    "slug": "potato"
+  },
+  {
+    "name": "Primrose Leaves",
+    "page": "https://en.uesp.net/wiki/Oblivion:Primrose_Leaves",
+    "effects": [
+      "Restore Willpower",
+      "Restore Personality",
+      "Fortify Luck"
+    ],
+    "description": "Harvested from Primroses, which are flowers occasionally found growing outside various houses and inns.",
+    "icon_url": "https://images.uesp.net/thumb/a/a3/OB-icon-ingredient-Primrose_Leaves.png/48px-OB-icon-ingredient-Primrose_Leaves.png",
+    "slug": "primrose-leaves"
+  },
+  {
+    "name": "Pumpkin",
+    "page": "https://en.uesp.net/wiki/Oblivion:Pumpkin",
+    "effects": [
+      "Restore Fatigue",
+      "Detect Life"
+    ],
+    "description": "Food, widely found in houses and dining halls. Can also be harvested from Pumpkin Vines, which are found growing on some farms.",
+    "icon_url": "https://images.uesp.net/thumb/1/1e/OB-icon-ingredient-Pumpkin.png/48px-OB-icon-ingredient-Pumpkin.png",
+    "slug": "pumpkin"
+  },
+  {
+    "name": "Radish",
+    "page": "https://en.uesp.net/wiki/Oblivion:Radish",
+    "effects": [
+      "Restore Fatigue",
+      "Chameleon"
+    ],
+    "description": "Food, found in many houses and dining halls. Can also be harvested from Radish Plants, which are found growing on several farms.",
+    "icon_url": "https://images.uesp.net/thumb/e/e4/OB-icon-ingredient-Radish.png/48px-OB-icon-ingredient-Radish.png",
+    "slug": "radish"
+  },
+  {
+    "name": "Redwort Flower",
+    "page": "https://en.uesp.net/wiki/Oblivion:Redwort_Flower",
+    "effects": [
+      "Resist Frost",
+      "Cure Poison",
+      "Invisibility"
+    ],
+    "description": "Harvested from Domica Redwort, a flower found growing in several clusters in Blackwood and sparsely throughout the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/3/3b/OB-icon-ingredient-Redwort_Flower.png/48px-OB-icon-ingredient-Redwort_Flower.png",
+    "slug": "redwort-flower"
+  },
+  {
+    "name": "Rice",
+    "page": "https://en.uesp.net/wiki/Oblivion:Rice",
+    "effects": [
+      "Restore Fatigue",
+      "Shock Shield"
+    ],
+    "description": "Food, generally found in grain sacks in kitchens and pantries.",
+    "icon_url": "https://images.uesp.net/thumb/6/63/OB-icon-ingredient-Rice.png/48px-OB-icon-ingredient-Rice.png",
+    "slug": "rice"
+  },
+  {
+    "name": "Sacred Lotus Seeds",
+    "page": "https://en.uesp.net/wiki/Oblivion:Sacred_Lotus_Seeds",
+    "effects": [
+      "Resist Frost",
+      "Feather",
+      "Dispel"
+    ],
+    "description": "Harvested from Sacred Lotus plants, which are flowers that grow in shallow water.",
+    "icon_url": "https://images.uesp.net/thumb/a/a2/OBR-icon-ingredient-Seeds.png/96px-OBR-icon-ingredient-Seeds.png",
+    "slug": "sacred-lotus-seeds"
+  },
+  {
+    "name": "Somnalius Frond",
+    "page": "https://en.uesp.net/wiki/Oblivion:Somnalius_Frond",
+    "effects": [
+      "Restore Speed",
+      "Fortify Health",
+      "Feather"
+    ],
+    "description": "Harvested from Somnalius Plants, which are found growing in the Great Forest.",
+    "icon_url": "https://images.uesp.net/thumb/5/50/OB-icon-ingredient-Somnalius_Frond.png/48px-OB-icon-ingredient-Somnalius_Frond.png",
+    "slug": "somnalius-frond"
+  },
+  {
+    "name": "Spiddal Stick",
+    "page": "https://en.uesp.net/wiki/Oblivion:Spiddal_Stick",
+    "effects": [
+      "Restore Fatigue"
+    ],
+    "description": "Harvested from Spiddal Stick plants, which are common in the Planes of Oblivion, but also tend to be hostile.",
+    "icon_url": "https://images.uesp.net/thumb/1/18/OB-icon-ingredient-Spiddal_Stick.png/48px-OB-icon-ingredient-Spiddal_Stick.png",
+    "slug": "spiddal-stick"
+  },
+  {
+    "name": "St. Jahn's Wort Nectar",
+    "page": "https://en.uesp.net/wiki/Oblivion:St._Jahn%27s_Wort_Nectar",
+    "effects": [
+      "Resist Shock",
+      "Cure Poison",
+      "Chameleon"
+    ],
+    "description": "Harvested from St. Jahn's Wort, a flower most commonly found in the Great Forest.",
+    "icon_url": "https://images.uesp.net/thumb/c/c0/OB-icon-ingredient-Wax.png/48px-OB-icon-ingredient-Wax.png",
+    "slug": "st-jahn-s-wort-nectar"
+  },
+  {
+    "name": "Steel-Blue Entoloma Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Steel-Blue_Entoloma_Cap",
+    "effects": [
+      "Restore Magicka",
+      "Resist Frost"
+    ],
+    "description": "Harvested from Steel-Blue Entoloma, a mushroom that is common in the Great Forest.",
+    "icon_url": "https://images.uesp.net/thumb/7/73/OB-icon-ingredient-Steel-Blue_Entoloma_Cap.png/48px-OB-icon-ingredient-Steel-Blue_Entoloma_Cap.png",
+    "slug": "steel-blue-entoloma-cap"
+  },
+  {
+    "name": "Stinkhorn Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Stinkhorn_Cap",
+    "effects": [
+      "Restore Magicka",
+      "Water Walking",
+      "Invisibility"
+    ],
+    "description": "Harvested from Stinkhorn, a mushroom that is found in Blackwood.",
+    "icon_url": "https://images.uesp.net/thumb/8/82/OB-icon-ingredient-Stinkhorn_Cap.png/48px-OB-icon-ingredient-Stinkhorn_Cap.png",
+    "slug": "stinkhorn-cap"
+  },
+  {
+    "name": "Strawberry",
+    "page": "https://en.uesp.net/wiki/Oblivion:Strawberry",
+    "effects": [
+      "Restore Fatigue",
+      "Cure Poison",
+      "Reflect Damage"
+    ],
+    "description": "Food, widely found in houses and dining halls. It can also be harvested from Strawberry Bushes found on some farms and in the wild in the West Weald.",
+    "icon_url": "https://images.uesp.net/thumb/9/94/OB-icon-ingredient-Strawberry.png/48px-OB-icon-ingredient-Strawberry.png",
+    "slug": "strawberry"
+  },
+  {
+    "name": "Summer Bolete Cap",
+    "page": "https://en.uesp.net/wiki/Oblivion:Summer_Bolete_Cap",
+    "effects": [
+      "Restore Agility",
+      "Shield"
+    ],
+    "description": "Harvested from Summer Bolete, a mushroom found in the Great Forest and Nibenay Valley.",
+    "icon_url": "https://images.uesp.net/thumb/7/79/OB-icon-ingredient-Summer_Bolete_Cap.png/48px-OB-icon-ingredient-Summer_Bolete_Cap.png",
+    "slug": "summer-bolete-cap"
+  },
+  {
+    "name": "Tiger Lily Nectar",
+    "page": "https://en.uesp.net/wiki/Oblivion:Tiger_Lily_Nectar",
+    "effects": [
+      "Restore Endurance",
+      "Water Walking"
+    ],
+    "description": "Harvested from both Tiger Lilies and Lily of the Valleys, two types of flower that are most commonly found in the Great Forest.",
+    "icon_url": "https://images.uesp.net/thumb/c/c0/OB-icon-ingredient-Wax.png/48px-OB-icon-ingredient-Wax.png",
+    "slug": "tiger-lily-nectar"
+  },
+  {
+    "name": "Tobacco",
+    "page": "https://en.uesp.net/wiki/Oblivion:Tobacco",
+    "effects": [
+      "Restore Fatigue",
+      "Resist Paralysis",
+      "Dispel"
+    ],
+    "description": "Technically treated as a food and can be found in a few houses. It can also be harvested from Tobacco Plants, which are found on several farms.",
+    "icon_url": "https://images.uesp.net/thumb/b/b2/OB-icon-ingredient-Tobacco.png/48px-OB-icon-ingredient-Tobacco.png",
+    "slug": "tobacco"
+  },
+  {
+    "name": "Tomato",
+    "page": "https://en.uesp.net/wiki/Oblivion:Tomato",
+    "effects": [
+      "Restore Fatigue",
+      "Detect Life",
+      "Shield"
+    ],
+    "description": "Food, widely found in houses and dining halls. It can also be harvested from Tomato Plants, which are found growing on many farms.",
+    "icon_url": "https://images.uesp.net/thumb/9/97/OB-icon-ingredient-Tomato.png/48px-OB-icon-ingredient-Tomato.png",
+    "slug": "tomato"
+  },
+  {
+    "name": "Viper's Bugloss Leaves",
+    "page": "https://en.uesp.net/wiki/Oblivion:Viper%27s_Bugloss_Leaves",
+    "effects": [
+      "Resist Paralysis",
+      "Night-Eye",
+      "Cure Paralysis"
+    ],
+    "description": "Harvested from Viper's Bugloss, a flower which is abundant in the Great Forest.",
+    "icon_url": "https://images.uesp.net/thumb/a/ae/OB-icon-ingredient-Viper_Bugloss_Leaves.png/48px-OB-icon-ingredient-Viper_Bugloss_Leaves.png",
+    "slug": "viper-s-bugloss-leaves"
+  },
+  {
+    "name": "Water Hyacinth Nectar",
+    "page": "https://en.uesp.net/wiki/Oblivion:Water_Hyacinth_Nectar",
+    "effects": [
+      "Restore Magicka",
+      "Fortify Magicka"
+    ],
+    "description": "Harvested from Water Hyacinth, a flower found growing in shallow water.",
+    "icon_url": "https://images.uesp.net/thumb/c/c0/OB-icon-ingredient-Wax.png/48px-OB-icon-ingredient-Wax.png",
+    "slug": "water-hyacinth-nectar"
+  },
+  {
+    "name": "Watermelon",
+    "page": "https://en.uesp.net/wiki/Oblivion:Watermelon",
+    "effects": [
+      "Restore Fatigue",
+      "Light"
+    ],
+    "description": "Food, found in several houses and dining halls. It can also be harvested from Watermelon Vines, which grow on a few farms.",
+    "icon_url": "https://images.uesp.net/thumb/5/5f/OB-icon-ingredient-Watermelon.png/48px-OB-icon-ingredient-Watermelon.png",
+    "slug": "watermelon"
+  },
+  {
+    "name": "Wheat Grain",
+    "page": "https://en.uesp.net/wiki/Oblivion:Wheat_Grain",
+    "effects": [
+      "Restore Fatigue",
+      "Fortify Health"
+    ],
+    "description": "Food, found in grain sacks in kitchens and pantries. It can also be harvested from Wheat Stalks, which grow on a few farms.",
+    "icon_url": "https://images.uesp.net/thumb/5/50/OB-icon-ingredient-Wheat.png/48px-OB-icon-ingredient-Wheat.png",
+    "slug": "wheat-grain"
+  },
+  {
+    "name": "White Seed Pod",
+    "page": "https://en.uesp.net/wiki/Oblivion:White_Seed_Pod",
+    "effects": [
+      "Restore Strength",
+      "Water Breathing",
+      "Light"
+    ],
+    "description": "Harvested from Goldenrod, a flower found in the Gold Coast.",
+    "icon_url": "https://images.uesp.net/thumb/8/8b/OB-icon-ingredient-Black_Seed_Pod.png/48px-OB-icon-ingredient-Black_Seed_Pod.png",
+    "slug": "white-seed-pod"
+  },
+  {
+    "name": "Wisp Stalk Caps",
+    "page": "https://en.uesp.net/wiki/Oblivion:Wisp_Stalk_Caps",
+    "effects": [
+      "Fortify Speed"
+    ],
+    "description": "Harvested from Wisp Stalks, a mushroom that is only found growing underground (i.e., in caves and mines).",
+    "icon_url": "https://images.uesp.net/thumb/8/86/OB-icon-ingredient-Wisp_Stalk_Caps.png/48px-OB-icon-ingredient-Wisp_Stalk_Caps.png",
+    "slug": "wisp-stalk-caps"
+  },
+  {
+    "name": "Wormwood Leaves",
+    "page": "https://en.uesp.net/wiki/Oblivion:Wormwood_Leaves",
+    "effects": [
+      "Fortify Fatigue",
+      "Invisibility"
+    ],
+    "description": "Harvested from Wormwood, a plant found growing in the Jerall Mountains.",
+    "icon_url": "https://images.uesp.net/thumb/b/b7/OB-icon-ingredient-Wormwood_Leaves.png/48px-OB-icon-ingredient-Wormwood_Leaves.png",
+    "slug": "wormwood-leaves"
+  }
+]

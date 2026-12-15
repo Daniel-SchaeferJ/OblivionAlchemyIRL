@@ -1,0 +1,1219 @@
+[
+  {
+    "slug": "alkanet-flower",
+    "real_name": "Alkanet",
+    "scientific_name": "Alkanna tinctoria",
+    "wikipedia_title": "Alkanna tinctoria",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alkanna_tinctoria",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Alkanna_tinctoria2.jpg/960px-Alkanna_tinctoria2.jpg",
+    "image_width": 960,
+    "image_height": 720,
+    "image_credit": "Wikimedia Commons (CC BY-SA 3.0) — via Wikipedia 'Alkanna tinctoria'",
+    "looks_match": "Rosette of hairy green leaves with small bright-blue flowers on branching stems, like Alkanet's blue blooms in the West Weald.",
+    "qualities_match": "Alkanet root is a traditional medicinal herb used for wounds and as a dye; it ties to Restore Intelligence, Resist Poison and Light.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "aloe-vera-leaves",
+    "real_name": "Aloe vera",
+    "scientific_name": "Aloe vera",
+    "wikipedia_title": "Aloe vera",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aloe_vera",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Aloe_vera_flower_inset.png/1280px-Aloe_vera_flower_inset.png",
+    "image_width": 1280,
+    "image_height": 959,
+    "image_credit": "Wikimedia Commons — Collage by en:User:MidgleyDJ, original images (CC BY-SA 3.0)",
+    "looks_match": "Thick, fleshy, serrated green succulent leaves form a spiky rosette, matching the spiky aloe leaves of the Gold Coast.",
+    "qualities_match": "Aloe gel is famously soothing for burns and skin, linking to Restore Health and Restore Fatigue (the Invisibility is pure alchemy fantasy).",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "apple",
+    "real_name": "Apple",
+    "scientific_name": "Malus domestica",
+    "wikipedia_title": "Apple",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Apple",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/1920px-Pink_lady_and_cross_section.jpg",
+    "image_width": 1920,
+    "image_height": 651,
+    "image_credit": "Wikimedia Commons — fir0002 flagstaffotos [at] gmail.com Canon 20 (GFDL 1.2)",
+    "looks_match": "Round red-green fruit hanging on a small orchard tree, exactly the apples found on tables across Cyrodiil.",
+    "qualities_match": "Apples are a classic energy-giving food, matching Restore Fatigue, and their folk association with wisdom suits Fortify Willpower.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "arrowroot",
+    "real_name": "Arrowroot",
+    "scientific_name": "Maranta arundinacea",
+    "wikipedia_title": "Arrowroot",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Arrowroot",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Zamia_integrifolia_Furnas_2015.jpg/3840px-Zamia_integrifolia_Furnas_2015.jpg",
+    "image_width": 4330,
+    "image_height": 3248,
+    "image_credit": "Wikimedia Commons — andy_king50 (CC BY-SA 3.0)",
+    "looks_match": "Arrowroot is a leafy tropical plant with pale rhizomes, resembling the reed-like Arrowroot plant of the West Weald.",
+    "qualities_match": "Arrowroot starch is a gentle easily-digested food and traditional remedy, matching Restore Agility and Fortify Strength.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "bergamot-seeds",
+    "real_name": "Scarlet beebalm",
+    "scientific_name": "Monarda didyma",
+    "wikipedia_title": "Monarda didyma",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Monarda_didyma",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Monarda_didyma_inflorescence_and_upper_cauline_leaves.jpg/1920px-Monarda_didyma_inflorescence_and_upper_cauline_leaves.jpg",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons — Alex Abair (CC BY 4.0)",
+    "looks_match": "Whorls of shaggy red-purple flowers above minty green leaves, much like Oblivion's bergamot flower spikes.",
+    "qualities_match": "Beebalm (Oswego tea) is an aromatic medicinal herb used against colds and fevers, echoing Resist Disease and Dispel.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "blackberry",
+    "real_name": "Blackberry",
+    "scientific_name": "Rubus fruticosus",
+    "wikipedia_title": "Blackberry",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Blackberry",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ripe%2C_ripening%2C_and_green_blackberries.jpg/1920px-Ripe%2C_ripening%2C_and_green_blackberries.jpg",
+    "image_width": 1920,
+    "image_height": 1367,
+    "image_credit": "Wikimedia Commons — Ragesoss (CC BY-SA 3.0)",
+    "looks_match": "Tangled thorny canes bearing clusters of dark purple-black berries, matching the bramble bushes along Cyrodiil's roads.",
+    "qualities_match": "Blackberries are vitamin-rich tonic fruit with astringent leaves used in folk medicine, tying to Restore Fatigue, Resist Shock and Fortify Endurance.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "bloodgrass",
+    "real_name": "Cogon grass (Red Baron)",
+    "scientific_name": "Imperata cylindrica",
+    "wikipedia_title": "Imperata cylindrica",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Imperata_cylindrica",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Imperata_cylindrica_tigaya_colony.jpg/1920px-Imperata_cylindrica_tigaya_colony.jpg",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — No machine-readable author provided. Keisotyo (CC BY-SA 3.0)",
+    "looks_match": "The 'Red Baron' cultivar has upright blades that turn blood-red at the tips, the closest real match to Oblivion's crimson Bloodgrass.",
+    "qualities_match": "A vigorous invasive grass with astringent rhizomes used in traditional medicine, loosely echoing Chameleon, Resist Paralysis and Fortify Health.",
+    "match_types": [
+      "looks"
+    ]
+  },
+  {
+    "slug": "bog-beacon-asco-cap",
+    "real_name": "Bog beacon",
+    "scientific_name": "Mitrula paludosa",
+    "wikipedia_title": "Mitrula paludosa",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mitrula_paludosa",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Mitrula_paludosa_02.jpg/1920px-Mitrula_paludosa_02.jpg",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons (CC BY-SA 2.5) — via Wikipedia 'Mitrula paludosa'",
+    "looks_match": "Small bright orange-yellow club-shaped caps on pale stalks rising from wet moss - literally the real 'bog beacon' fungus.",
+    "qualities_match": "A wetland ascomycete growing in boggy water, matching the damp swamp habitat; its glow-like colour suits Restore Magicka and Shield.",
+    "match_types": [
+      "looks"
+    ]
+  },
+  {
+    "slug": "cairn-bolete-cap",
+    "real_name": "Cep / Penny bun",
+    "scientific_name": "Boletus edulis",
+    "wikipedia_title": "Boletus edulis",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Boletus_edulis",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Boletus_edulis_IT.jpg/1920px-Boletus_edulis_IT.jpg",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons — ReddishClover (CC BY-SA 4.0)",
+    "looks_match": "A stout brown-capped bolete with a thick pale stalk, matching Oblivion's sturdy Cairn Bolete mushrooms.",
+    "qualities_match": "Boletes are prized edible mushrooms rich in protein and nutrients, connecting to Restore Health and Resist Paralysis as a hearty restorative.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "carrot",
+    "real_name": "Carrot",
+    "scientific_name": "Daucus carota",
+    "wikipedia_title": "Carrot",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Carrot",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vegetable-Carrot-Bundle-wStalks.jpg/3840px-Vegetable-Carrot-Bundle-wStalks.jpg",
+    "image_width": 6700,
+    "image_height": 3800,
+    "image_credit": "Wikimedia Commons — Evan-Amos (Public domain)",
+    "looks_match": "Orange taproot with feathery green foliage, identical to the carrots growing in Cyrodiil's gardens and sold in markets.",
+    "qualities_match": "Carrots are famous for beta-carotene and eye health, tying neatly to Night-Eye alongside Restore Fatigue and Fortify Intelligence.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "cinnabar-polypore-red-cap",
+    "real_name": "Cinnabar polypore",
+    "scientific_name": "Pycnoporus cinnabarinus",
+    "wikipedia_title": "Pycnoporus cinnabarinus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pycnoporus_cinnabarinus",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Pycnoporus_cinnabarinus_%28Jacq.%29_P._Karst_153.jpg/1920px-Pycnoporus_cinnabarinus_%28Jacq.%29_P._Karst_153.jpg",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — This image was created by user Nathan Wilson  (CC BY-SA 3.0)",
+    "looks_match": "A bracket fungus with a vivid cinnabar-red to orange-red cap and pore surface, the exact real 'cinnabar polypore'.",
+    "qualities_match": "This wood-decay polypore produces cinnabarin, a red antibiotic pigment, hinting at the protective Shield and restorative Agility effects.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "cinnabar-polypore-yellow-cap",
+    "real_name": "Chicken of the woods",
+    "scientific_name": "Laetiporus sulphureus",
+    "wikipedia_title": "Laetiporus sulphureus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Laetiporus_sulphureus",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Laetiporus_sulphureus_big.jpg/1920px-Laetiporus_sulphureus_big.jpg",
+    "image_width": 1920,
+    "image_height": 2880,
+    "image_credit": "Wikimedia Commons — Rror (CC BY-SA 3.0)",
+    "looks_match": "Overlapping shelf brackets of bright sulfur-yellow and orange, matching the yellow-capped form of the Cinnabar Polypore.",
+    "qualities_match": "Chicken of the woods is an edible immune-supporting polypore, aligning with Fortify Endurance and its protective Reflect Spell theme.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "clouded-funnel-cap",
+    "real_name": "Clouded agaric",
+    "scientific_name": "Clitocybe nebularis",
+    "wikipedia_title": "Clitocybe nebularis",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Clitocybe_nebularis",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Nevelzwam_%28nebularis%29_tussen_afgevallen_beukenblad_%28d.j.b.%29_01.jpg/3840px-Nevelzwam_%28nebularis%29_tussen_afgevallen_beukenblad_%28d.j.b.%29_01.jpg",
+    "image_width": 5184,
+    "image_height": 3456,
+    "image_credit": "Wikimedia Commons — Dominicus Johannes Bergsma (CC BY-SA 4.0)",
+    "looks_match": "A pale grey-white funnel-shaped mushroom with a cloudy bloom on the cap, the real fungus behind the 'clouded funnel cap' name.",
+    "qualities_match": "It is a late-autumn woodland mushroom, matching the damp forest foraging vibe; its mind-clouding reputation fits Restore/Fortify Intelligence.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "columbine-root-pulp",
+    "real_name": "Columbine",
+    "scientific_name": "Aquilegia vulgaris",
+    "wikipedia_title": "Aquilegia vulgaris",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aquilegia_vulgaris",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Aquilegia_vulgaris_-_Harilik_kurekell.jpg/3840px-Aquilegia_vulgaris_-_Harilik_kurekell.jpg",
+    "image_width": 4000,
+    "image_height": 6000,
+    "image_credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 3.0 ee)",
+    "looks_match": "Nodding violet-blue spurred flowers on delicate stems above divided leaves, matching Cyrodiil's columbine plants.",
+    "qualities_match": "Columbine root was used in old herbal medicine as a tonic and diuretic, connecting to Restore Personality and Fortify Magicka.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "corn",
+    "real_name": "Corn / Maize",
+    "scientific_name": "Zea mays",
+    "wikipedia_title": "Maize",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Maize",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Corn_blooming.jpg/1920px-Corn_blooming.jpg",
+    "image_width": 1920,
+    "image_height": 1275,
+    "image_credit": "Wikimedia Commons — Wilfredo Rodríguez (Wilfredor) (CC0)",
+    "looks_match": "Tall stalks with broad arching leaves and bright yellow ears in husks, the same corn grown in Oblivion's fields.",
+    "qualities_match": "Maize is a staple energy crop feeding millions, matching Restore Fatigue (and its Shock Shield harnesses grain-based alchemy).",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "dragon-s-tongue",
+    "real_name": "Red hot poker",
+    "scientific_name": "Kniphofia uvaria",
+    "wikipedia_title": "Kniphofia uvaria",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kniphofia_uvaria",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Kniphofia_uvaria_close.JPG/1920px-Kniphofia_uvaria_close.JPG",
+    "image_width": 1920,
+    "image_height": 1920,
+    "image_credit": "Wikimedia Commons — Kniphofia_uvaria.jpg: Toby Hudson derivative  (CC BY-SA 3.0)",
+    "looks_match": "Torches of fiery orange-red tubular flowers on tall spikes, like the flame-like 'dragon's tongue' blooms of the Gold Coast.",
+    "qualities_match": "Its fiery appearance and name 'red hot poker' make it a fitting stand-in for a fire-resisting, fire-sheathing plant.",
+    "match_types": [
+      "looks"
+    ]
+  },
+  {
+    "slug": "dryad-saddle-polypore-cap",
+    "real_name": "Dryad's saddle",
+    "scientific_name": "Cerioporus squamosus",
+    "wikipedia_title": "Cerioporus squamosus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cerioporus_squamosus",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Polyporus_squamosus_Molter.jpg/1920px-Polyporus_squamosus_Molter.jpg",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — Dan Molter (CC BY-SA 3.0)",
+    "looks_match": "Large fan-shaped bracket with concentric brown scales on tree trunks - the real fungus literally called Dryad's Saddle.",
+    "qualities_match": "An edible spring polypore growing on dead wood, matching the woodland mushroom and its restorative, frost-resistant Luck theme.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "elf-cup-cap",
+    "real_name": "Scarlet elf cup",
+    "scientific_name": "Sarcoscypha coccinea",
+    "wikipedia_title": "Sarcoscypha coccinea",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sarcoscypha_coccinea",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sarcoscypha_coccinea_74716.jpg/1920px-Sarcoscypha_coccinea_74716.jpg",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — This image was created by user Ryane Snow (sn (CC BY-SA 3.0)",
+    "looks_match": "Vivid scarlet, cup-shaped fruiting bodies lining damp mossy twigs, identical to the bright elf cup caps in caves.",
+    "qualities_match": "A striking woodland cup fungus that fruits in late winter, linking to the disease-curing, Strength-fortifying folklore of elf cups.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "emetic-russula-cap",
+    "real_name": "Emetic russula",
+    "scientific_name": "Russula emetica",
+    "wikipedia_title": "Russula emetica",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Russula_emetica",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Russula_emetica_in_Poland.jpg/1920px-Russula_emetica_in_Poland.jpg",
+    "image_width": 1920,
+    "image_height": 2048,
+    "image_credit": "Wikimedia Commons — MichalPL (CC BY-SA 4.0)",
+    "looks_match": "A bright red-capped toadstool with white gills and a chalky white stem, matching the red Russula caps in Cyrodiil.",
+    "qualities_match": "It is genuinely poisonous and emetic (hence the name), connecting to the defensive Shield/Agility effects of the alchemical cap.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "fennel-seeds",
+    "real_name": "Fennel",
+    "scientific_name": "Foeniculum vulgare",
+    "wikipedia_title": "Fennel",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fennel",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Foeniculum_July_2011-1a.jpg/1920px-Foeniculum_July_2011-1a.jpg",
+    "image_width": 1920,
+    "image_height": 2298,
+    "image_credit": "Wikimedia Commons — Alvesgaspar (CC BY-SA 3.0)",
+    "looks_match": "Feathery thread-like leaves with flat umbels of yellow flowers and ribbed seeds, just like the fennel plants in Cyrodiil.",
+    "qualities_match": "Fennel seeds are a traditional digestive stimulant and breath freshener, matching Restore Fatigue.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "flax-seeds",
+    "real_name": "Flax",
+    "scientific_name": "Linum usitatissimum",
+    "wikipedia_title": "Flax",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Flax",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_16%29_BHL303594.jpg/1920px-K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_%28Plate_16%29_BHL303594.jpg",
+    "image_width": 1920,
+    "image_height": 2799,
+    "image_credit": "Wikimedia Commons — Brandt, Wilhelm; Gürke, M.; Köhler, F. E.; Pa (Public domain)",
+    "looks_match": "Slender branching stems with narrow blue flowers and small brown seed pods, matching the flax plants of the West Weald.",
+    "qualities_match": "Flax seed is rich in mucilage and omega-3s and fibre is woven into linen, evoking Restore Magicka, Feather and Shield.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "fly-amanita-cap",
+    "real_name": "Fly agaric",
+    "scientific_name": "Amanita muscaria",
+    "wikipedia_title": "Amanita muscaria",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Amanita_muscaria",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Amanita_muscaria_Aberystwyth_2023.jpg/1920px-Amanita_muscaria_Aberystwyth_2023.jpg",
+    "image_width": 1920,
+    "image_height": 1440,
+    "image_credit": "Wikimedia Commons — Kieran Roy Powell (CC BY 4.0)",
+    "looks_match": "The iconic red toadstool with white spots and white gills - unmistakably the Fly Amanita Cap of Oblivion.",
+    "qualities_match": "Fly agaric is a psychoactive and medicinal fungus used in folk remedies, matching Restore Agility and Restore Health.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "foxglove-nectar",
+    "real_name": "Foxglove",
+    "scientific_name": "Digitalis purpurea",
+    "wikipedia_title": "Digitalis purpurea",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Digitalis_purpurea",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Digitalis_purpurea_LC0101.jpg/1920px-Digitalis_purpurea_LC0101.jpg",
+    "image_width": 1920,
+    "image_height": 2915,
+    "image_credit": "Wikimedia Commons — Jörg Hempel (CC BY-SA 3.0 de)",
+    "looks_match": "Tall spikes of bell-shaped purple-pink flowers, exactly the foxglove standing in Cyrodiil's meadows.",
+    "qualities_match": "Foxglove yields digitalis, the heart medicine used in tiny doses and deadly otherwise, linking to Resist Poison, Resist Paralysis and Restore Luck.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "garlic",
+    "real_name": "Garlic",
+    "scientific_name": "Allium sativum",
+    "wikipedia_title": "Garlic",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Garlic",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Garlic_bulbs_and_cloves.jpg/1920px-Garlic_bulbs_and_cloves.jpg",
+    "image_width": 1920,
+    "image_height": 1280,
+    "image_credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 4.0)",
+    "looks_match": "Bulbs of pale papery cloves with flat green leaves, the familiar garlic grown in farms all over Cyrodiil.",
+    "qualities_match": "Garlic is famed for antimicrobial and immune-boosting properties, tying directly to Resist Disease and Fortify Strength.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "ginkgo-leaf",
+    "real_name": "Ginkgo",
+    "scientific_name": "Ginkgo biloba",
+    "wikipedia_title": "Ginkgo biloba",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ginkgo_biloba",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/GINKGOBAUM-2.jpg/1920px-GINKGOBAUM-2.jpg",
+    "image_width": 1920,
+    "image_height": 2641,
+    "image_credit": "Wikimedia Commons — EecherplazGinkgo06.jpg: Cayambe derivative wo (CC BY-SA 3.0)",
+    "looks_match": "Fan-shaped golden-yellow leaves on a ginkgo tree, matching the distinctive fan leaves collected in the West Weald.",
+    "qualities_match": "Ginkgo leaf is taken for memory and circulation, aligning with Restore Speed and Fortify Magicka.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "ginseng",
+    "real_name": "Ginseng",
+    "scientific_name": "Panax ginseng",
+    "wikipedia_title": "Ginseng",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ginseng",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Insam_%28ginseng%29.jpg/1920px-Insam_%28ginseng%29.jpg",
+    "image_width": 1920,
+    "image_height": 1903,
+    "image_credit": "Wikimedia Commons — 국립국어원 (CC BY-SA 2.0 kr)",
+    "looks_match": "A low woodland herb with palmate leaves and a forked fleshy root, matching the ginseng plants found in Cyrodiil's forests.",
+    "qualities_match": "Ginseng root is a classic adaptogenic tonic used as an antidote and energizer, matching Cure Poison and Fortify Magicka.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "grapes",
+    "real_name": "Grape",
+    "scientific_name": "Vitis vinifera",
+    "wikipedia_title": "Grape",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Grape",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Grapes%2C_Rostov-on-Don%2C_Russia.jpg/3840px-Grapes%2C_Rostov-on-Don%2C_Russia.jpg",
+    "image_width": 4032,
+    "image_height": 2688,
+    "image_credit": "Wikimedia Commons — Vyacheslav Argenberg (CC BY 4.0)",
+    "looks_match": "Climbing vines with lobed leaves and bunches of purple-green grapes, the vineyards of the Gold Coast in real form.",
+    "qualities_match": "Grapes are fermented into wine and are a traditional tonic fruit, fitting Restore Fatigue, Water Walking and Dispel.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "green-stain-cup-cap",
+    "real_name": "Green elfcup",
+    "scientific_name": "Chlorociboria aeruginascens",
+    "wikipedia_title": "Chlorociboria aeruginascens",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Chlorociboria_aeruginascens",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Chlorociboria_aeruginascens-336907.jpg/1920px-Chlorociboria_aeruginascens-336907.jpg",
+    "image_width": 1920,
+    "image_height": 1414,
+    "image_credit": "Wikimedia Commons — This image was created by user Sava Krstic (s (CC BY-SA 3.0)",
+    "looks_match": "Tiny cup fungi stained vivid blue-green on rotting wood, the closest real match to the green-stained cup mushrooms.",
+    "qualities_match": "It is known for staining wood green with xylindein, a pigment with antimicrobial activity hinted at by Reflect Damage.",
+    "match_types": [
+      "looks"
+    ]
+  },
+  {
+    "slug": "green-stain-shelf-cap",
+    "real_name": "Turkey tail",
+    "scientific_name": "Trametes versicolor",
+    "wikipedia_title": "Trametes versicolor",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Trametes_versicolor",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Trametes_versicolor_G4_%281%29.JPG/1920px-Trametes_versicolor_G4_%281%29.JPG",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — Jerzy Opioła (CC BY-SA 3.0)",
+    "looks_match": "Overlapping thin shelf brackets banded in muted greens, browns and greys, resembling the green-stained shelf fungus.",
+    "qualities_match": "Turkey tail is a well-studied medicinal polypore used for immunity, connecting to Restore Luck, Fortify Luck and Restore Health.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "harrada",
+    "real_name": "Jimsonweed (thorn apple)",
+    "scientific_name": "Datura stramonium",
+    "wikipedia_title": "Datura stramonium",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Datura_stramonium",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Datura_stramonium_2_%282005_07_07%29.jpg/1280px-Datura_stramonium_2_%282005_07_07%29.jpg",
+    "image_width": 1280,
+    "image_height": 1707,
+    "image_credit": "Wikimedia Commons — No machine-readable author provided. Taka ass (CC BY-SA 3.0)",
+    "looks_match": "A spiky, thorny plant with angular seed pods, the best real stand-in for the barbed, spiky Harrada of the Deadlands.",
+    "qualities_match": "Jimsonweed is a powerful, dangerous tropane-alkaloid plant, suiting Harrada's deadly daedric nature.",
+    "match_types": [
+      "looks"
+    ]
+  },
+  {
+    "slug": "ironwood-nut",
+    "real_name": "American hophornbeam (ironwood)",
+    "scientific_name": "Ostrya virginiana",
+    "wikipedia_title": "Ostrya virginiana",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ostrya_virginiana",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ostrya_virginiana_2.jpg/1920px-Ostrya_virginiana_2.jpg",
+    "image_width": 1920,
+    "image_height": 2880,
+    "image_credit": "Wikimedia Commons — Eric Hunt (CC BY-SA 3.0)",
+    "looks_match": "A tough-barked ironwood tree bearing papery hop-like nutlets, matching the Ironwood Nut harvested in Cyrodiil.",
+    "qualities_match": "Ironwood's remarkably hard timber and oily nuts suit Restore Intelligence, Resist Fire and Fortify Health.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "lady-s-mantle-leaves",
+    "real_name": "Lady's mantle",
+    "scientific_name": "Alchemilla vulgaris",
+    "wikipedia_title": "Alchemilla vulgaris",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Alchemilla_vulgaris",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nordens_flora_Alchemilla_vulgaris.jpg/1920px-Nordens_flora_Alchemilla_vulgaris.jpg",
+    "image_width": 1920,
+    "image_height": 3328,
+    "image_credit": "Wikimedia Commons — Carl Axel Magnus Lindman (Public domain)",
+    "looks_match": "Soft, pleated fan-shaped leaves with tiny yellowish-green flower sprays, like the Lady's Mantle patches in the West Weald.",
+    "qualities_match": "Lady's mantle is a classic women's herbal tonic used to heal wounds, connecting to Restore Health and Feather.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "lady-s-smock-leaves",
+    "real_name": "Lady's smock (cuckooflower)",
+    "scientific_name": "Cardamine pratensis",
+    "wikipedia_title": "Cardamine pratensis",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cardamine_pratensis",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Wiesenschaumkraut_%28Cardamine_pratensis%29-20200416-RM-095356.jpg/3840px-Wiesenschaumkraut_%28Cardamine_pratensis%29-20200416-RM-095356.jpg",
+    "image_width": 5184,
+    "image_height": 3888,
+    "image_credit": "Wikimedia Commons — Ermell (CC BY-SA 4.0)",
+    "looks_match": "Pale lilac four-petalled flowers above delicate pinnate leaves in damp meadows, just like Lady's Smock in Cyrodiil.",
+    "qualities_match": "Cuckooflower is an edible, peppery watercress relative used in spring tonics, matching Restore Intelligence and Fortify Health.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "lavender-sprig",
+    "real_name": "Lavender",
+    "scientific_name": "Lavandula angustifolia",
+    "wikipedia_title": "Lavandula",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lavandula",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Single_lavender_flower02.jpg/1280px-Single_lavender_flower02.jpg",
+    "image_width": 1280,
+    "image_height": 960,
+    "image_credit": "Wikimedia Commons — User:Fir0002 (GFDL 1.2)",
+    "looks_match": "Aromatic grey-green stems topped with spikes of violet flowers - the real-world lavender sprig and its Oblivion twin.",
+    "qualities_match": "Lavender is calming and antibacterial, matching Restore Personality, Fortify Willpower and Restore Health.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "leek",
+    "real_name": "Leek",
+    "scientific_name": "Allium ampeloprasum",
+    "wikipedia_title": "Leek",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Leek",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Leek_on_white_background_-_0947.jpg/1920px-Leek_on_white_background_-_0947.jpg",
+    "image_width": 1920,
+    "image_height": 2817,
+    "image_credit": "Wikimedia Commons — Amada44 (CC BY-SA 4.0)",
+    "looks_match": "Tall flat-leaved allium with a white-to-green bundled stalk, the same leeks sold in every Cyrodiil market.",
+    "qualities_match": "Leeks are a fibre- and vitamin-rich allium, fitting Restore Fatigue and Fortify Agility.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "lettuce",
+    "real_name": "Lettuce",
+    "scientific_name": "Lactuca sativa",
+    "wikipedia_title": "Lettuce",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lettuce",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Iceberg_lettuce_in_SB.jpg/1280px-Iceberg_lettuce_in_SB.jpg",
+    "image_width": 1280,
+    "image_height": 960,
+    "image_credit": "Wikimedia Commons — en:User:Geographer (CC BY 1.0)",
+    "looks_match": "Loose rosettes of crisp pale-green leaves, exactly the lettuce heads grown in Cyrodiil's gardens.",
+    "qualities_match": "Lettuce is a hydrating, mildly sedative salad green whose folklore includes cooling and fire-soothing, fitting Restore Luck and Fire Shield.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "mandrake-root",
+    "real_name": "Mandrake",
+    "scientific_name": "Mandragora officinarum",
+    "wikipedia_title": "Mandragora officinarum",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mandragora_officinarum",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mandragora_officinarum_002.JPG/1920px-Mandragora_officinarum_002.JPG",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons — H. Zell (CC BY-SA 3.0)",
+    "looks_match": "A rosette of dark oval leaves over a human-shaped forked root, the legendary mandrake behind Oblivion's Mandrake Root.",
+    "qualities_match": "Mandrake root is a potent (and toxic) ancient medicinal herb, matching Cure Disease, Resist Poison and Fortify Willpower.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "milk-thistle-seeds",
+    "real_name": "Milk thistle",
+    "scientific_name": "Silybum marianum",
+    "wikipedia_title": "Silybum marianum",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Silybum_marianum",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Milk_thistle_flowerhead.jpg/1280px-Milk_thistle_flowerhead.jpg",
+    "image_width": 1280,
+    "image_height": 854,
+    "image_credit": "Wikimedia Commons — fir0002 flagstaffotos [at] gmail.com Canon 20 (GFDL 1.2)",
+    "looks_match": "Prickly thistle with white-veined leaves and purple flower heads packed with glossy seeds - the real milk thistle.",
+    "qualities_match": "Milk thistle seeds contain silymarin, a famous liver-protecting and detoxifying remedy, connecting to Cure Paralysis and Light.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "monkshood-root-pulp",
+    "real_name": "Monkshood (wolfsbane)",
+    "scientific_name": "Aconitum napellus",
+    "wikipedia_title": "Aconitum napellus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Aconitum_napellus",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Aconitum_napellus_230705.jpg/500px-Aconitum_napellus_230705.jpg",
+    "image_width": 500,
+    "image_height": 903,
+    "image_credit": "Wikimedia Commons — Bernd Haynold (CC BY-SA 2.5)",
+    "looks_match": "Hooded deep blue-violet flowers on tall stems, the 'monk's hood' that gives Oblivion's monkshood plant its name.",
+    "qualities_match": "Aconite root is one of the deadliest plant poisons, fitting its alchemical use in Fortify Endurance and Restore Strength.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "morning-glory-root-pulp",
+    "real_name": "Common morning glory",
+    "scientific_name": "Ipomoea purpurea",
+    "wikipedia_title": "Ipomoea purpurea",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Ipomoea_purpurea",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ipomoea_purpurea%2C_2021-08-31%2C_Beechview%2C_05.jpg/3840px-Ipomoea_purpurea%2C_2021-08-31%2C_Beechview%2C_05.jpg",
+    "image_width": 4320,
+    "image_height": 3240,
+    "image_credit": "Wikimedia Commons — Cbaile19 (CC0)",
+    "looks_match": "Twining vines with heart-shaped leaves and trumpet-shaped purple-blue flowers, like the morning glory vines in Cyrodiil.",
+    "qualities_match": "Morning glory roots and seeds were used in folk medicine as a purgative and visionary remedy, fitting its icy Frost Shield use.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "motherwort-sprig",
+    "real_name": "Motherwort",
+    "scientific_name": "Leonurus cardiaca",
+    "wikipedia_title": "Leonurus cardiaca",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Leonurus_cardiaca",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Motherwort.jpg/1920px-Motherwort.jpg",
+    "image_width": 1920,
+    "image_height": 2717,
+    "image_credit": "Wikimedia Commons — D. Gordon E. Robertson (CC BY-SA 3.0)",
+    "looks_match": "Erect stems with deeply lobed leaves and whorls of small pink-lilac flowers, matching the motherwort sprigs along Cyrodiil's paths.",
+    "qualities_match": "Motherwort is a traditional calming heart tonic, tying to Resist Poison and the stealthy Invisibility effect.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "mugwort-seeds",
+    "real_name": "Mugwort",
+    "scientific_name": "Artemisia vulgaris",
+    "wikipedia_title": "Artemisia vulgaris",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Artemisia_vulgaris",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/ArtemisiaVulgaris.jpg/1920px-ArtemisiaVulgaris.jpg",
+    "image_width": 1920,
+    "image_height": 2996,
+    "image_credit": "Wikimedia Commons (CC BY-SA 3.0) — via Wikipedia 'Artemisia vulgaris'",
+    "looks_match": "Dusty green, deeply cut leaves with small yellow-brown flower heads, exactly the mugwort clumps in Cyrodiil's hedgerows.",
+    "qualities_match": "Mugwort is a medicinal aromatic herb used as a digestive and protective charm, matching Restore Health.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "nightshade",
+    "real_name": "Belladonna (deadly nightshade)",
+    "scientific_name": "Atropa belladonna",
+    "wikipedia_title": "Atropa bella-donna",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Atropa_bella-donna",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Atropa_belladonna_%2816627871072%29.jpg/1920px-Atropa_belladonna_%2816627871072%29.jpg",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — Joan Simon from Barcelona, España (CC BY-SA 2.0)",
+    "looks_match": "Dark oval leaves with dull purple bell flowers and shiny black berries - the iconic deadly nightshade.",
+    "qualities_match": "Belladonna is a highly toxic tropane-alkaloid plant, fitting Fortify Magicka at a dangerous price.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "nirnroot",
+    "real_name": "Sweet flag",
+    "scientific_name": "Acorus calamus",
+    "wikipedia_title": "Acorus calamus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Acorus_calamus",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Acorus-calamus1.jpg/1280px-Acorus-calamus1.jpg",
+    "image_width": 1280,
+    "image_height": 911,
+    "image_credit": "Wikimedia Commons — US gov (Public domain)",
+    "looks_match": "Sword-shaped aromatic reeds and rhizomes rising from shallow water, the closest real-world counterpart to Oblivion's reed-like Nirnroot.",
+    "qualities_match": "Sweet flag grew along riverbanks and was prized as a magical all-healing root, matching Nirnroot's legendary rarity and power.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "onion",
+    "real_name": "Onion",
+    "scientific_name": "Allium cepa",
+    "wikipedia_title": "Onion",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Onion",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/1920px-Mixed_onions.jpg",
+    "image_width": 1920,
+    "image_height": 1920,
+    "image_credit": "Wikimedia Commons — Colin (CC BY-SA 3.0)",
+    "looks_match": "Round papery-skinned bulbs with hollow green shoots, the ordinary onions found in every Cyrodiil kitchen.",
+    "qualities_match": "Onion is a pungent allium used to clear the airways and fight infection, evoking Water Breathing and Detect Life.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "orange",
+    "real_name": "Orange",
+    "scientific_name": "Citrus sinensis",
+    "wikipedia_title": "Orange (fruit)",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Orange_(fruit)",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/3840px-Oranges_-_whole-halved-segment.jpg",
+    "image_width": 6000,
+    "image_height": 4000,
+    "image_credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 4.0)",
+    "looks_match": "Bright orange citrus fruit on glossy-leaved trees, matching the oranges in Cyrodiil's markets and orchards.",
+    "qualities_match": "Oranges are vitamin-C-rich, refreshing and fortifying, connecting to Restore Fatigue, Detect Life and Shield.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "pear",
+    "real_name": "Pear",
+    "scientific_name": "Pyrus communis",
+    "wikipedia_title": "Pear",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pear",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Assortment_of_pears.jpg/1920px-Assortment_of_pears.jpg",
+    "image_width": 1920,
+    "image_height": 1440,
+    "image_credit": "Wikimedia Commons — Forest Starr and Kim Starr (CC BY 2.0)",
+    "looks_match": "Pale green teardrop-shaped fruit on orchard trees, the pears found in Cyrodiil's houses and farms.",
+    "qualities_match": "Pears are a sweet, hydrating energy fruit, matching Restore Fatigue and the swiftness of Fortify Speed.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "peony-seeds",
+    "real_name": "European peony",
+    "scientific_name": "Paeonia officinalis",
+    "wikipedia_title": "Paeonia officinalis",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Paeonia_officinalis",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Paeonia_officinalis_01.JPG/1920px-Paeonia_officinalis_01.JPG",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons — Meneerke bloem (CC BY-SA 3.0)",
+    "looks_match": "Large, lush pink-red flowers above divided leaves, matching the big peony blossoms in the West Weald.",
+    "qualities_match": "Peony seeds and roots were used in old medicine for strength and female health, tying to Restore Strength and Restore Fatigue.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "potato",
+    "real_name": "Potato",
+    "scientific_name": "Solanum tuberosum",
+    "wikipedia_title": "Potato",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Potato",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/1920px-Patates.jpg",
+    "image_width": 1920,
+    "image_height": 1245,
+    "image_credit": "Wikimedia Commons — Scott Bauer, USDA ARS (Public domain)",
+    "looks_match": "Knobby brown tubers dug from leafy green plants, the humble potatoes grown in Cyrodiil's fields.",
+    "qualities_match": "Potatoes are a filling carbohydrate staple and planted underground for protection, evoking Restore Fatigue and Shield.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "primrose-leaves",
+    "real_name": "Primrose",
+    "scientific_name": "Primula vulgaris",
+    "wikipedia_title": "Primula vulgaris",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Primula_vulgaris",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Prole%C4%87no_cve%C4%87e_3.JPG/1920px-Prole%C4%87no_cve%C4%87e_3.JPG",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — No machine-readable author provided. Pokrajac (CC BY-SA 3.0)",
+    "looks_match": "Low rosettes of wrinkled green leaves with pale yellow five-petalled flowers, exactly the primrose patches in Cyrodiil.",
+    "qualities_match": "Primrose is a spring herb associated with youth and charm, matching Restore Willpower, Restore Personality and Fortify Luck.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "pumpkin",
+    "real_name": "Pumpkin",
+    "scientific_name": "Cucurbita pepo",
+    "wikipedia_title": "Pumpkin",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pumpkin",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/FrenchMarketPumpkinsB.jpg/1920px-FrenchMarketPumpkinsB.jpg",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — Infrogmation of New Orleans (CC BY-SA 3.0)",
+    "looks_match": "A large orange ribbed gourd on sprawling vines, the same pumpkins grown in Cyrodiil's farm patches.",
+    "qualities_match": "Pumpkin is a hearty, vitamin-rich food with hollow seed cavities, fitting Restore Fatigue and Detect Life.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "radish",
+    "real_name": "Radish",
+    "scientific_name": "Raphanus sativus",
+    "wikipedia_title": "Radish",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Radish",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Radish_3371103037_4ab07db0bf_o.jpg/1920px-Radish_3371103037_4ab07db0bf_o.jpg",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons — Self, en:User:Jengod (Public domain)",
+    "looks_match": "A crisp red-white root with leafy green tops, the radishes growing in Cyrodiil's gardens.",
+    "qualities_match": "Radish is a peppery root used as a digestive and scurvy remedy, loosely fitting Restore Fatigue and stealthy Chameleon.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "redwort-flower",
+    "real_name": "Common poppy (red poppy)",
+    "scientific_name": "Papaver rhoeas",
+    "wikipedia_title": "Papaver rhoeas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Papaver_rhoeas",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Papaver_rhoeas_Lincolnshire_2026.jpg/1920px-Papaver_rhoeas_Lincolnshire_2026.jpg",
+    "image_width": 1920,
+    "image_height": 1437,
+    "image_credit": "Wikimedia Commons — Kieran Roy Powell (CC BY 4.0)",
+    "looks_match": "Scarlet papery petals on thin stems across grassy fields, the closest real match to Domica Redwort's vivid red blooms.",
+    "qualities_match": "Red poppy has soothing, sedative medicinal uses, echoing Resist Frost, Cure Poison and the stealthy Invisibility effect.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "rice",
+    "real_name": "Rice",
+    "scientific_name": "Oryza sativa",
+    "wikipedia_title": "Rice",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Rice",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg/1920px-20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg",
+    "image_width": 1920,
+    "image_height": 1082,
+    "image_credit": "Wikimedia Commons — China News Service (CC BY 3.0)",
+    "looks_match": "Grassy green stalks bearing drooping golden grain heads in flooded paddies, matching the rice plants grown in Cyrodiil's lowlands.",
+    "qualities_match": "Rice is the world's staple energy grain, matching Restore Fatigue (and its shock-absorbing Shock Shield).",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "sacred-lotus-seeds",
+    "real_name": "Sacred lotus",
+    "scientific_name": "Nelumbo nucifera",
+    "wikipedia_title": "Nelumbo nucifera",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sacred_lotus_Nelumbo_nucifera.jpg/1920px-Sacred_lotus_Nelumbo_nucifera.jpg",
+    "image_width": 1920,
+    "image_height": 1757,
+    "image_credit": "Wikimedia Commons — T.Voekler (CC BY-SA 3.0)",
+    "looks_match": "Large pink lotus flowers rising above round leaves on water - the actual sacred lotus behind Oblivion's Sacred Lotus.",
+    "qualities_match": "Sacred lotus seeds are a revered medicinal and spiritual food in Asia, tying to Resist Frost, Feather and Dispel.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "somnalius-frond",
+    "real_name": "Male fern",
+    "scientific_name": "Dryopteris filix-mas",
+    "wikipedia_title": "Dryopteris filix-mas",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dryopteris_filix-mas",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dryopteris_filix_mas_nf.jpg/1920px-Dryopteris_filix_mas_nf.jpg",
+    "image_width": 1920,
+    "image_height": 2833,
+    "image_credit": "Wikimedia Commons — Carl Axel Magnus Lindman (Public domain)",
+    "looks_match": "A feathery green fern frond uncurling in woodland shade, matching the drowsy Somnalius Frond harvested in Cyrodiil's forests.",
+    "qualities_match": "Male fern rhizome was an old vermifuge and narcotic herb, fitting Somnalius's sleep-linked Restore Speed and Feather effects.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "spiddal-stick",
+    "real_name": "Cholla cactus",
+    "scientific_name": "Cylindropuntia spp.",
+    "wikipedia_title": "Cylindropuntia",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Cylindropuntia",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cylindropuntia_kleiniae.jpg/1920px-Cylindropuntia_kleiniae.jpg",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons (CC BY-SA 3.0) — via Wikipedia 'Cylindropuntia'",
+    "looks_match": "A jointed, spiny stick-like cactus stem, the closest real-world lookalike to the dry, thorny Spiddal Stick of Morrowind and Cyrodiil.",
+    "qualities_match": "Cholla stems are dry and tough like a stick, an arid-adapted plant fitting Spiddal Stick's Restore Fatigue use.",
+    "match_types": [
+      "looks"
+    ]
+  },
+  {
+    "slug": "st-jahn-s-wort-nectar",
+    "real_name": "St. John's wort",
+    "scientific_name": "Hypericum perforatum",
+    "wikipedia_title": "Hypericum perforatum",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hypericum_perforatum",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%28MHNT%29_Hypericum_perforatum_flower_and_buttons.jpg/1280px-%28MHNT%29_Hypericum_perforatum_flower_and_buttons.jpg",
+    "image_width": 1280,
+    "image_height": 1745,
+    "image_credit": "Wikimedia Commons — Didier Descouens (CC BY-SA 4.0)",
+    "looks_match": "Golden five-petalled flowers with tufted stamens on leafy stems, exactly Oblivion's St. Jahn's Wort (a nod to St. John's wort).",
+    "qualities_match": "St. John's wort is a famous antidepressant and wound-healing herb, matching Resist Shock, Cure Poison and Chameleon.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "steel-blue-entoloma-cap",
+    "real_name": "Sky-blue pinkgill",
+    "scientific_name": "Entoloma hochstetteri",
+    "wikipedia_title": "Entoloma hochstetteri",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Entoloma_hochstetteri",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Entoloma_hochstetteri_%28Reichardt%29_G._Stev_99860.jpg/1920px-Entoloma_hochstetteri_%28Reichardt%29_G._Stev_99860.jpg",
+    "image_width": 1920,
+    "image_height": 2886,
+    "image_credit": "Wikimedia Commons — This image was created by user Mary Smiley (l (CC BY-SA 3.0)",
+    "looks_match": "A remarkable mushroom whose entire cap, gills and stem are vivid steel-blue - the real-world steel-blue Entoloma.",
+    "qualities_match": "A rare and striking fungi of New Zealand forests, its icy blue colour fits Restore Magicka and Resist Frost.",
+    "match_types": [
+      "looks"
+    ]
+  },
+  {
+    "slug": "stinkhorn-cap",
+    "real_name": "Common stinkhorn",
+    "scientific_name": "Phallus impudicus",
+    "wikipedia_title": "Phallus impudicus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Phallus_impudicus",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Phallus_impudicus_LC0235.jpg/1920px-Phallus_impudicus_LC0235.jpg",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons — Jörg Hempel (CC BY-SA 3.0 de)",
+    "looks_match": "A pale erect stalk topped with an olive-brown slimy cap, exactly the phallic stinkhorn mushrooms found in Cyrodiil.",
+    "qualities_match": "Stinkhorn's rank odour and its use in old folk aphrodisiacs fit Restore Magicka, Water Walking and Invisibility.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "strawberry",
+    "real_name": "Strawberry",
+    "scientific_name": "Fragaria × ananassa",
+    "wikipedia_title": "Strawberry",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Strawberry",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg/3840px-Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg",
+    "image_width": 8256,
+    "image_height": 5504,
+    "image_credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 4.0)",
+    "looks_match": "Low plants with serrated leaves and bright red heart-shaped fruit dotted with seeds, matching Cyrodiil's wild strawberries.",
+    "qualities_match": "Strawberries are vitamin-rich and traditionally used for skin and fever, tying to Restore Fatigue, Cure Poison and Reflect Damage.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "summer-bolete-cap",
+    "real_name": "Summer bolete",
+    "scientific_name": "Boletus reticulatus",
+    "wikipedia_title": "Boletus reticulatus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Boletus_reticulatus",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Boletus.JPG/1920px-Boletus.JPG",
+    "image_width": 1920,
+    "image_height": 1443,
+    "image_credit": "Wikimedia Commons — Rude (CC BY-SA 3.0)",
+    "looks_match": "A hefty tan-brown bolete with a cracked, netted cap and pale pores, the real fungus called the summer bolete.",
+    "qualities_match": "A prized edible summer mushroom, matching Restore Agility and the protective Shield of its cap.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "tiger-lily-nectar",
+    "real_name": "Tiger lily",
+    "scientific_name": "Lilium lancifolium",
+    "wikipedia_title": "Lilium lancifolium",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Lilium_lancifolium",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lilium_lancifolium_7757.jpg/3840px-Lilium_lancifolium_7757.jpg",
+    "image_width": 4928,
+    "image_height": 3264,
+    "image_credit": "Wikimedia Commons — Amada44 (CC BY-SA 3.0)",
+    "looks_match": "Tall stems of drooping orange flowers heavily spotted with black, exactly the Tiger Lily blooms in the West Weald.",
+    "qualities_match": "Tiger lily bulbs and petals are used in traditional medicine for soothing and endurance, matching Restore Endurance and Water Walking.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "tobacco",
+    "real_name": "Tobacco",
+    "scientific_name": "Nicotiana tabacum",
+    "wikipedia_title": "Tobacco",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tobacco",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Ripe_tobacco_leaf_3037.JPG/1920px-Ripe_tobacco_leaf_3037.JPG",
+    "image_width": 1920,
+    "image_height": 2927,
+    "image_credit": "Wikimedia Commons — Pollinator (CC BY 2.5)",
+    "looks_match": "Broad oval leaves on tall green stalks, the same tobacco plants cultivated on Cyrodiil's farms.",
+    "qualities_match": "Tobacco is a stimulating nightshade drug (and poison), connecting to Restore Fatigue, Resist Paralysis and Dispel.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "tomato",
+    "real_name": "Tomato",
+    "scientific_name": "Solanum lycopersicum",
+    "wikipedia_title": "Tomato",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tomato",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tomato_je.jpg/1920px-Tomato_je.jpg",
+    "image_width": 1920,
+    "image_height": 1594,
+    "image_credit": "Wikimedia Commons — Softeis (CC BY-SA 3.0)",
+    "looks_match": "Bright red fruit on bushy green vines, the tomatoes grown in Cyrodiil's gardens and sold in markets.",
+    "qualities_match": "Tomatoes are antioxidant-rich nightshades, fitting Restore Fatigue, Detect Life and Shield.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "viper-s-bugloss-leaves",
+    "real_name": "Viper's bugloss",
+    "scientific_name": "Echium vulgare",
+    "wikipedia_title": "Echium vulgare",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Echium_vulgare",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Echium_vulgare_L.jpg/3840px-Echium_vulgare_L.jpg",
+    "image_width": 4000,
+    "image_height": 6000,
+    "image_credit": "Wikimedia Commons — Kasjanek24 (CC BY-SA 4.0)",
+    "looks_match": "Fuzzy bristly stems with vivid violet-blue flower spikes, the exact real 'viper's bugloss' of Oblivion.",
+    "qualities_match": "Viper's bugloss was historically considered a snakebite antidote, linking directly to Resist Paralysis, Night-Eye and Cure Paralysis.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "water-hyacinth-nectar",
+    "real_name": "Common water hyacinth",
+    "scientific_name": "Pontederia crassipes",
+    "wikipedia_title": "Pontederia crassipes",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pontederia_crassipes",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Eichhornia_crassipes_C.jpg/960px-Eichhornia_crassipes_C.jpg",
+    "image_width": 960,
+    "image_height": 720,
+    "image_credit": "Wikimedia Commons — Wouter Hagens (Public domain)",
+    "looks_match": "Floating rosettes of glossy leaves above pale violet-blue flower spikes on water, exactly the water hyacinths on Cyrodiil's lakes.",
+    "qualities_match": "Water hyacinth is a fast-growing floating aquatic plant with medicinal uses, matching Restore Magicka and Fortify Magicka.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "watermelon",
+    "real_name": "Watermelon",
+    "scientific_name": "Citrullus lanatus",
+    "wikipedia_title": "Watermelon",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Watermelon",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg/1920px-Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+    "image_width": 1920,
+    "image_height": 2892,
+    "image_credit": "Wikimedia Commons — Fred Hsu (Wikipedia:User:Fred Hsu on en.wikip (CC BY-SA 3.0)",
+    "looks_match": "A big striped green gourd with red, seed-speckled flesh on creeping vines, matching Cyrodiil's watermelons.",
+    "qualities_match": "Watermelon is mostly water and hydrating, tying to Restore Fatigue and the glowing Light effect.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "wheat-grain",
+    "real_name": "Wheat",
+    "scientific_name": "Triticum aestivum",
+    "wikipedia_title": "Wheat",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Wheat",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vehn%C3%A4pelto_6.jpg/3840px-Vehn%C3%A4pelto_6.jpg",
+    "image_width": 5100,
+    "image_height": 3400,
+    "image_credit": "Wikimedia Commons — kallerna (CC BY-SA 4.0)",
+    "looks_match": "Golden bearded grain heads on tall grass stalks, exactly the wheat growing in Cyrodiil's fields.",
+    "qualities_match": "Wheat is a staple grain for bread and beer, matching Restore Fatigue and Fortify Health.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "white-seed-pod",
+    "real_name": "Opium poppy",
+    "scientific_name": "Papaver somniferum",
+    "wikipedia_title": "Papaver somniferum",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Papaver_somniferum",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Papaver_somniferum_flowers.jpg/1920px-Papaver_somniferum_flowers.jpg",
+    "image_width": 1920,
+    "image_height": 1641,
+    "image_credit": "Wikimedia Commons — tanja niggendijker from apeldoorn, the nether (CC BY 2.0)",
+    "looks_match": "A pale, round seed capsule atop a glaucous stem, the classic white seed pod look of Oblivion's White Seed Pod.",
+    "qualities_match": "Opium poppy pods are potent medicinal capsules, fitting the rare Restore Strength, Water Breathing and Light effects.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "wisp-stalk-caps",
+    "real_name": "Bioluminescent Mycena",
+    "scientific_name": "Mycena chlorophos",
+    "wikipedia_title": "Mycena chlorophos",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mycena_chlorophos",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mycena_chlorophos.jpg/1280px-Mycena_chlorophos.jpg",
+    "image_width": 1280,
+    "image_height": 720,
+    "image_credit": "Wikimedia Commons — self (CC BY-SA 3.0)",
+    "looks_match": "Small pale caps that glow eerie green in darkness, the closest real match to the glowing Wisp Stalk Caps of Oblivion's caves.",
+    "qualities_match": "This fungus is genuinely bioluminescent, emitting a ghostly light that suits Wisp Stalk's Fortify Speed.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  },
+  {
+    "slug": "wormwood-leaves",
+    "real_name": "Wormwood",
+    "scientific_name": "Artemisia absinthium",
+    "wikipedia_title": "Artemisia absinthium",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Artemisia_absinthium",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Artemisia_absinthium_P1210748.jpg/1920px-Artemisia_absinthium_P1210748.jpg",
+    "image_width": 1920,
+    "image_height": 2560,
+    "image_credit": "Wikimedia Commons — David Monniaux (CC BY-SA 3.0)",
+    "looks_match": "Silvery-grey feathery leaves on upright stems, the exact wormwood plant harvested in Cyrodiil's highlands.",
+    "qualities_match": "Wormwood is the bitter herb of absinthe and an old tonic/vermifuge, fitting Fortify Fatigue and the ghostly Invisibility effect.",
+    "match_types": [
+      "looks",
+      "qualities"
+    ]
+  }
+]

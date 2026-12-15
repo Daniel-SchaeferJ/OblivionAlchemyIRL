@@ -1,0 +1,2224 @@
+[
+ {
+  "slug": "alkanet-flower",
+  "name": "Alkanet Flower",
+  "effects": [
+   "Restore Intelligence",
+   "Resist Poison",
+   "Light",
+   "Damage Fatigue"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Alkanet, a fairly common flower in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Alkanet_Flower",
+  "icon": "/images/oblivion/alkanet-flower.png",
+  "real": {
+   "commonName": "Alkanet",
+   "scientificName": "Alkanna tinctoria",
+   "wikipediaTitle": "Alkanna tinctoria",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Alkanna_tinctoria",
+   "image": "/images/real/alkanet-flower.webp",
+   "imageWidth": 960,
+   "imageHeight": 720,
+   "credit": "Wikimedia Commons (CC BY-SA 3.0) — via Wikipedia 'Alkanna tinctoria'",
+   "looksMatch": "Rosette of hairy green leaves with small bright-blue flowers on branching stems, like Alkanet's blue blooms in the West Weald.",
+   "qualitiesMatch": "Alkanet root is a traditional medicinal herb used for wounds and as a dye; it ties to Restore Intelligence, Resist Poison and Light.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "aloe-vera-leaves",
+  "name": "Aloe Vera Leaves",
+  "effects": [
+   "Restore Fatigue",
+   "Restore Health",
+   "Damage Magicka",
+   "Invisibility"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Aloe Vera, a plant that grows primarily in the Gold Coast.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Aloe_Vera_Leaves",
+  "icon": "/images/oblivion/aloe-vera-leaves.png",
+  "real": {
+   "commonName": "Aloe vera",
+   "scientificName": "Aloe vera",
+   "wikipediaTitle": "Aloe vera",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Aloe_vera",
+   "image": "/images/real/aloe-vera-leaves.webp",
+   "imageWidth": 1280,
+   "imageHeight": 959,
+   "credit": "Wikimedia Commons — Collage by en:User:MidgleyDJ, original images (CC BY-SA 3.0)",
+   "looksMatch": "Thick, fleshy, serrated green succulent leaves form a spiky rosette, matching the spiky aloe leaves of the Gold Coast.",
+   "qualitiesMatch": "Aloe gel is famously soothing for burns and skin, linking to Restore Health and Restore Fatigue (the Invisibility is pure alchemy fantasy).",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "apple",
+  "name": "Apple",
+  "effects": [
+   "Restore Fatigue",
+   "Damage Luck",
+   "Fortify Willpower",
+   "Damage Health"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, widely found in houses and dining halls.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Apple",
+  "icon": "/images/oblivion/apple.png",
+  "real": {
+   "commonName": "Apple",
+   "scientificName": "Malus domestica",
+   "wikipediaTitle": "Apple",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Apple",
+   "image": "/images/real/apple.webp",
+   "imageWidth": 1920,
+   "imageHeight": 651,
+   "credit": "Wikimedia Commons — fir0002 flagstaffotos [at] gmail.com Canon 20 (GFDL 1.2)",
+   "looksMatch": "Round red-green fruit hanging on a small orchard tree, exactly the apples found on tables across Cyrodiil.",
+   "qualitiesMatch": "Apples are a classic energy-giving food, matching Restore Fatigue, and their folk association with wisdom suits Fortify Willpower.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "arrowroot",
+  "name": "Arrowroot",
+  "effects": [
+   "Restore Agility",
+   "Damage Luck",
+   "Fortify Strength",
+   "Burden"
+  ],
+  "weight": 0.1,
+  "value": 2,
+  "description": "Harvested from Arrowroot Plant, a plant that is found in the Gold Coast and Nibenay Valley.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Arrowroot",
+  "icon": "/images/oblivion/arrowroot.png",
+  "real": {
+   "commonName": "Arrowroot",
+   "scientificName": "Maranta arundinacea",
+   "wikipediaTitle": "Arrowroot",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Arrowroot",
+   "image": "/images/real/arrowroot.webp",
+   "imageWidth": 4330,
+   "imageHeight": 3248,
+   "credit": "Wikimedia Commons — andy_king50 (CC BY-SA 3.0)",
+   "looksMatch": "Arrowroot is a leafy tropical plant with pale rhizomes, resembling the reed-like Arrowroot plant of the West Weald.",
+   "qualitiesMatch": "Arrowroot starch is a gentle easily-digested food and traditional remedy, matching Restore Agility and Fortify Strength.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "bergamot-seeds",
+  "name": "Bergamot Seeds",
+  "effects": [
+   "Resist Disease",
+   "Dispel",
+   "Damage Magicka",
+   "Silence"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Bergamot, a flower, particularly common along the Orange Road and near Bravil.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Bergamot_Seeds",
+  "icon": "/images/oblivion/bergamot-seeds.png",
+  "real": {
+   "commonName": "Scarlet beebalm",
+   "scientificName": "Monarda didyma",
+   "wikipediaTitle": "Monarda didyma",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Monarda_didyma",
+   "image": "/images/real/bergamot-seeds.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons — Alex Abair (CC BY 4.0)",
+   "looksMatch": "Whorls of shaggy red-purple flowers above minty green leaves, much like Oblivion's bergamot flower spikes.",
+   "qualitiesMatch": "Beebalm (Oswego tea) is an aromatic medicinal herb used against colds and fevers, echoing Resist Disease and Dispel.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "blackberry",
+  "name": "Blackberry",
+  "effects": [
+   "Restore Fatigue",
+   "Resist Shock",
+   "Fortify Endurance",
+   "Restore Magicka"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Food, found in many houses and dining halls. It can also be harvested from Blackberry Bushes found on some farms and in the wild in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Blackberry",
+  "icon": "/images/oblivion/blackberry.png",
+  "real": {
+   "commonName": "Blackberry",
+   "scientificName": "Rubus fruticosus",
+   "wikipediaTitle": "Blackberry",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Blackberry",
+   "image": "/images/real/blackberry.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1367,
+   "credit": "Wikimedia Commons — Ragesoss (CC BY-SA 3.0)",
+   "looksMatch": "Tangled thorny canes bearing clusters of dark purple-black berries, matching the bramble bushes along Cyrodiil's roads.",
+   "qualitiesMatch": "Blackberries are vitamin-rich tonic fruit with astringent leaves used in folk medicine, tying to Restore Fatigue, Resist Shock and Fortify Endurance.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "bloodgrass",
+  "name": "Bloodgrass",
+  "effects": [
+   "Chameleon",
+   "Resist Paralysis",
+   "Burden",
+   "Fortify Health"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Blood Grass, a common plant in the Planes of Oblivion.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Bloodgrass",
+  "icon": "/images/oblivion/bloodgrass.png",
+  "real": {
+   "commonName": "Cogon grass (Red Baron)",
+   "scientificName": "Imperata cylindrica",
+   "wikipediaTitle": "Imperata cylindrica",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Imperata_cylindrica",
+   "image": "/images/real/bloodgrass.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — No machine-readable author provided. Keisotyo (CC BY-SA 3.0)",
+   "looksMatch": "The 'Red Baron' cultivar has upright blades that turn blood-red at the tips, the closest real match to Oblivion's crimson Bloodgrass.",
+   "qualitiesMatch": "A vigorous invasive grass with astringent rhizomes used in traditional medicine, loosely echoing Chameleon, Resist Paralysis and Fortify Health.",
+   "matchTypes": [
+    "looks"
+   ]
+  }
+ },
+ {
+  "slug": "bog-beacon-asco-cap",
+  "name": "Bog Beacon Asco Cap",
+  "effects": [
+   "Restore Magicka",
+   "Shield",
+   "Damage Personality",
+   "Damage Endurance"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Bog Beacon, a plant found in Blackwood.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Bog_Beacon_Asco_Cap",
+  "icon": "/images/oblivion/bog-beacon-asco-cap.png",
+  "real": {
+   "commonName": "Bog beacon",
+   "scientificName": "Mitrula paludosa",
+   "wikipediaTitle": "Mitrula paludosa",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mitrula_paludosa",
+   "image": "/images/real/bog-beacon-asco-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons (CC BY-SA 2.5) — via Wikipedia 'Mitrula paludosa'",
+   "looksMatch": "Small bright orange-yellow club-shaped caps on pale stalks rising from wet moss - literally the real 'bog beacon' fungus.",
+   "qualitiesMatch": "A wetland ascomycete growing in boggy water, matching the damp swamp habitat; its glow-like colour suits Restore Magicka and Shield.",
+   "matchTypes": [
+    "looks"
+   ]
+  }
+ },
+ {
+  "slug": "cairn-bolete-cap",
+  "name": "Cairn Bolete Cap",
+  "effects": [
+   "Restore Health",
+   "Damage Intelligence",
+   "Resist Paralysis",
+   "Shock Damage"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Cairn Bolete, a mushroom found in many caves.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Cairn_Bolete_Cap",
+  "icon": "/images/oblivion/cairn-bolete-cap.png",
+  "real": {
+   "commonName": "Cep / Penny bun",
+   "scientificName": "Boletus edulis",
+   "wikipediaTitle": "Boletus edulis",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Boletus_edulis",
+   "image": "/images/real/cairn-bolete-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons — ReddishClover (CC BY-SA 4.0)",
+   "looksMatch": "A stout brown-capped bolete with a thick pale stalk, matching Oblivion's sturdy Cairn Bolete mushrooms.",
+   "qualitiesMatch": "Boletes are prized edible mushrooms rich in protein and nutrients, connecting to Restore Health and Resist Paralysis as a hearty restorative.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "carrot",
+  "name": "Carrot",
+  "effects": [
+   "Restore Fatigue",
+   "Night-Eye",
+   "Fortify Intelligence",
+   "Damage Endurance"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, commonly found in houses and dining halls. Can also be harvested from Carrot Plants, which are found growing on many farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Carrot",
+  "icon": "/images/oblivion/carrot.png",
+  "real": {
+   "commonName": "Carrot",
+   "scientificName": "Daucus carota",
+   "wikipediaTitle": "Carrot",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Carrot",
+   "image": "/images/real/carrot.webp",
+   "imageWidth": 6700,
+   "imageHeight": 3800,
+   "credit": "Wikimedia Commons — Evan-Amos (Public domain)",
+   "looksMatch": "Orange taproot with feathery green foliage, identical to the carrots growing in Cyrodiil's gardens and sold in markets.",
+   "qualitiesMatch": "Carrots are famous for beta-carotene and eye health, tying neatly to Night-Eye alongside Restore Fatigue and Fortify Intelligence.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "cinnabar-polypore-red-cap",
+  "name": "Cinnabar Polypore Red Cap",
+  "effects": [
+   "Restore Agility",
+   "Shield",
+   "Damage Personality",
+   "Damage Endurance"
+  ],
+  "weight": 0.1,
+  "value": 3,
+  "description": "Harvested from red-colored Cinnabar Polypores, a mushroom that grows sparsely in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Cinnabar_Polypore_Red_Cap",
+  "icon": "/images/oblivion/cinnabar-polypore-red-cap.png",
+  "real": {
+   "commonName": "Cinnabar polypore",
+   "scientificName": "Pycnoporus cinnabarinus",
+   "wikipediaTitle": "Pycnoporus cinnabarinus",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pycnoporus_cinnabarinus",
+   "image": "/images/real/cinnabar-polypore-red-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — This image was created by user Nathan Wilson  (CC BY-SA 3.0)",
+   "looksMatch": "A bracket fungus with a vivid cinnabar-red to orange-red cap and pore surface, the exact real 'cinnabar polypore'.",
+   "qualitiesMatch": "This wood-decay polypore produces cinnabarin, a red antibiotic pigment, hinting at the protective Shield and restorative Agility effects.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "cinnabar-polypore-yellow-cap",
+  "name": "Cinnabar Polypore Yellow Cap",
+  "effects": [
+   "Restore Endurance",
+   "Fortify Endurance",
+   "Damage Personality",
+   "Reflect Spell"
+  ],
+  "weight": 0.1,
+  "value": 3,
+  "description": "Harvested from yellow-colored Cinnabar Polypores, a mushroom that grows sparsely in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Cinnabar_Polypore_Yellow_Cap",
+  "icon": "/images/oblivion/cinnabar-polypore-yellow-cap.png",
+  "real": {
+   "commonName": "Chicken of the woods",
+   "scientificName": "Laetiporus sulphureus",
+   "wikipediaTitle": "Laetiporus sulphureus",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Laetiporus_sulphureus",
+   "image": "/images/real/cinnabar-polypore-yellow-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2880,
+   "credit": "Wikimedia Commons — Rror (CC BY-SA 3.0)",
+   "looksMatch": "Overlapping shelf brackets of bright sulfur-yellow and orange, matching the yellow-capped form of the Cinnabar Polypore.",
+   "qualitiesMatch": "Chicken of the woods is an edible immune-supporting polypore, aligning with Fortify Endurance and its protective Reflect Spell theme.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "clouded-funnel-cap",
+  "name": "Clouded Funnel Cap",
+  "effects": [
+   "Restore Intelligence",
+   "Fortify Intelligence",
+   "Damage Endurance",
+   "Damage Magicka"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Clouded Funnel Cap, a mushroom common in mountainous regions (Jerall and Valus Mountains) and Blackwood.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Clouded_Funnel_Cap",
+  "icon": "/images/oblivion/clouded-funnel-cap.png",
+  "real": {
+   "commonName": "Clouded agaric",
+   "scientificName": "Clitocybe nebularis",
+   "wikipediaTitle": "Clitocybe nebularis",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Clitocybe_nebularis",
+   "image": "/images/real/clouded-funnel-cap.webp",
+   "imageWidth": 5184,
+   "imageHeight": 3456,
+   "credit": "Wikimedia Commons — Dominicus Johannes Bergsma (CC BY-SA 4.0)",
+   "looksMatch": "A pale grey-white funnel-shaped mushroom with a cloudy bloom on the cap, the real fungus behind the 'clouded funnel cap' name.",
+   "qualitiesMatch": "It is a late-autumn woodland mushroom, matching the damp forest foraging vibe; its mind-clouding reputation fits Restore/Fortify Intelligence.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "columbine-root-pulp",
+  "name": "Columbine Root Pulp",
+  "effects": [
+   "Restore Personality",
+   "Resist Frost",
+   "Fortify Magicka",
+   "Chameleon"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Columbine, a flower that is common in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Columbine_Root_Pulp",
+  "icon": "/images/oblivion/columbine-root-pulp.png",
+  "real": {
+   "commonName": "Columbine",
+   "scientificName": "Aquilegia vulgaris",
+   "wikipediaTitle": "Aquilegia vulgaris",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Aquilegia_vulgaris",
+   "image": "/images/real/columbine-root-pulp.webp",
+   "imageWidth": 4000,
+   "imageHeight": 6000,
+   "credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 3.0 ee)",
+   "looksMatch": "Nodding violet-blue spurred flowers on delicate stems above divided leaves, matching Cyrodiil's columbine plants.",
+   "qualitiesMatch": "Columbine root was used in old herbal medicine as a tonic and diuretic, connecting to Restore Personality and Fortify Magicka.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "corn",
+  "name": "Corn",
+  "effects": [
+   "Restore Fatigue",
+   "Restore Intelligence",
+   "Damage Agility",
+   "Shock Shield"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, commonly found in houses and dining halls. Can also be harvested from Corn Stalks, which are found growing in many farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Corn",
+  "icon": "/images/oblivion/corn.png",
+  "real": {
+   "commonName": "Corn / Maize",
+   "scientificName": "Zea mays",
+   "wikipediaTitle": "Maize",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Maize",
+   "image": "/images/real/corn.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1275,
+   "credit": "Wikimedia Commons — Wilfredo Rodríguez (Wilfredor) (CC0)",
+   "looksMatch": "Tall stalks with broad arching leaves and bright yellow ears in husks, the same corn grown in Oblivion's fields.",
+   "qualitiesMatch": "Maize is a staple energy crop feeding millions, matching Restore Fatigue (and its Shock Shield harnesses grain-based alchemy).",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "dragon-s-tongue",
+  "name": "Dragon's Tongue",
+  "effects": [
+   "Resist Fire",
+   "Damage Health",
+   "Restore Health",
+   "Fire Shield"
+  ],
+  "weight": 0.1,
+  "value": 5,
+  "description": "Harvested from Dragon's Tongue Plants, a flower found in a few clusters south of Bravil and more sparsely throughout the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Dragon%27s_Tongue",
+  "icon": "/images/oblivion/dragon-s-tongue.png",
+  "real": {
+   "commonName": "Red hot poker",
+   "scientificName": "Kniphofia uvaria",
+   "wikipediaTitle": "Kniphofia uvaria",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Kniphofia_uvaria",
+   "image": "/images/real/dragon-s-tongue.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1920,
+   "credit": "Wikimedia Commons — Kniphofia_uvaria.jpg: Toby Hudson derivative  (CC BY-SA 3.0)",
+   "looksMatch": "Torches of fiery orange-red tubular flowers on tall spikes, like the flame-like 'dragon's tongue' blooms of the Gold Coast.",
+   "qualitiesMatch": "Its fiery appearance and name 'red hot poker' make it a fitting stand-in for a fire-resisting, fire-sheathing plant.",
+   "matchTypes": [
+    "looks"
+   ]
+  }
+ },
+ {
+  "slug": "dryad-saddle-polypore-cap",
+  "name": "Dryad Saddle Polypore Cap",
+  "effects": [
+   "Restore Luck",
+   "Resist Frost",
+   "Damage Speed",
+   "Frost Damage"
+  ],
+  "weight": 0.1,
+  "value": 10,
+  "description": "Harvested from Dryad's Saddel Polypore, a rare mushroom that only grows in a few select locations.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Dryad_Saddle_Polypore_Cap",
+  "icon": "/images/oblivion/dryad-saddle-polypore-cap.png",
+  "real": {
+   "commonName": "Dryad's saddle",
+   "scientificName": "Cerioporus squamosus",
+   "wikipediaTitle": "Cerioporus squamosus",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Cerioporus_squamosus",
+   "image": "/images/real/dryad-saddle-polypore-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — Dan Molter (CC BY-SA 3.0)",
+   "looksMatch": "Large fan-shaped bracket with concentric brown scales on tree trunks - the real fungus literally called Dryad's Saddle.",
+   "qualitiesMatch": "An edible spring polypore growing on dead wood, matching the woodland mushroom and its restorative, frost-resistant Luck theme.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "elf-cup-cap",
+  "name": "Elf Cup Cap",
+  "effects": [
+   "Damage Willpower",
+   "Cure Disease",
+   "Fortify Strength",
+   "Damage Intelligence"
+  ],
+  "weight": 0.1,
+  "value": 5,
+  "description": "Harvested from Elf Cups, a mushroom found growing sparsely in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Elf_Cup_Cap",
+  "icon": "/images/oblivion/elf-cup-cap.png",
+  "real": {
+   "commonName": "Scarlet elf cup",
+   "scientificName": "Sarcoscypha coccinea",
+   "wikipediaTitle": "Sarcoscypha coccinea",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarcoscypha_coccinea",
+   "image": "/images/real/elf-cup-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — This image was created by user Ryane Snow (sn (CC BY-SA 3.0)",
+   "looksMatch": "Vivid scarlet, cup-shaped fruiting bodies lining damp mossy twigs, identical to the bright elf cup caps in caves.",
+   "qualitiesMatch": "A striking woodland cup fungus that fruits in late winter, linking to the disease-curing, Strength-fortifying folklore of elf cups.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "emetic-russula-cap",
+  "name": "Emetic Russula Cap",
+  "effects": [
+   "Restore Agility",
+   "Shield",
+   "Damage Personality",
+   "Damage Endurance"
+  ],
+  "weight": 0.1,
+  "value": 4,
+  "description": "Harvested from Emetic Russula, a mushroom found growing sparsely in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Emetic_Russula_Cap",
+  "icon": "/images/oblivion/emetic-russula-cap.png",
+  "real": {
+   "commonName": "Emetic russula",
+   "scientificName": "Russula emetica",
+   "wikipediaTitle": "Russula emetica",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Russula_emetica",
+   "image": "/images/real/emetic-russula-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2048,
+   "credit": "Wikimedia Commons — MichalPL (CC BY-SA 4.0)",
+   "looksMatch": "A bright red-capped toadstool with white gills and a chalky white stem, matching the red Russula caps in Cyrodiil.",
+   "qualitiesMatch": "It is genuinely poisonous and emetic (hence the name), connecting to the defensive Shield/Agility effects of the alchemical cap.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "fennel-seeds",
+  "name": "Fennel Seeds",
+  "effects": [
+   "Restore Fatigue",
+   "Damage Intelligence",
+   "Damage Magicka",
+   "Paralyze"
+  ],
+  "weight": 0.1,
+  "value": 5,
+  "description": "Harvested from Fennel, a plant found primarily in the northern section of the Gold Coast.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Fennel_Seeds",
+  "icon": "/images/oblivion/fennel-seeds.png",
+  "real": {
+   "commonName": "Fennel",
+   "scientificName": "Foeniculum vulgare",
+   "wikipediaTitle": "Fennel",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Fennel",
+   "image": "/images/real/fennel-seeds.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2298,
+   "credit": "Wikimedia Commons — Alvesgaspar (CC BY-SA 3.0)",
+   "looksMatch": "Feathery thread-like leaves with flat umbels of yellow flowers and ribbed seeds, just like the fennel plants in Cyrodiil.",
+   "qualitiesMatch": "Fennel seeds are a traditional digestive stimulant and breath freshener, matching Restore Fatigue.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "flax-seeds",
+  "name": "Flax Seeds",
+  "effects": [
+   "Restore Magicka",
+   "Feather",
+   "Shield",
+   "Damage Health"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Flax, a common flower found in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Flax_Seeds",
+  "icon": "/images/oblivion/flax-seeds.png",
+  "real": {
+   "commonName": "Flax",
+   "scientificName": "Linum usitatissimum",
+   "wikipediaTitle": "Flax",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Flax",
+   "image": "/images/real/flax-seeds.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2799,
+   "credit": "Wikimedia Commons — Brandt, Wilhelm; Gürke, M.; Köhler, F. E.; Pa (Public domain)",
+   "looksMatch": "Slender branching stems with narrow blue flowers and small brown seed pods, matching the flax plants of the West Weald.",
+   "qualitiesMatch": "Flax seed is rich in mucilage and omega-3s and fibre is woven into linen, evoking Restore Magicka, Feather and Shield.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "fly-amanita-cap",
+  "name": "Fly Amanita Cap",
+  "effects": [
+   "Restore Agility",
+   "Burden",
+   "Restore Health",
+   "Shock Damage"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Fly Amanita, a common mushroom in cities and in the Great Forest.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Fly_Amanita_Cap",
+  "icon": "/images/oblivion/fly-amanita-cap.png",
+  "real": {
+   "commonName": "Fly agaric",
+   "scientificName": "Amanita muscaria",
+   "wikipediaTitle": "Amanita muscaria",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Amanita_muscaria",
+   "image": "/images/real/fly-amanita-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1440,
+   "credit": "Wikimedia Commons — Kieran Roy Powell (CC BY 4.0)",
+   "looksMatch": "The iconic red toadstool with white spots and white gills - unmistakably the Fly Amanita Cap of Oblivion.",
+   "qualitiesMatch": "Fly agaric is a psychoactive and medicinal fungus used in folk remedies, matching Restore Agility and Restore Health.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "foxglove-nectar",
+  "name": "Foxglove Nectar",
+  "effects": [
+   "Resist Poison",
+   "Resist Paralysis",
+   "Restore Luck",
+   "Resist Disease"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Foxglove, a common flower in certain parts of the Nibenay Valley and Nibenay Basin.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Foxglove_Nectar",
+  "icon": "/images/oblivion/foxglove-nectar.png",
+  "real": {
+   "commonName": "Foxglove",
+   "scientificName": "Digitalis purpurea",
+   "wikipediaTitle": "Digitalis purpurea",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Digitalis_purpurea",
+   "image": "/images/real/foxglove-nectar.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2915,
+   "credit": "Wikimedia Commons — Jörg Hempel (CC BY-SA 3.0 de)",
+   "looksMatch": "Tall spikes of bell-shaped purple-pink flowers, exactly the foxglove standing in Cyrodiil's meadows.",
+   "qualitiesMatch": "Foxglove yields digitalis, the heart medicine used in tiny doses and deadly otherwise, linking to Resist Poison, Resist Paralysis and Restore Luck.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "garlic",
+  "name": "Garlic",
+  "effects": [
+   "Resist Disease",
+   "Damage Agility",
+   "Frost Shield",
+   "Fortify Strength"
+  ],
+  "weight": 0,
+  "value": 1,
+  "description": "Found in several houses and dining halls, but not technically classified as food. It can also be harvested from Garlic Clusters (treated as plants), which are found in some houses' basements (especially in Skingrad).",
+  "page": "https://en.uesp.net/wiki/Oblivion:Garlic",
+  "icon": "/images/oblivion/garlic.png",
+  "real": {
+   "commonName": "Garlic",
+   "scientificName": "Allium sativum",
+   "wikipediaTitle": "Garlic",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Garlic",
+   "image": "/images/real/garlic.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1280,
+   "credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 4.0)",
+   "looksMatch": "Bulbs of pale papery cloves with flat green leaves, the familiar garlic grown in farms all over Cyrodiil.",
+   "qualitiesMatch": "Garlic is famed for antimicrobial and immune-boosting properties, tying directly to Resist Disease and Fortify Strength.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "ginkgo-leaf",
+  "name": "Ginkgo Leaf",
+  "effects": [
+   "Restore Speed",
+   "Fortify Magicka",
+   "Damage Luck",
+   "Shock Damage"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Cannot be harvested or collected. There are a few guaranteed samples, but otherwise it is randomly found on alchemists and in some containers.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Ginkgo_Leaf",
+  "icon": "/images/oblivion/ginkgo-leaf.png",
+  "real": {
+   "commonName": "Ginkgo",
+   "scientificName": "Ginkgo biloba",
+   "wikipediaTitle": "Ginkgo biloba",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ginkgo_biloba",
+   "image": "/images/real/ginkgo-leaf.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2641,
+   "credit": "Wikimedia Commons — EecherplazGinkgo06.jpg: Cayambe derivative wo (CC BY-SA 3.0)",
+   "looksMatch": "Fan-shaped golden-yellow leaves on a ginkgo tree, matching the distinctive fan leaves collected in the West Weald.",
+   "qualitiesMatch": "Ginkgo leaf is taken for memory and circulation, aligning with Restore Speed and Fortify Magicka.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "ginseng",
+  "name": "Ginseng",
+  "effects": [
+   "Damage Luck",
+   "Cure Poison",
+   "Burden",
+   "Fortify Magicka"
+  ],
+  "weight": 0.1,
+  "value": 2,
+  "description": "Harvested from Ginseng Plants, flowers which grow sparsely in the Gold Coast and Nibenay Valley.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Ginseng",
+  "icon": "/images/oblivion/ginseng.png",
+  "real": {
+   "commonName": "Ginseng",
+   "scientificName": "Panax ginseng",
+   "wikipediaTitle": "Ginseng",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ginseng",
+   "image": "/images/real/ginseng.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1903,
+   "credit": "Wikimedia Commons — 국립국어원 (CC BY-SA 2.0 kr)",
+   "looksMatch": "A low woodland herb with palmate leaves and a forked fleshy root, matching the ginseng plants found in Cyrodiil's forests.",
+   "qualitiesMatch": "Ginseng root is a classic adaptogenic tonic used as an antidote and energizer, matching Cure Poison and Fortify Magicka.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "grapes",
+  "name": "Grapes",
+  "effects": [
+   "Restore Fatigue",
+   "Water Walking",
+   "Dispel",
+   "Damage Health"
+  ],
+  "weight": 0.1,
+  "value": 2,
+  "description": "Harvested from Grape Vines, which are abundant in several vineyards outside of Skingrad. Can also be found as food in several houses and dining halls.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Grapes",
+  "icon": "/images/oblivion/grapes.png",
+  "real": {
+   "commonName": "Grape",
+   "scientificName": "Vitis vinifera",
+   "wikipediaTitle": "Grape",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Grape",
+   "image": "/images/real/grapes.webp",
+   "imageWidth": 4032,
+   "imageHeight": 2688,
+   "credit": "Wikimedia Commons — Vyacheslav Argenberg (CC BY 4.0)",
+   "looksMatch": "Climbing vines with lobed leaves and bunches of purple-green grapes, the vineyards of the Gold Coast in real form.",
+   "qualitiesMatch": "Grapes are fermented into wine and are a traditional tonic fruit, fitting Restore Fatigue, Water Walking and Dispel.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "green-stain-cup-cap",
+  "name": "Green Stain Cup Cap",
+  "effects": [
+   "Restore Fatigue",
+   "Damage Speed",
+   "Reflect Damage",
+   "Damage Health"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Green Stain Cups, a mushroom that is common in several regions, but particularly abundant in Blackwood.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Green_Stain_Cup_Cap",
+  "icon": "/images/oblivion/green-stain-cup-cap.png",
+  "real": {
+   "commonName": "Green elfcup",
+   "scientificName": "Chlorociboria aeruginascens",
+   "wikipediaTitle": "Chlorociboria aeruginascens",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Chlorociboria_aeruginascens",
+   "image": "/images/real/green-stain-cup-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1414,
+   "credit": "Wikimedia Commons — This image was created by user Sava Krstic (s (CC BY-SA 3.0)",
+   "looksMatch": "Tiny cup fungi stained vivid blue-green on rotting wood, the closest real match to the green-stained cup mushrooms.",
+   "qualitiesMatch": "It is known for staining wood green with xylindein, a pigment with antimicrobial activity hinted at by Reflect Damage.",
+   "matchTypes": [
+    "looks"
+   ]
+  }
+ },
+ {
+  "slug": "green-stain-shelf-cap",
+  "name": "Green Stain Shelf Cap",
+  "effects": [
+   "Restore Luck",
+   "Fortify Luck",
+   "Damage Fatigue",
+   "Restore Health"
+  ],
+  "weight": 0.1,
+  "value": 10,
+  "description": "Harvested from Green Stain Shelf plants, a rare mushroom that is hard to distinguish from the more common Cup variety.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Green_Stain_Shelf_Cap",
+  "icon": "/images/oblivion/green-stain-shelf-cap.png",
+  "real": {
+   "commonName": "Turkey tail",
+   "scientificName": "Trametes versicolor",
+   "wikipediaTitle": "Trametes versicolor",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Trametes_versicolor",
+   "image": "/images/real/green-stain-shelf-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — Jerzy Opioła (CC BY-SA 3.0)",
+   "looksMatch": "Overlapping thin shelf brackets banded in muted greens, browns and greys, resembling the green-stained shelf fungus.",
+   "qualitiesMatch": "Turkey tail is a well-studied medicinal polypore used for immunity, connecting to Restore Luck, Fortify Luck and Restore Health.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "harrada",
+  "name": "Harrada",
+  "effects": [
+   "Damage Health",
+   "Damage Magicka",
+   "Silence",
+   "Paralyze"
+  ],
+  "weight": 0.1,
+  "value": 2,
+  "description": "Harvested from Harrada Root plants, which are common in the Planes of Oblivion, but also possibly hostile.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Harrada",
+  "icon": "/images/oblivion/harrada.png",
+  "real": {
+   "commonName": "Jimsonweed (thorn apple)",
+   "scientificName": "Datura stramonium",
+   "wikipediaTitle": "Datura stramonium",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Datura_stramonium",
+   "image": "/images/real/harrada.webp",
+   "imageWidth": 1280,
+   "imageHeight": 1707,
+   "credit": "Wikimedia Commons — No machine-readable author provided. Taka ass (CC BY-SA 3.0)",
+   "looksMatch": "A spiky, thorny plant with angular seed pods, the best real stand-in for the barbed, spiky Harrada of the Deadlands.",
+   "qualitiesMatch": "Jimsonweed is a powerful, dangerous tropane-alkaloid plant, suiting Harrada's deadly daedric nature.",
+   "matchTypes": [
+    "looks"
+   ]
+  }
+ },
+ {
+  "slug": "ironwood-nut",
+  "name": "Ironwood Nut",
+  "effects": [
+   "Restore Intelligence",
+   "Resist Fire",
+   "Damage Fatigue",
+   "Fortify Health"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Cannot be harvested, collected, or even bought from alchemists. There are 26 guaranteed samples; otherwise they are found randomly in some containers.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Ironwood_Nut",
+  "icon": "/images/oblivion/ironwood-nut.png",
+  "real": {
+   "commonName": "American hophornbeam (ironwood)",
+   "scientificName": "Ostrya virginiana",
+   "wikipediaTitle": "Ostrya virginiana",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ostrya_virginiana",
+   "image": "/images/real/ironwood-nut.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2880,
+   "credit": "Wikimedia Commons — Eric Hunt (CC BY-SA 3.0)",
+   "looksMatch": "A tough-barked ironwood tree bearing papery hop-like nutlets, matching the Ironwood Nut harvested in Cyrodiil.",
+   "qualitiesMatch": "Ironwood's remarkably hard timber and oily nuts suit Restore Intelligence, Resist Fire and Fortify Health.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "lady-s-mantle-leaves",
+  "name": "Lady's Mantle Leaves",
+  "effects": [
+   "Restore Health",
+   "Damage Endurance",
+   "Night-Eye",
+   "Feather"
+  ],
+  "weight": 0.1,
+  "value": 5,
+  "description": "Harvested from Lady's Mantle, a flower found near Gottlesfont Priory and in the Gold Coast.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Lady%27s_Mantle_Leaves",
+  "icon": "/images/oblivion/lady-s-mantle-leaves.png",
+  "real": {
+   "commonName": "Lady's mantle",
+   "scientificName": "Alchemilla vulgaris",
+   "wikipediaTitle": "Alchemilla vulgaris",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Alchemilla_vulgaris",
+   "image": "/images/real/lady-s-mantle-leaves.webp",
+   "imageWidth": 1920,
+   "imageHeight": 3328,
+   "credit": "Wikimedia Commons — Carl Axel Magnus Lindman (Public domain)",
+   "looksMatch": "Soft, pleated fan-shaped leaves with tiny yellowish-green flower sprays, like the Lady's Mantle patches in the West Weald.",
+   "qualitiesMatch": "Lady's mantle is a classic women's herbal tonic used to heal wounds, connecting to Restore Health and Feather.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "lady-s-smock-leaves",
+  "name": "Lady's Smock Leaves",
+  "effects": [
+   "Restore Intelligence",
+   "Resist Fire",
+   "Damage Fatigue",
+   "Fortify Health"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Lady's Smock, a flower common in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Lady%27s_Smock_Leaves",
+  "icon": "/images/oblivion/lady-s-smock-leaves.png",
+  "real": {
+   "commonName": "Lady's smock (cuckooflower)",
+   "scientificName": "Cardamine pratensis",
+   "wikipediaTitle": "Cardamine pratensis",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Cardamine_pratensis",
+   "image": "/images/real/lady-s-smock-leaves.webp",
+   "imageWidth": 5184,
+   "imageHeight": 3888,
+   "credit": "Wikimedia Commons — Ermell (CC BY-SA 4.0)",
+   "looksMatch": "Pale lilac four-petalled flowers above delicate pinnate leaves in damp meadows, just like Lady's Smock in Cyrodiil.",
+   "qualitiesMatch": "Cuckooflower is an edible, peppery watercress relative used in spring tonics, matching Restore Intelligence and Fortify Health.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "lavender-sprig",
+  "name": "Lavender Sprig",
+  "effects": [
+   "Restore Personality",
+   "Fortify Willpower",
+   "Restore Health",
+   "Damage Luck"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Lavender, a flower common in the Nibenay Basin.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Lavender_Sprig",
+  "icon": "/images/oblivion/lavender-sprig.png",
+  "real": {
+   "commonName": "Lavender",
+   "scientificName": "Lavandula angustifolia",
+   "wikipediaTitle": "Lavandula",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lavandula",
+   "image": "/images/real/lavender-sprig.webp",
+   "imageWidth": 1280,
+   "imageHeight": 960,
+   "credit": "Wikimedia Commons — User:Fir0002 (GFDL 1.2)",
+   "looksMatch": "Aromatic grey-green stems topped with spikes of violet flowers - the real-world lavender sprig and its Oblivion twin.",
+   "qualitiesMatch": "Lavender is calming and antibacterial, matching Restore Personality, Fortify Willpower and Restore Health.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "leek",
+  "name": "Leek",
+  "effects": [
+   "Restore Fatigue",
+   "Fortify Agility",
+   "Damage Personality",
+   "Damage Strength"
+  ],
+  "weight": 0.1,
+  "value": 3,
+  "description": "Food, found in several houses and dining halls. It can also be harvested from Leek Plants, which are found growing in a handful of farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Leek",
+  "icon": "/images/oblivion/leek.png",
+  "real": {
+   "commonName": "Leek",
+   "scientificName": "Allium ampeloprasum",
+   "wikipediaTitle": "Leek",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Leek",
+   "image": "/images/real/leek.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2817,
+   "credit": "Wikimedia Commons — Amada44 (CC BY-SA 4.0)",
+   "looksMatch": "Tall flat-leaved allium with a white-to-green bundled stalk, the same leeks sold in every Cyrodiil market.",
+   "qualitiesMatch": "Leeks are a fibre- and vitamin-rich allium, fitting Restore Fatigue and Fortify Agility.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "lettuce",
+  "name": "Lettuce",
+  "effects": [
+   "Restore Fatigue",
+   "Restore Luck",
+   "Fire Shield",
+   "Damage Personality"
+  ],
+  "weight": 0.5,
+  "value": 1,
+  "description": "Food, widely found in houses and dining halls. It can also be harvested from Lettuce Plants, which are found growing on several farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Lettuce",
+  "icon": "/images/oblivion/lettuce.png",
+  "real": {
+   "commonName": "Lettuce",
+   "scientificName": "Lactuca sativa",
+   "wikipediaTitle": "Lettuce",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lettuce",
+   "image": "/images/real/lettuce.webp",
+   "imageWidth": 1280,
+   "imageHeight": 960,
+   "credit": "Wikimedia Commons — en:User:Geographer (CC BY 1.0)",
+   "looksMatch": "Loose rosettes of crisp pale-green leaves, exactly the lettuce heads grown in Cyrodiil's gardens.",
+   "qualitiesMatch": "Lettuce is a hydrating, mildly sedative salad green whose folklore includes cooling and fire-soothing, fitting Restore Luck and Fire Shield.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "mandrake-root",
+  "name": "Mandrake Root",
+  "effects": [
+   "Cure Disease",
+   "Resist Poison",
+   "Damage Agility",
+   "Fortify Willpower"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Mandrake, a flower found growing in the Colovian Highlands and also near Bravil.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Mandrake_Root",
+  "icon": "/images/oblivion/mandrake-root.png",
+  "real": {
+   "commonName": "Mandrake",
+   "scientificName": "Mandragora officinarum",
+   "wikipediaTitle": "Mandragora officinarum",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mandragora_officinarum",
+   "image": "/images/real/mandrake-root.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons — H. Zell (CC BY-SA 3.0)",
+   "looksMatch": "A rosette of dark oval leaves over a human-shaped forked root, the legendary mandrake behind Oblivion's Mandrake Root.",
+   "qualitiesMatch": "Mandrake root is a potent (and toxic) ancient medicinal herb, matching Cure Disease, Resist Poison and Fortify Willpower.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "milk-thistle-seeds",
+  "name": "Milk Thistle Seeds",
+  "effects": [
+   "Light",
+   "Frost Damage",
+   "Cure Paralysis",
+   "Paralyze"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Milk Thistle, a flower found throughout mountainous regions (Jerall and Valus Mountains) and in some clusters in the Gold Coast.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Milk_Thistle_Seeds",
+  "icon": "/images/oblivion/milk-thistle-seeds.png",
+  "real": {
+   "commonName": "Milk thistle",
+   "scientificName": "Silybum marianum",
+   "wikipediaTitle": "Silybum marianum",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Silybum_marianum",
+   "image": "/images/real/milk-thistle-seeds.webp",
+   "imageWidth": 1280,
+   "imageHeight": 854,
+   "credit": "Wikimedia Commons — fir0002 flagstaffotos [at] gmail.com Canon 20 (GFDL 1.2)",
+   "looksMatch": "Prickly thistle with white-veined leaves and purple flower heads packed with glossy seeds - the real milk thistle.",
+   "qualitiesMatch": "Milk thistle seeds contain silymarin, a famous liver-protecting and detoxifying remedy, connecting to Cure Paralysis and Light.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "monkshood-root-pulp",
+  "name": "Monkshood Root Pulp",
+  "effects": [
+   "Restore Strength",
+   "Damage Intelligence",
+   "Fortify Endurance",
+   "Burden"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Monkshood, a common flower in the Great Forest and Nibenay Basin.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Monkshood_Root_Pulp",
+  "icon": "/images/oblivion/monkshood-root-pulp.png",
+  "real": {
+   "commonName": "Monkshood (wolfsbane)",
+   "scientificName": "Aconitum napellus",
+   "wikipediaTitle": "Aconitum napellus",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Aconitum_napellus",
+   "image": "/images/real/monkshood-root-pulp.webp",
+   "imageWidth": 500,
+   "imageHeight": 903,
+   "credit": "Wikimedia Commons — Bernd Haynold (CC BY-SA 2.5)",
+   "looksMatch": "Hooded deep blue-violet flowers on tall stems, the 'monk's hood' that gives Oblivion's monkshood plant its name.",
+   "qualitiesMatch": "Aconite root is one of the deadliest plant poisons, fitting its alchemical use in Fortify Endurance and Restore Strength.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "morning-glory-root-pulp",
+  "name": "Morning Glory Root Pulp",
+  "effects": [
+   "Burden",
+   "Damage Willpower",
+   "Frost Shield",
+   "Damage Magicka"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Morning Glory, a flowering vine found growing on houses and walls in the West Weald and Heartlands.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Morning_Glory_Root_Pulp",
+  "icon": "/images/oblivion/morning-glory-root-pulp.png",
+  "real": {
+   "commonName": "Common morning glory",
+   "scientificName": "Ipomoea purpurea",
+   "wikipediaTitle": "Ipomoea purpurea",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Ipomoea_purpurea",
+   "image": "/images/real/morning-glory-root-pulp.webp",
+   "imageWidth": 4320,
+   "imageHeight": 3240,
+   "credit": "Wikimedia Commons — Cbaile19 (CC0)",
+   "looksMatch": "Twining vines with heart-shaped leaves and trumpet-shaped purple-blue flowers, like the morning glory vines in Cyrodiil.",
+   "qualitiesMatch": "Morning glory roots and seeds were used in folk medicine as a purgative and visionary remedy, fitting its icy Frost Shield use.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "motherwort-sprig",
+  "name": "Motherwort Sprig",
+  "effects": [
+   "Resist Poison",
+   "Damage Fatigue",
+   "Silence",
+   "Invisibility"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Motherwort, a flower common in most regions of Cyrodiil.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Motherwort_Sprig",
+  "icon": "/images/oblivion/motherwort-sprig.png",
+  "real": {
+   "commonName": "Motherwort",
+   "scientificName": "Leonurus cardiaca",
+   "wikipediaTitle": "Leonurus cardiaca",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Leonurus_cardiaca",
+   "image": "/images/real/motherwort-sprig.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2717,
+   "credit": "Wikimedia Commons — D. Gordon E. Robertson (CC BY-SA 3.0)",
+   "looksMatch": "Erect stems with deeply lobed leaves and whorls of small pink-lilac flowers, matching the motherwort sprigs along Cyrodiil's paths.",
+   "qualitiesMatch": "Motherwort is a traditional calming heart tonic, tying to Resist Poison and the stealthy Invisibility effect.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "mugwort-seeds",
+  "name": "Mugwort Seeds",
+  "effects": [
+   "Restore Health"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Cannot be harvested or collected. The only way to obtain them is by purchasing them from alchemy vendors, who may randomly have some in stock.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Mugwort_Seeds",
+  "icon": "/images/oblivion/mugwort-seeds.png",
+  "real": {
+   "commonName": "Mugwort",
+   "scientificName": "Artemisia vulgaris",
+   "wikipediaTitle": "Artemisia vulgaris",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Artemisia_vulgaris",
+   "image": "/images/real/mugwort-seeds.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2996,
+   "credit": "Wikimedia Commons (CC BY-SA 3.0) — via Wikipedia 'Artemisia vulgaris'",
+   "looksMatch": "Dusty green, deeply cut leaves with small yellow-brown flower heads, exactly the mugwort clumps in Cyrodiil's hedgerows.",
+   "qualitiesMatch": "Mugwort is a medicinal aromatic herb used as a digestive and protective charm, matching Restore Health.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "nightshade",
+  "name": "Nightshade",
+  "effects": [
+   "Damage Health",
+   "Burden",
+   "Damage Luck",
+   "Fortify Magicka"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Nightshade Plants, a flower found in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Nightshade",
+  "icon": "/images/oblivion/nightshade.png",
+  "real": {
+   "commonName": "Belladonna (deadly nightshade)",
+   "scientificName": "Atropa belladonna",
+   "wikipediaTitle": "Atropa bella-donna",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Atropa_bella-donna",
+   "image": "/images/real/nightshade.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — Joan Simon from Barcelona, España (CC BY-SA 2.0)",
+   "looksMatch": "Dark oval leaves with dull purple bell flowers and shiny black berries - the iconic deadly nightshade.",
+   "qualitiesMatch": "Belladonna is a highly toxic tropane-alkaloid plant, fitting Fortify Magicka at a dangerous price.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "nirnroot",
+  "name": "Nirnroot",
+  "effects": [
+   "Drain Health",
+   "Drain Fatigue",
+   "Drain Agility",
+   "Drain Speed"
+  ],
+  "weight": 0.2,
+  "value": 0,
+  "description": "Harvested from Nirnroot, a rare greenish-blue plant that grows near water and emits a quiet ringing noise.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Nirnroot",
+  "icon": "/images/oblivion/nirnroot.png",
+  "real": {
+   "commonName": "Sweet flag",
+   "scientificName": "Acorus calamus",
+   "wikipediaTitle": "Acorus calamus",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Acorus_calamus",
+   "image": "/images/real/nirnroot.webp",
+   "imageWidth": 1280,
+   "imageHeight": 911,
+   "credit": "Wikimedia Commons — US gov (Public domain)",
+   "looksMatch": "Sword-shaped aromatic reeds and rhizomes rising from shallow water, the closest real-world counterpart to Oblivion's reed-like Nirnroot.",
+   "qualitiesMatch": "Sweet flag grew along riverbanks and was prized as a magical all-healing root, matching Nirnroot's legendary rarity and power.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "onion",
+  "name": "Onion",
+  "effects": [
+   "Restore Fatigue",
+   "Water Breathing",
+   "Detect Life",
+   "Damage Health"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, found in many houses and dining halls.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Onion",
+  "icon": "/images/oblivion/onion.png",
+  "real": {
+   "commonName": "Onion",
+   "scientificName": "Allium cepa",
+   "wikipediaTitle": "Onion",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Onion",
+   "image": "/images/real/onion.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1920,
+   "credit": "Wikimedia Commons — Colin (CC BY-SA 3.0)",
+   "looksMatch": "Round papery-skinned bulbs with hollow green shoots, the ordinary onions found in every Cyrodiil kitchen.",
+   "qualitiesMatch": "Onion is a pungent allium used to clear the airways and fight infection, evoking Water Breathing and Detect Life.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "orange",
+  "name": "Orange",
+  "effects": [
+   "Restore Fatigue",
+   "Detect Life",
+   "Burden",
+   "Shield"
+  ],
+  "weight": 0.2,
+  "value": 2,
+  "description": "Food, found in many houses and dining halls.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Orange",
+  "icon": "/images/oblivion/orange.png",
+  "real": {
+   "commonName": "Orange",
+   "scientificName": "Citrus sinensis",
+   "wikipediaTitle": "Orange (fruit)",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Orange_(fruit)",
+   "image": "/images/real/orange.webp",
+   "imageWidth": 6000,
+   "imageHeight": 4000,
+   "credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 4.0)",
+   "looksMatch": "Bright orange citrus fruit on glossy-leaved trees, matching the oranges in Cyrodiil's markets and orchards.",
+   "qualitiesMatch": "Oranges are vitamin-C-rich, refreshing and fortifying, connecting to Restore Fatigue, Detect Life and Shield.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "pear",
+  "name": "Pear",
+  "effects": [
+   "Restore Fatigue",
+   "Damage Speed",
+   "Fortify Speed",
+   "Damage Health"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, found in many houses and dining halls.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Pear",
+  "icon": "/images/oblivion/pear.png",
+  "real": {
+   "commonName": "Pear",
+   "scientificName": "Pyrus communis",
+   "wikipediaTitle": "Pear",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pear",
+   "image": "/images/real/pear.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1440,
+   "credit": "Wikimedia Commons — Forest Starr and Kim Starr (CC BY 2.0)",
+   "looksMatch": "Pale green teardrop-shaped fruit on orchard trees, the pears found in Cyrodiil's houses and farms.",
+   "qualitiesMatch": "Pears are a sweet, hydrating energy fruit, matching Restore Fatigue and the swiftness of Fortify Speed.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "peony-seeds",
+  "name": "Peony Seeds",
+  "effects": [
+   "Restore Strength",
+   "Damage Health",
+   "Damage Speed",
+   "Restore Fatigue"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Peonies, flowers common in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Peony_Seeds",
+  "icon": "/images/oblivion/peony-seeds.png",
+  "real": {
+   "commonName": "European peony",
+   "scientificName": "Paeonia officinalis",
+   "wikipediaTitle": "Paeonia officinalis",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Paeonia_officinalis",
+   "image": "/images/real/peony-seeds.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons — Meneerke bloem (CC BY-SA 3.0)",
+   "looksMatch": "Large, lush pink-red flowers above divided leaves, matching the big peony blossoms in the West Weald.",
+   "qualitiesMatch": "Peony seeds and roots were used in old medicine for strength and female health, tying to Restore Strength and Restore Fatigue.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "potato",
+  "name": "Potato",
+  "effects": [
+   "Restore Fatigue",
+   "Shield",
+   "Burden",
+   "Frost Shield"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, widely found in houses and dining halls. Can also be harvested from Potato Plants, which are found growing on several farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Potato",
+  "icon": "/images/oblivion/potato.png",
+  "real": {
+   "commonName": "Potato",
+   "scientificName": "Solanum tuberosum",
+   "wikipediaTitle": "Potato",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Potato",
+   "image": "/images/real/potato.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1245,
+   "credit": "Wikimedia Commons — Scott Bauer, USDA ARS (Public domain)",
+   "looksMatch": "Knobby brown tubers dug from leafy green plants, the humble potatoes grown in Cyrodiil's fields.",
+   "qualitiesMatch": "Potatoes are a filling carbohydrate staple and planted underground for protection, evoking Restore Fatigue and Shield.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "primrose-leaves",
+  "name": "Primrose Leaves",
+  "effects": [
+   "Restore Willpower",
+   "Restore Personality",
+   "Fortify Luck",
+   "Damage Strength"
+  ],
+  "weight": 0.1,
+  "value": 3,
+  "description": "Harvested from Primroses, which are flowers occasionally found growing outside various houses and inns.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Primrose_Leaves",
+  "icon": "/images/oblivion/primrose-leaves.png",
+  "real": {
+   "commonName": "Primrose",
+   "scientificName": "Primula vulgaris",
+   "wikipediaTitle": "Primula vulgaris",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Primula_vulgaris",
+   "image": "/images/real/primrose-leaves.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — No machine-readable author provided. Pokrajac (CC BY-SA 3.0)",
+   "looksMatch": "Low rosettes of wrinkled green leaves with pale yellow five-petalled flowers, exactly the primrose patches in Cyrodiil.",
+   "qualitiesMatch": "Primrose is a spring herb associated with youth and charm, matching Restore Willpower, Restore Personality and Fortify Luck.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "pumpkin",
+  "name": "Pumpkin",
+  "effects": [
+   "Restore Fatigue",
+   "Damage Agility",
+   "Damage Personality",
+   "Detect Life"
+  ],
+  "weight": 5,
+  "value": 2,
+  "description": "Food, widely found in houses and dining halls. Can also be harvested from Pumpkin Vines, which are found growing on some farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Pumpkin",
+  "icon": "/images/oblivion/pumpkin.png",
+  "real": {
+   "commonName": "Pumpkin",
+   "scientificName": "Cucurbita pepo",
+   "wikipediaTitle": "Pumpkin",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pumpkin",
+   "image": "/images/real/pumpkin.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — Infrogmation of New Orleans (CC BY-SA 3.0)",
+   "looksMatch": "A large orange ribbed gourd on sprawling vines, the same pumpkins grown in Cyrodiil's farm patches.",
+   "qualitiesMatch": "Pumpkin is a hearty, vitamin-rich food with hollow seed cavities, fitting Restore Fatigue and Detect Life.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "radish",
+  "name": "Radish",
+  "effects": [
+   "Restore Fatigue",
+   "Damage Endurance",
+   "Chameleon",
+   "Burden"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Food, found in many houses and dining halls. Can also be harvested from Radish Plants, which are found growing on several farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Radish",
+  "icon": "/images/oblivion/radish.png",
+  "real": {
+   "commonName": "Radish",
+   "scientificName": "Raphanus sativus",
+   "wikipediaTitle": "Radish",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Radish",
+   "image": "/images/real/radish.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons — Self, en:User:Jengod (Public domain)",
+   "looksMatch": "A crisp red-white root with leafy green tops, the radishes growing in Cyrodiil's gardens.",
+   "qualitiesMatch": "Radish is a peppery root used as a digestive and scurvy remedy, loosely fitting Restore Fatigue and stealthy Chameleon.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "redwort-flower",
+  "name": "Redwort Flower",
+  "effects": [
+   "Resist Frost",
+   "Cure Poison",
+   "Damage Health",
+   "Invisibility"
+  ],
+  "weight": 0.1,
+  "value": 4,
+  "description": "Harvested from Domica Redwort, a flower found growing in several clusters in Blackwood and sparsely throughout the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Redwort_Flower",
+  "icon": "/images/oblivion/redwort-flower.png",
+  "real": {
+   "commonName": "Common poppy (red poppy)",
+   "scientificName": "Papaver rhoeas",
+   "wikipediaTitle": "Papaver rhoeas",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Papaver_rhoeas",
+   "image": "/images/real/redwort-flower.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1437,
+   "credit": "Wikimedia Commons — Kieran Roy Powell (CC BY 4.0)",
+   "looksMatch": "Scarlet papery petals on thin stems across grassy fields, the closest real match to Domica Redwort's vivid red blooms.",
+   "qualitiesMatch": "Red poppy has soothing, sedative medicinal uses, echoing Resist Frost, Cure Poison and the stealthy Invisibility effect.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "rice",
+  "name": "Rice",
+  "effects": [
+   "Restore Fatigue",
+   "Silence",
+   "Shock Shield",
+   "Damage Agility"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, generally found in grain sacks in kitchens and pantries.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Rice",
+  "icon": "/images/oblivion/rice.png",
+  "real": {
+   "commonName": "Rice",
+   "scientificName": "Oryza sativa",
+   "wikipediaTitle": "Rice",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Rice",
+   "image": "/images/real/rice.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1082,
+   "credit": "Wikimedia Commons — China News Service (CC BY 3.0)",
+   "looksMatch": "Grassy green stalks bearing drooping golden grain heads in flooded paddies, matching the rice plants grown in Cyrodiil's lowlands.",
+   "qualitiesMatch": "Rice is the world's staple energy grain, matching Restore Fatigue (and its shock-absorbing Shock Shield).",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "sacred-lotus-seeds",
+  "name": "Sacred Lotus Seeds",
+  "effects": [
+   "Resist Frost",
+   "Damage Health",
+   "Feather",
+   "Dispel"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Sacred Lotus plants, which are flowers that grow in shallow water.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Sacred_Lotus_Seeds",
+  "icon": "/images/oblivion/sacred-lotus-seeds.png",
+  "real": {
+   "commonName": "Sacred lotus",
+   "scientificName": "Nelumbo nucifera",
+   "wikipediaTitle": "Nelumbo nucifera",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Nelumbo_nucifera",
+   "image": "/images/real/sacred-lotus-seeds.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1757,
+   "credit": "Wikimedia Commons — T.Voekler (CC BY-SA 3.0)",
+   "looksMatch": "Large pink lotus flowers rising above round leaves on water - the actual sacred lotus behind Oblivion's Sacred Lotus.",
+   "qualitiesMatch": "Sacred lotus seeds are a revered medicinal and spiritual food in Asia, tying to Resist Frost, Feather and Dispel.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "somnalius-frond",
+  "name": "Somnalius Frond",
+  "effects": [
+   "Restore Speed",
+   "Damage Endurance",
+   "Fortify Health",
+   "Feather"
+  ],
+  "weight": 0.1,
+  "value": 3,
+  "description": "Harvested from Somnalius Plants, which are found growing in the Great Forest.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Somnalius_Frond",
+  "icon": "/images/oblivion/somnalius-frond.png",
+  "real": {
+   "commonName": "Male fern",
+   "scientificName": "Dryopteris filix-mas",
+   "wikipediaTitle": "Dryopteris filix-mas",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Dryopteris_filix-mas",
+   "image": "/images/real/somnalius-frond.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2833,
+   "credit": "Wikimedia Commons — Carl Axel Magnus Lindman (Public domain)",
+   "looksMatch": "A feathery green fern frond uncurling in woodland shade, matching the drowsy Somnalius Frond harvested in Cyrodiil's forests.",
+   "qualitiesMatch": "Male fern rhizome was an old vermifuge and narcotic herb, fitting Somnalius's sleep-linked Restore Speed and Feather effects.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "spiddal-stick",
+  "name": "Spiddal Stick",
+  "effects": [
+   "Damage Health",
+   "Damage Magicka",
+   "Fire Damage",
+   "Restore Fatigue"
+  ],
+  "weight": 0.1,
+  "value": 2,
+  "description": "Harvested from Spiddal Stick plants, which are common in the Planes of Oblivion, but also tend to be hostile.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Spiddal_Stick",
+  "icon": "/images/oblivion/spiddal-stick.png",
+  "real": {
+   "commonName": "Cholla cactus",
+   "scientificName": "Cylindropuntia spp.",
+   "wikipediaTitle": "Cylindropuntia",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Cylindropuntia",
+   "image": "/images/real/spiddal-stick.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons (CC BY-SA 3.0) — via Wikipedia 'Cylindropuntia'",
+   "looksMatch": "A jointed, spiny stick-like cactus stem, the closest real-world lookalike to the dry, thorny Spiddal Stick of Morrowind and Cyrodiil.",
+   "qualitiesMatch": "Cholla stems are dry and tough like a stick, an arid-adapted plant fitting Spiddal Stick's Restore Fatigue use.",
+   "matchTypes": [
+    "looks"
+   ]
+  }
+ },
+ {
+  "slug": "st-jahn-s-wort-nectar",
+  "name": "St. Jahn's Wort Nectar",
+  "effects": [
+   "Resist Shock",
+   "Damage Health",
+   "Cure Poison",
+   "Chameleon"
+  ],
+  "weight": 0.1,
+  "value": 5,
+  "description": "Harvested from St. Jahn's Wort, a flower most commonly found in the Great Forest.",
+  "page": "https://en.uesp.net/wiki/Oblivion:St._Jahn%27s_Wort_Nectar",
+  "icon": "/images/oblivion/st-jahn-s-wort-nectar.png",
+  "real": {
+   "commonName": "St. John's wort",
+   "scientificName": "Hypericum perforatum",
+   "wikipediaTitle": "Hypericum perforatum",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Hypericum_perforatum",
+   "image": "/images/real/st-jahn-s-wort-nectar.webp",
+   "imageWidth": 1280,
+   "imageHeight": 1745,
+   "credit": "Wikimedia Commons — Didier Descouens (CC BY-SA 4.0)",
+   "looksMatch": "Golden five-petalled flowers with tufted stamens on leafy stems, exactly Oblivion's St. Jahn's Wort (a nod to St. John's wort).",
+   "qualitiesMatch": "St. John's wort is a famous antidepressant and wound-healing herb, matching Resist Shock, Cure Poison and Chameleon.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "steel-blue-entoloma-cap",
+  "name": "Steel-Blue Entoloma Cap",
+  "effects": [
+   "Restore Magicka",
+   "Fire Damage",
+   "Resist Frost",
+   "Burden"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Steel-Blue Entoloma, a mushroom that is common in the Great Forest.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Steel-Blue_Entoloma_Cap",
+  "icon": "/images/oblivion/steel-blue-entoloma-cap.png",
+  "real": {
+   "commonName": "Sky-blue pinkgill",
+   "scientificName": "Entoloma hochstetteri",
+   "wikipediaTitle": "Entoloma hochstetteri",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Entoloma_hochstetteri",
+   "image": "/images/real/steel-blue-entoloma-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2886,
+   "credit": "Wikimedia Commons — This image was created by user Mary Smiley (l (CC BY-SA 3.0)",
+   "looksMatch": "A remarkable mushroom whose entire cap, gills and stem are vivid steel-blue - the real-world steel-blue Entoloma.",
+   "qualitiesMatch": "A rare and striking fungi of New Zealand forests, its icy blue colour fits Restore Magicka and Resist Frost.",
+   "matchTypes": [
+    "looks"
+   ]
+  }
+ },
+ {
+  "slug": "stinkhorn-cap",
+  "name": "Stinkhorn Cap",
+  "effects": [
+   "Damage Health",
+   "Restore Magicka",
+   "Water Walking",
+   "Invisibility"
+  ],
+  "weight": 0.1,
+  "value": 3,
+  "description": "Harvested from Stinkhorn, a mushroom that is found in Blackwood.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Stinkhorn_Cap",
+  "icon": "/images/oblivion/stinkhorn-cap.png",
+  "real": {
+   "commonName": "Common stinkhorn",
+   "scientificName": "Phallus impudicus",
+   "wikipediaTitle": "Phallus impudicus",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Phallus_impudicus",
+   "image": "/images/real/stinkhorn-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons — Jörg Hempel (CC BY-SA 3.0 de)",
+   "looksMatch": "A pale erect stalk topped with an olive-brown slimy cap, exactly the phallic stinkhorn mushrooms found in Cyrodiil.",
+   "qualitiesMatch": "Stinkhorn's rank odour and its use in old folk aphrodisiacs fit Restore Magicka, Water Walking and Invisibility.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "strawberry",
+  "name": "Strawberry",
+  "effects": [
+   "Restore Fatigue",
+   "Cure Poison",
+   "Damage Health",
+   "Reflect Damage"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Food, widely found in houses and dining halls. It can also be harvested from Strawberry Bushes found on some farms and in the wild in the West Weald.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Strawberry",
+  "icon": "/images/oblivion/strawberry.png",
+  "real": {
+   "commonName": "Strawberry",
+   "scientificName": "Fragaria × ananassa",
+   "wikipediaTitle": "Strawberry",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Strawberry",
+   "image": "/images/real/strawberry.webp",
+   "imageWidth": 8256,
+   "imageHeight": 5504,
+   "credit": "Wikimedia Commons — Ivar Leidus (CC BY-SA 4.0)",
+   "looksMatch": "Low plants with serrated leaves and bright red heart-shaped fruit dotted with seeds, matching Cyrodiil's wild strawberries.",
+   "qualitiesMatch": "Strawberries are vitamin-rich and traditionally used for skin and fever, tying to Restore Fatigue, Cure Poison and Reflect Damage.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "summer-bolete-cap",
+  "name": "Summer Bolete Cap",
+  "effects": [
+   "Restore Agility",
+   "Shield",
+   "Damage Personality",
+   "Damage Endurance"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Summer Bolete, a mushroom found in the Great Forest and Nibenay Valley.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Summer_Bolete_Cap",
+  "icon": "/images/oblivion/summer-bolete-cap.png",
+  "real": {
+   "commonName": "Summer bolete",
+   "scientificName": "Boletus reticulatus",
+   "wikipediaTitle": "Boletus reticulatus",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Boletus_reticulatus",
+   "image": "/images/real/summer-bolete-cap.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1443,
+   "credit": "Wikimedia Commons — Rude (CC BY-SA 3.0)",
+   "looksMatch": "A hefty tan-brown bolete with a cracked, netted cap and pale pores, the real fungus called the summer bolete.",
+   "qualitiesMatch": "A prized edible summer mushroom, matching Restore Agility and the protective Shield of its cap.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "tiger-lily-nectar",
+  "name": "Tiger Lily Nectar",
+  "effects": [
+   "Restore Endurance",
+   "Damage Strength",
+   "Water Walking",
+   "Damage Willpower"
+  ],
+  "weight": 0.1,
+  "value": 3,
+  "description": "Harvested from both Tiger Lilies and Lily of the Valleys, two types of flower that are most commonly found in the Great Forest.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Tiger_Lily_Nectar",
+  "icon": "/images/oblivion/tiger-lily-nectar.png",
+  "real": {
+   "commonName": "Tiger lily",
+   "scientificName": "Lilium lancifolium",
+   "wikipediaTitle": "Lilium lancifolium",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Lilium_lancifolium",
+   "image": "/images/real/tiger-lily-nectar.webp",
+   "imageWidth": 4928,
+   "imageHeight": 3264,
+   "credit": "Wikimedia Commons — Amada44 (CC BY-SA 3.0)",
+   "looksMatch": "Tall stems of drooping orange flowers heavily spotted with black, exactly the Tiger Lily blooms in the West Weald.",
+   "qualitiesMatch": "Tiger lily bulbs and petals are used in traditional medicine for soothing and endurance, matching Restore Endurance and Water Walking.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "tobacco",
+  "name": "Tobacco",
+  "effects": [
+   "Restore Fatigue",
+   "Resist Paralysis",
+   "Damage Magicka",
+   "Dispel"
+  ],
+  "weight": 0.1,
+  "value": 5,
+  "description": "Technically treated as a food and can be found in a few houses. It can also be harvested from Tobacco Plants, which are found on several farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Tobacco",
+  "icon": "/images/oblivion/tobacco.png",
+  "real": {
+   "commonName": "Tobacco",
+   "scientificName": "Nicotiana tabacum",
+   "wikipediaTitle": "Tobacco",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Tobacco",
+   "image": "/images/real/tobacco.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2927,
+   "credit": "Wikimedia Commons — Pollinator (CC BY 2.5)",
+   "looksMatch": "Broad oval leaves on tall green stalks, the same tobacco plants cultivated on Cyrodiil's farms.",
+   "qualitiesMatch": "Tobacco is a stimulating nightshade drug (and poison), connecting to Restore Fatigue, Resist Paralysis and Dispel.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "tomato",
+  "name": "Tomato",
+  "effects": [
+   "Restore Fatigue",
+   "Detect Life",
+   "Burden",
+   "Shield"
+  ],
+  "weight": 0.2,
+  "value": 2,
+  "description": "Food, widely found in houses and dining halls. It can also be harvested from Tomato Plants, which are found growing on many farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Tomato",
+  "icon": "/images/oblivion/tomato.png",
+  "real": {
+   "commonName": "Tomato",
+   "scientificName": "Solanum lycopersicum",
+   "wikipediaTitle": "Tomato",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Tomato",
+   "image": "/images/real/tomato.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1594,
+   "credit": "Wikimedia Commons — Softeis (CC BY-SA 3.0)",
+   "looksMatch": "Bright red fruit on bushy green vines, the tomatoes grown in Cyrodiil's gardens and sold in markets.",
+   "qualitiesMatch": "Tomatoes are antioxidant-rich nightshades, fitting Restore Fatigue, Detect Life and Shield.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "viper-s-bugloss-leaves",
+  "name": "Viper's Bugloss Leaves",
+  "effects": [
+   "Resist Paralysis",
+   "Night-Eye",
+   "Burden",
+   "Cure Paralysis"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Viper's Bugloss, a flower which is abundant in the Great Forest.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Viper%27s_Bugloss_Leaves",
+  "icon": "/images/oblivion/viper-s-bugloss-leaves.png",
+  "real": {
+   "commonName": "Viper's bugloss",
+   "scientificName": "Echium vulgare",
+   "wikipediaTitle": "Echium vulgare",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Echium_vulgare",
+   "image": "/images/real/viper-s-bugloss-leaves.webp",
+   "imageWidth": 4000,
+   "imageHeight": 6000,
+   "credit": "Wikimedia Commons — Kasjanek24 (CC BY-SA 4.0)",
+   "looksMatch": "Fuzzy bristly stems with vivid violet-blue flower spikes, the exact real 'viper's bugloss' of Oblivion.",
+   "qualitiesMatch": "Viper's bugloss was historically considered a snakebite antidote, linking directly to Resist Paralysis, Night-Eye and Cure Paralysis.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "water-hyacinth-nectar",
+  "name": "Water Hyacinth Nectar",
+  "effects": [
+   "Damage Luck",
+   "Damage Fatigue",
+   "Restore Magicka",
+   "Fortify Magicka"
+  ],
+  "weight": 0.1,
+  "value": 2,
+  "description": "Harvested from Water Hyacinth, a flower found growing in shallow water.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Water_Hyacinth_Nectar",
+  "icon": "/images/oblivion/water-hyacinth-nectar.png",
+  "real": {
+   "commonName": "Common water hyacinth",
+   "scientificName": "Pontederia crassipes",
+   "wikipediaTitle": "Pontederia crassipes",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Pontederia_crassipes",
+   "image": "/images/real/water-hyacinth-nectar.webp",
+   "imageWidth": 960,
+   "imageHeight": 720,
+   "credit": "Wikimedia Commons — Wouter Hagens (Public domain)",
+   "looksMatch": "Floating rosettes of glossy leaves above pale violet-blue flower spikes on water, exactly the water hyacinths on Cyrodiil's lakes.",
+   "qualitiesMatch": "Water hyacinth is a fast-growing floating aquatic plant with medicinal uses, matching Restore Magicka and Fortify Magicka.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "watermelon",
+  "name": "Watermelon",
+  "effects": [
+   "Restore Fatigue",
+   "Light",
+   "Burden",
+   "Damage Health"
+  ],
+  "weight": 5,
+  "value": 2,
+  "description": "Food, found in several houses and dining halls. It can also be harvested from Watermelon Vines, which grow on a few farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Watermelon",
+  "icon": "/images/oblivion/watermelon.png",
+  "real": {
+   "commonName": "Watermelon",
+   "scientificName": "Citrullus lanatus",
+   "wikipediaTitle": "Watermelon",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Watermelon",
+   "image": "/images/real/watermelon.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2892,
+   "credit": "Wikimedia Commons — Fred Hsu (Wikipedia:User:Fred Hsu on en.wikip (CC BY-SA 3.0)",
+   "looksMatch": "A big striped green gourd with red, seed-speckled flesh on creeping vines, matching Cyrodiil's watermelons.",
+   "qualitiesMatch": "Watermelon is mostly water and hydrating, tying to Restore Fatigue and the glowing Light effect.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "wheat-grain",
+  "name": "Wheat Grain",
+  "effects": [
+   "Restore Fatigue",
+   "Damage Magicka",
+   "Fortify Health",
+   "Damage Personality"
+  ],
+  "weight": 0.2,
+  "value": 1,
+  "description": "Food, found in grain sacks in kitchens and pantries. It can also be harvested from Wheat Stalks, which grow on a few farms.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Wheat_Grain",
+  "icon": "/images/oblivion/wheat-grain.png",
+  "real": {
+   "commonName": "Wheat",
+   "scientificName": "Triticum aestivum",
+   "wikipediaTitle": "Wheat",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Wheat",
+   "image": "/images/real/wheat-grain.webp",
+   "imageWidth": 5100,
+   "imageHeight": 3400,
+   "credit": "Wikimedia Commons — kallerna (CC BY-SA 4.0)",
+   "looksMatch": "Golden bearded grain heads on tall grass stalks, exactly the wheat growing in Cyrodiil's fields.",
+   "qualitiesMatch": "Wheat is a staple grain for bread and beer, matching Restore Fatigue and Fortify Health.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "white-seed-pod",
+  "name": "White Seed Pod",
+  "effects": [
+   "Restore Strength",
+   "Water Breathing",
+   "Silence",
+   "Light"
+  ],
+  "weight": 0.1,
+  "value": 5,
+  "description": "Harvested from Goldenrod, a flower found in the Gold Coast.",
+  "page": "https://en.uesp.net/wiki/Oblivion:White_Seed_Pod",
+  "icon": "/images/oblivion/white-seed-pod.png",
+  "real": {
+   "commonName": "Opium poppy",
+   "scientificName": "Papaver somniferum",
+   "wikipediaTitle": "Papaver somniferum",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Papaver_somniferum",
+   "image": "/images/real/white-seed-pod.webp",
+   "imageWidth": 1920,
+   "imageHeight": 1641,
+   "credit": "Wikimedia Commons — tanja niggendijker from apeldoorn, the nether (CC BY 2.0)",
+   "looksMatch": "A pale, round seed capsule atop a glaucous stem, the classic white seed pod look of Oblivion's White Seed Pod.",
+   "qualitiesMatch": "Opium poppy pods are potent medicinal capsules, fitting the rare Restore Strength, Water Breathing and Light effects.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "wisp-stalk-caps",
+  "name": "Wisp Stalk Caps",
+  "effects": [
+   "Damage Health",
+   "Damage Willpower",
+   "Damage Intelligence",
+   "Fortify Speed"
+  ],
+  "weight": 0.1,
+  "value": 1,
+  "description": "Harvested from Wisp Stalks, a mushroom that is only found growing underground (i.e., in caves and mines).",
+  "page": "https://en.uesp.net/wiki/Oblivion:Wisp_Stalk_Caps",
+  "icon": "/images/oblivion/wisp-stalk-caps.png",
+  "real": {
+   "commonName": "Bioluminescent Mycena",
+   "scientificName": "Mycena chlorophos",
+   "wikipediaTitle": "Mycena chlorophos",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Mycena_chlorophos",
+   "image": "/images/real/wisp-stalk-caps.webp",
+   "imageWidth": 1280,
+   "imageHeight": 720,
+   "credit": "Wikimedia Commons — self (CC BY-SA 3.0)",
+   "looksMatch": "Small pale caps that glow eerie green in darkness, the closest real match to the glowing Wisp Stalk Caps of Oblivion's caves.",
+   "qualitiesMatch": "This fungus is genuinely bioluminescent, emitting a ghostly light that suits Wisp Stalk's Fortify Speed.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ },
+ {
+  "slug": "wormwood-leaves",
+  "name": "Wormwood Leaves",
+  "effects": [
+   "Fortify Fatigue",
+   "Invisibility",
+   "Damage Health",
+   "Damage Magicka"
+  ],
+  "weight": 0.1,
+  "value": 2,
+  "description": "Harvested from Wormwood, a plant found growing in the Jerall Mountains.",
+  "page": "https://en.uesp.net/wiki/Oblivion:Wormwood_Leaves",
+  "icon": "/images/oblivion/wormwood-leaves.png",
+  "real": {
+   "commonName": "Wormwood",
+   "scientificName": "Artemisia absinthium",
+   "wikipediaTitle": "Artemisia absinthium",
+   "wikipediaUrl": "https://en.wikipedia.org/wiki/Artemisia_absinthium",
+   "image": "/images/real/wormwood-leaves.webp",
+   "imageWidth": 1920,
+   "imageHeight": 2560,
+   "credit": "Wikimedia Commons — David Monniaux (CC BY-SA 3.0)",
+   "looksMatch": "Silvery-grey feathery leaves on upright stems, the exact wormwood plant harvested in Cyrodiil's highlands.",
+   "qualitiesMatch": "Wormwood is the bitter herb of absinthe and an old tonic/vermifuge, fitting Fortify Fatigue and the ghostly Invisibility effect.",
+   "matchTypes": [
+    "looks",
+    "qualities"
+   ]
+  }
+ }
+]
