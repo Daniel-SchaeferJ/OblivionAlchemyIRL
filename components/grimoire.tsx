@@ -6,6 +6,7 @@ import { searchPlants } from '@/lib/search'
 import { useAuth } from '@/components/auth-context'
 import { PlantCard, type PotionsSide } from '@/components/plant-card'
 import { PotionDialog } from '@/components/potion-dialog'
+import { MapDialog } from '@/components/map-dialog'
 
 export function Grimoire() {
   const { user, favorites, favoritesLoading, openAuth } = useAuth()
@@ -13,8 +14,11 @@ export function Grimoire() {
   const [effect, setEffect] = useState('')
   const [favoritesOnly, setFavoritesOnly] = useState(false)
   const [potionView, setPotionView] = useState<{ slug: string; side: PotionsSide } | null>(null)
+  const [mapSlug, setMapSlug] = useState<string | null>(null)
   const openPotions = useCallback((slug: string, side: PotionsSide) => setPotionView({ slug, side }), [])
   const closePotions = useCallback(() => setPotionView(null), [])
+  const openMap = useCallback((slug: string) => setMapSlug(slug), [])
+  const closeMap = useCallback(() => setMapSlug(null), [])
 
   // Signing out should never leave you stuck in an empty "favorites only" view.
   useEffect(() => {
@@ -181,7 +185,13 @@ export function Grimoire() {
       ) : (
         <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {filtered.map((plant, index) => (
-            <PlantCard key={plant.slug} plant={plant} index={index} onShowPotions={openPotions} />
+            <PlantCard
+              key={plant.slug}
+              plant={plant}
+              index={index}
+              onShowPotions={openPotions}
+              onShowMap={openMap}
+            />
           ))}
         </div>
       )}
@@ -189,6 +199,8 @@ export function Grimoire() {
       {potionView && (
         <PotionDialog slug={potionView.slug} side={potionView.side} onClose={closePotions} />
       )}
+
+      {mapSlug && <MapDialog slug={mapSlug} onClose={closeMap} />}
     </section>
   )
 }

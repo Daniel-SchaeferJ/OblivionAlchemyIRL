@@ -69,7 +69,7 @@ export default function Home() {
         <footer className="border-t border-white/5 bg-black/25">
           <div className="mx-auto max-w-7xl px-4 py-8 text-center text-xs leading-relaxed text-parchment/40 sm:px-6">
             <p>
-              Ingredient data &amp; in-game icons from{" "}
+              Ingredient data, in-game icons &amp; location notes from{" "}
               <a
                 href="https://en.uesp.net/wiki/Oblivion:Ingredients"
                 target="_blank"
