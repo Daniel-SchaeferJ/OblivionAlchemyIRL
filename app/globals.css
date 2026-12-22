@@ -155,9 +155,116 @@ body {
   }
 }
 
+/* Native modal dialog used for the "Where to find" Cyrodiil map */
+.map-dialog {
+  width: min(1080px, calc(100vw - 1.5rem));
+  max-width: none;
+  max-height: min(92dvh, 940px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid rgba(217, 164, 65, 0.28);
+  border-radius: 1.25rem;
+  background: #0d0a13;
+  color: #f2e8d5;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.7);
+}
+
+.map-dialog::backdrop {
+  background: rgba(4, 3, 8, 0.84);
+}
+
+.map-dialog[open] {
+  animation: potion-dialog-in 150ms ease-out;
+}
+
+.map-dialog[open]::backdrop {
+  animation: potion-backdrop-in 150ms ease-out;
+}
+
+@media (max-width: 640px) {
+  .map-dialog {
+    width: calc(100vw - 0.75rem);
+    max-height: calc(100dvh - 1rem);
+    border-radius: 1.1rem;
+  }
+}
+
+/* ── Map highlights & pins ──────────────────────────────────── */
+@keyframes map-region-pulse {
+  0%,
+  100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes map-hotspot-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes map-pin-ring {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.map-region-highlight {
+  animation: map-region-pulse 3.4s ease-in-out infinite;
+  transition: fill-opacity 160ms ease, stroke-width 160ms ease;
+}
+
+.map-hotspot {
+  animation: map-hotspot-pulse 2.6s ease-in-out infinite;
+}
+
+.map-pin-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: map-pin-ring 1.6s ease-in-out infinite;
+}
+
+.map-pin .pin-shape {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 140ms ease;
+}
+
+.map-pin:hover .pin-shape {
+  transform: scale(1.22);
+}
+
+.map-pin .pin-shape.is-active {
+  transform: scale(1.28);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .potion-dialog[open],
-  .potion-dialog[open]::backdrop {
+  .potion-dialog[open]::backdrop,
+  .map-dialog[open],
+  .map-dialog[open]::backdrop {
     animation: none;
+  }
+  .map-region-highlight,
+  .map-hotspot,
+  .map-pin-pulse {
+    animation: none;
+  }
+  .map-pin .pin-shape {
+    transition: none;
   }
 }

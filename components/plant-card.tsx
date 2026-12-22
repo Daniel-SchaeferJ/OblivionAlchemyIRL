@@ -26,14 +26,34 @@ function HeartIcon({ filled }: { filled: boolean }) {
   )
 }
 
+function MapIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className="h-[18px] w-[18px]"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M9 4 3.5 6.2v13.3L9 17.3l6 2.4 5.5-2.2V4.2L15 6.4 9 4Z" />
+      <path d="M9 4v13.3M15 6.4v13.3" strokeLinecap="round" />
+      <path d="M12 8.2c1.3 0 2.3 1 2.3 2.2 0 1.7-2.3 3.6-2.3 3.6s-2.3-1.9-2.3-3.6c0-1.2 1-2.2 2.3-2.2Z" fill="currentColor" stroke="none" />
+    </svg>
+  )
+}
+
 export const PlantCard = memo(function PlantCard({
   plant,
   index = 0,
   onShowPotions,
+  onShowMap,
 }: {
   plant: Plant
   index?: number
   onShowPotions: (slug: string, side: PotionsSide) => void
+  onShowMap: (slug: string) => void
 }) {
   const [flipped, setFlipped] = useState(false)
   // The real-world photo is only mounted/loaded once the visitor shows intent to flip
@@ -253,6 +273,25 @@ export const PlantCard = memo(function PlantCard({
         }`}
       >
         <HeartIcon filled={isFavorite} />
+      </button>
+
+      {/* Map emblem — top-left, across from the favorite heart. Opens where-to-find map (Oblivion side only) */}
+      <button
+        type="button"
+        tabIndex={flipped ? -1 : 0}
+        aria-hidden={flipped}
+        aria-haspopup="dialog"
+        onClick={(e) => {
+          e.stopPropagation()
+          onShowMap(plant.slug)
+        }}
+        aria-label={`Map — show where ${plant.name} can be found in Cyrodiil`}
+        title={`Where to find ${plant.name} in Cyrodiil`}
+        className={`absolute left-3 top-3 z-30 flex h-9 w-9 items-center justify-center rounded-full border border-gold/35 bg-black/55 text-gold-light backdrop-blur transition hover:border-gold/70 hover:bg-gold/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-light ${
+          flipped ? 'pointer-events-none opacity-0' : 'opacity-100'
+        }`}
+      >
+        <MapIcon />
       </button>
 
       {/* Potions trigger (front / Oblivion side) — active only while the front face is showing */}
